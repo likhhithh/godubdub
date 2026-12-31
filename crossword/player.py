@@ -12,7 +12,7 @@ from pathlib import Path
 from . import llm
 from .config import PERSONAS, PLAYER_MODEL
 from .grid import STEP
-from .news import full_texts, headlines
+from .news import full_texts, headlines, tokens
 
 SYSTEM = """You are a {name} doing a small news crossword. This is everything you read in today's news.
 
@@ -34,6 +34,10 @@ Reply with JSON only: {{"word": "3A", "guess": "ANSWER", "evidence": "exact word
 
 def squash(text):
     return re.sub(r"[^a-z0-9]", "", text.lower())
+
+
+def as_reading(texts):
+    return [(squash(t), tokens(t)) for t in texts]
 
 
 def fingerprint():
@@ -87,8 +91,9 @@ def allowed(guess, evidence, pattern, reading):
     # The model sometimes joins two quotes, so each piece is checked on its own.
     for piece in [evidence] + re.split(r"[;|\n]|\.{3}|…", evidence):
         quote = squash(piece)
-        if guess.lower() in quote and quote in reading:
-            return "read"
+        for text, words in reading:  # the quote and the answer must come from the same headline or article
+            if quote in text and guess in words and (guess.lower() in quote or len(quote) >= 15):
+                return "read"
     if sum(p != "_" for p in pattern) * 2 >= len(pattern):
         return "crossing letters"
     return None
@@ -99,7 +104,7 @@ def play(puzzle, day, persona, ask=llm.ask):
     heads, articles = headlines(day), full_texts(day, topic)
     system = SYSTEM.format(name=persona.replace("_", " "), headlines="\n".join("- " + h for h in heads),
                            articles="\n\n".join(f"## {a['title']}\n{a['text']}" for a in articles))
-    reading = squash(" ".join(heads + [a["text"] for a in articles]))
+    reading = as_reading(heads + [a["title"] + "\n" + a["text"] for a in articles])
     ref, trace = Referee(puzzle, limit), []
     while not ref.over():
         open_words = ref.open_words()

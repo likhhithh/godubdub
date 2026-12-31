@@ -37,7 +37,7 @@ uses the one most likely to put all three fans on 5 or 6. Separately, Claude rea
 clue-writing lessons. Each version is saved as `runs/learn/strategy-N.json`.
 
 **Keeping the player honest.** Each fan's prompt holds only what that fan may read. The player never receives the answers: a referee
-says "right" or "wrong". A guess counts only if the fan quotes a line it read that contains the word, or if at least half the
+says "right" or "wrong". A guess counts only if the fan quotes a line from a headline or article it read that also contains the answer, or if at least half the
 letters are already filled in. Otherwise it is blanked and counts as a miss. Each word gets one attempt. A fingerprint of the player's code, prompt
 and model is logged every round to show it never changed.
 

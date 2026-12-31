@@ -51,14 +51,20 @@ class Player(unittest.TestCase):
         self.assertNotIn("TRAILER", seen[0])
 
     def test_joined_quotes_count_only_if_a_piece_was_read(self):
-        reading = player.squash("When Joe Root morphed. The captain kept quiet.")
+        reading = player.as_reading(["When Joe Root morphed. The captain kept quiet."])
         self.assertEqual(player.allowed("ROOT", "When Joe Root morphed; The captain", "____", reading), "read")
         self.assertIsNone(player.allowed("ROOT", "Root is captain; The captain", "____", reading))
 
+    def test_quote_and_answer_must_share_an_article(self):
+        reading = player.as_reading(["Kerala star's day out\nUttarakhand were bowled out for just 40", "Qazi loses Bigg Boss final"])
+        self.assertEqual(player.allowed("KERALA", "Uttarakhand were bowled out for just 40", "______", reading), "read")
+        self.assertIsNone(player.allowed("KERALA", "Qazi loses Bigg Boss final", "______", reading))
+        self.assertIsNone(player.allowed("RAPPER", "Qazi loses Bigg Boss final", "______", reading))
+
     def test_crossing_letters_allow_a_guess(self):
-        self.assertEqual(player.allowed("ACTOR", "", "AC_O_", ""), "crossing letters")
-        self.assertIsNone(player.allowed("ACTOR", "", "A____", ""))
-        self.assertIsNone(player.allowed("ACTOR", "the actor", "B____", "theactor"))
+        self.assertEqual(player.allowed("ACTOR", "", "AC_O_", []), "crossing letters")
+        self.assertIsNone(player.allowed("ACTOR", "", "A____", []))
+        self.assertIsNone(player.allowed("ACTOR", "the actor", "B____", player.as_reading(["The actor"])))
 
 
 class Learn(unittest.TestCase):
