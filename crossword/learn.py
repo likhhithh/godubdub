@@ -25,7 +25,9 @@ START = {
 REFLECT_SYSTEM = """You improve a news crossword creator. Three fixed fans played its latest puzzle. Each should solve 5 or 6 of 8.
 Fans read full articles on their own topic and only headlines on the rest. The word mix is tuned separately; you own the CLUES.
 Look at what each fan guessed and why they missed. Then rewrite the list of clue-writing lessons for the next puzzle, which uses different news.
-- At most 6 lessons, each one sentence, specific and usable. Keep old ones that still hold, fix or drop ones the evidence contradicts.
+- At most 6 lessons, each one sentence of at most 25 words.
+- Each lesson must be something a writer can do while writing a single clue. Nothing about counting solves per fan, the word mix, or reporting to anyone.
+- Keep old ones that still hold, fix or drop ones the evidence contradicts.
 - General rules only: no names or answers from this puzzle. Do not invent causes the plays do not show.
 Reply with JSON only: {"diagnosis": "two sentences on what happened and why", "lessons": ["..."]}"""
 
@@ -86,7 +88,7 @@ def update(strategy, puzzle, notes, trace):
                     + "\n\nPUZZLE AND PLAYS:\n" + "\n".join(lines))
     answers = {w["answer"] for w in puzzle["words"]}
     from .news import tokens
-    new["lessons"] = [str(x)[:240] for x in reply.get("lessons", []) if not tokens(str(x)) & answers][:6]
+    new["lessons"] = [str(x) for x in reply.get("lessons", []) if len(str(x)) <= 240 and not tokens(str(x)) & answers][:6]
     new["version"] += 1
     change = {
         "diagnosis": reply.get("diagnosis", ""),

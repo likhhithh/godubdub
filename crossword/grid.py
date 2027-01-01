@@ -104,12 +104,12 @@ def finish(placed):
 
 
 def build(candidates, plan, seed, tries=1500):
-    """The best of many random grids: closest to the plan first, then most crossings.
+    """The best of many random grids: closest to the plan first, then best-rated words and most crossings.
 
     plan maps (topic, visibility) -> count; visibility may be "any".
     Returns (grid rows, words, how many words are outside the plan).
     """
-    rng = random.Random(seed)
+    rng, rating = random.Random(seed), {x["answer"]: x.get("rating", 0) for x in candidates}
     for strict in (True, False):
         best, best_score = None, None
         for _ in range(tries):
@@ -119,7 +119,8 @@ def build(candidates, plan, seed, tries=1500):
             placed, off = grown
             letters = sum(len(w) for w, *_ in placed)
             filled = len({(r + STEP[d][0] * i, c + STEP[d][1] * i) for w, r, c, d in placed for i in range(len(w))})
-            score = (-off, letters - filled, letters)
+            quality = sum(rating.get(w, 0) for w, *_ in placed)
+            score = (-off, quality + letters - filled, letters)
             if best_score is None or score > best_score:
                 best, best_score = placed, score
         if best:

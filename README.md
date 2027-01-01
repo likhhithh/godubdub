@@ -26,7 +26,7 @@ Saved model replies are reused, so a repeated run is quick; `--fresh` ignores th
 | Step | Done by | File |
 |---|---|---|
 | Fetch, clean and date the news (India time) | Code; Claude Haiku sorts headlines by topic | `crossword/news.py` |
-| Propose answers and clues, then edit the final 8 clues | Claude Sonnet | `crossword/creator.py` |
+| Propose answers and clues, rate them, then edit the final 8 clues | Claude Sonnet | `crossword/creator.py` |
 | Fit 8 connected words into the grid | Randomised search | `crossword/grid.py` |
 | Play as three fans | Claude Haiku, with rules enforced in code | `crossword/player.py` |
 | Learn from the plays | Statistics in code; Claude Sonnet writes clue lessons | `crossword/learn.py` |
@@ -41,7 +41,11 @@ says "right" or "wrong". A guess counts only if the fan quotes a line from a hea
 letters are already filled in. Otherwise it is blanked and counts as a miss. Each word gets one attempt. A fingerprint of the player's code, prompt
 and model is logged every round to show it never changed.
 
+**Full articles.** GNews finds the stories for each date. Its free plan cuts the text short, so `crossword/fulltext.py` reads the
+full page, but only on sites whose robots.txt allows AI tools, never past a paywall, and only if the length matches what GNews
+reports. Stories it can't read in full are dropped, as are those about deaths, crime and disasters. Very long pages are trimmed
+at 8,000 characters. With a paid GNews key the full text comes from GNews directly.
+
 ## What is not in the repo
 
-Keys and article text. Puzzle files carry only headlines, links and dates. Articles from publishers whose robots.txt
-turns away AI tools (the Indian Express group) are skipped, as are stories about deaths, crime and disasters.
+Keys and article text. Puzzle files carry only headlines, links and dates.

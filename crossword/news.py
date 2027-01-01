@@ -7,11 +7,12 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
-from . import llm
+from . import fulltext, llm
 from .config import DATA, PLAYER_MODEL, TOPICS, env
 
 IST = timezone(timedelta(hours=5, minutes=30))
-CATEGORIES = ("sports", "entertainment", "nation", "business", "technology")
+# category -> how many parts to split the day into, so the news is not just its last few hours
+CATEGORIES = {"sports": 4, "entertainment": 4, "nation": 2, "business": 2, "technology": 2}
 PER_TOPIC = {"sports": 16, "entertainment": 16, "current_affairs": 20, "other": 8}
 MAX_CHARS = 8000  # trims a few very long tables and live blogs
 
@@ -25,7 +26,7 @@ INDIAN = re.compile(r"(\.in$|thehindu|ndtv|indiatoday|indiatimes|hindustantimes|
 EXCLUDED = re.compile(r"(^|\.)(indianexpress|financialexpress)\.com$")
 GRIM = re.compile(r"\b(kill\w*|dead|death\w*|dies|died|murder\w*|rape\w*|pocso|suicide\w*|assault\w*|molest\w*|abuse\w*|"
                   r"tragedy|crash\w*|avalanche\w*|terror\w*|blast\w*|bod(y|ies) found|mourn\w*|funeral|stabb\w*|"
-                  r"shot|lynch\w*|harass\w*|hanged|hung|injur\w* in|victim\w*|passes away|demise|stampede)\b", re.I)
+                  r"shot|lynch\w*|harass\w*|hanged|hung|arrest\w*|deepfake\w*|accident\w*|jail\w*|injur\w* in|victim\w*|passes away|demise|stampede)\b", re.I)
 SORT_SYSTEM = ("You sort Indian news headlines by topic. sports: any sport. entertainment: films, TV, music, celebrities. "
                "current_affairs: politics, government, courts, business, economy, technology. other: anything else "
                "(weather, health tips, lifestyle, horoscopes, crime). Reply with JSON only: "
@@ -75,13 +76,14 @@ def clean(raw, day):
         body = re.sub(r"\s*\.{3}\s*\[\d+ chars\]\s*$", "", x.get("content") or "")
         if when.date().isoformat() != day or EXCLUDED.search(host) or not INDIAN.search(host):
             continue
-        if GRIM.search(title + " " + (x.get("description") or "")):
+        if re.search(r"horoscope|gold rate|match prediction", title, re.I) or GRIM.search(title + " " + (x.get("description") or "")):
             continue
         if any(_same_story(title, k["title"]) for k in kept):
             continue
         kept.append({"title": title, "url": x["url"], "source": x["source"]["name"], "category": x["category"],
                      "published": when.isoformat(),
                      "text": ((x.get("description") or "").strip() + "\n" + body.strip())[:MAX_CHARS],
+                     "length": len(body) + int((re.search(r"\[(\d+) chars\]\s*$", x.get("content") or "") or [0, 0])[1]),
                      "truncated": bool(re.search(r"\[\d+ chars\]\s*$", x.get("content") or ""))})
     return kept
 
@@ -95,13 +97,17 @@ def load_day(day, log=print, refetch=False):
     if datetime.now(IST) < start + timedelta(days=1):
         raise NewsError(f"{day} is not over yet in India; run this after midnight IST")
     raw, size = [], 25
-    for category in CATEGORIES:
-        for half in range(2):  # two windows, so the day is not just its last few hours
-            a = start + timedelta(hours=12 * half)
-            got = _get(category, a, a + timedelta(hours=12, seconds=-1), size)
+    for category, parts in CATEGORIES.items():
+        for part in range(parts):
+            a = start + timedelta(hours=24 // parts * part)
+            got = _get(category, a, a + timedelta(hours=24 // parts, seconds=-1), size)
             raw += [{**x, "category": category} for x in got]
             time.sleep(1.1)
     items = clean(raw, day)
+    if any(x["truncated"] for x in items):  # free GNews plan: read the pages themselves where allowed
+        items = fulltext.add_full_text(items)
+        for x in items:
+            x["text"] = x["text"][:MAX_CHARS]
     listing = "\n".join(f"{i}. [{x['category']}] {x['title']}" for i, x in enumerate(items))
     topics = llm.ask(PLAYER_MODEL, SORT_SYSTEM, listing)["topics"]
     pool, count = [], dict.fromkeys(PER_TOPIC, 0)

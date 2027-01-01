@@ -1,7 +1,7 @@
 import json
 import unittest
 
-from crossword import creator, grid, learn, news, player
+from crossword import creator, fulltext, grid, learn, news, player
 from run import checker
 
 SAMPLE = json.load(open("crossword-assignment/sample_puzzle.json"))
@@ -92,9 +92,18 @@ class News(unittest.TestCase):
         self.assertEqual([x["title"] for x in got], ["India win the final Test match"])
         self.assertEqual((got[0]["text"], got[0]["truncated"]), ("d\nbody", True))
 
+    def test_full_text_extraction(self):
+        story = "A long sentence about the match that says what happened. " * 12
+        page = '<script type="application/ld+json">' + json.dumps({"@graph": [{"articleBody": story}]}) + "</script>"
+        self.assertEqual(fulltext.extract(page), (story.strip(), False))
+        self.assertEqual(fulltext.extract(f"<nav><p>{'menu ' * 20}</p></nav><p>{story}</p>"), (story.strip(), False))
+        paid = '<script type="application/ld+json">{"isAccessibleForFree": "False"}</script>'
+        self.assertTrue(fulltext.extract(paid)[1])
+
     def test_clue_check(self):
         self.assertFalse(creator.clue_ok("SINGER", "A singer adds dates"))
         self.assertFalse(creator.clue_ok("ELECTION", "Voters electing a new house"))
+        self.assertFalse(creator.clue_ok("DUO", "Article's tag for the Kiwis"))
         self.assertTrue(creator.clue_ok("BUDGET", "Annual spending plan for schools"))
 
 

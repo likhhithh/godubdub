@@ -21,9 +21,16 @@ CLUES
 
 Reply with JSON only: {"candidates": [{"article": "A3", "answer": "WORD", "clue": "..."}]}"""
 
+JUDGE_SYSTEM = """You are a demanding crossword editor. Rate each entry for how much an Indian news reader would enjoy it, 1 to 5.
+5: a lively answer central to the story, and a crisp, accurate clue with one clear answer.
+3: acceptable. 2: dull or incidental answer, or a vague clue. 1: wrong, unfair or pointless.
+Give 2 or less to answers that are just a passing word in the article, to clues that could fit several answers, and to
+clues that talk about "the article" or "the headline". Reply with JSON only: {"ratings": {"ANSWER": 4}}"""
+
 EDIT_SYSTEM = """You are the editor of a news crossword. For each entry you get the answer, a draft clue and the source text.
 Keep a clue that is good. Rewrite it if it is wrong, vague, clumsy, fits other words equally well, or gives the answer away.
 Clues: at most 14 words, accurate to the source, tied to the story, never containing the answer or a word with the same root.
+Never mention the article, report or headline itself. Use a fill-in-the-blank for at most two entries.
 Follow the house lessons if any are given. Reply with JSON only: {"clues": {"ANSWER": "final clue"}}"""
 
 
@@ -37,6 +44,8 @@ def clue_ok(answer, clue):
     """Reject clues that contain the answer or share its stem."""
     flat = re.sub(r"[^a-z]", "", clue.lower())
     stem = answer.lower()[:max(4, len(answer) - 2)]
+    if re.search(r"\b(article|headline|report)('s|’s)?\b", clue, re.I):
+        return False
     return 8 <= len(clue) <= 120 and answer.lower() not in flat and not any(
         w.lower().startswith(stem) for w in re.findall(r"[A-Za-z]+", clue))
 
@@ -68,6 +77,17 @@ def candidates_for(day, topic, strategy):
     return list(out.values())
 
 
+def best_rated(cands, day):
+    """The creator's own quality check. It sees no plays and knows nothing about the player."""
+    titles = {a["id"]: a["title"] for a in day["articles"]}
+    listing = "\n".join(f"{x['answer']} | {x['clue']} | story: {titles[x['article']]}" for x in cands)
+    ratings = llm.ask(CREATOR_MODEL, JUDGE_SYSTEM, listing).get("ratings", {})
+    for x in cands:
+        x["rating"] = int(ratings.get(x["answer"], 1))
+    good = [x for x in cands if x["rating"] >= 3]
+    return good if len(good) >= 20 else sorted(cands, key=lambda x: -x["rating"])[:20]
+
+
 def access(day, words):
     """For each persona and word: is the answer in their full reading, only in a headline, or unseen?
 
@@ -82,6 +102,7 @@ def access(day, words):
 def create(day, strategy, puzzle_id):
     with ThreadPoolExecutor(3) as pool:
         cands = [x for part in pool.map(lambda t: candidates_for(day, t, strategy), TOPICS) for x in part]
+    cands = best_rated(cands, day)
     plan = {tuple(k.split("/")): n for k, n in strategy["plan"].items() if n}
     rows, words, off = grid.build(cands, plan, seed=day["date"])
     info, arts = {x["answer"]: x for x in cands}, {a["id"]: a for a in day["articles"]}
