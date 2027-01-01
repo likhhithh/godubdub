@@ -103,8 +103,19 @@ def finish(placed):
     return rows, words
 
 
-def build(candidates, plan, seed, tries=1500):
-    """The best of many random grids: closest to the plan first, then best-rated words and most crossings.
+def crossed_share(placed):
+    """answer -> the share of its letters that belong to another word too."""
+    used = {}
+    for w, r, c, d in placed:
+        for i in range(len(w)):
+            cell = (r + STEP[d][0] * i, c + STEP[d][1] * i)
+            used[cell] = used.get(cell, 0) + 1
+    return {w: sum(used[r + STEP[d][0] * i, c + STEP[d][1] * i] > 1 for i in range(len(w))) / len(w) for w, r, c, d in placed}
+
+
+def build(candidates, plan, seed, tries=1500, chance=lambda placed: 0):
+    """The best of many random grids: highest chance of landing every fan on target (in steps of 0.05),
+    then closest to the plan, then best-rated words and most crossings.
 
     plan maps (topic, visibility) -> count; visibility may be "any".
     Returns (grid rows, words, how many words are outside the plan).
@@ -120,9 +131,9 @@ def build(candidates, plan, seed, tries=1500):
             letters = sum(len(w) for w, *_ in placed)
             filled = len({(r + STEP[d][0] * i, c + STEP[d][1] * i) for w, r, c, d in placed for i in range(len(w))})
             quality = sum(rating.get(w, 0) for w, *_ in placed)
-            score = (-off, quality + letters - filled, letters)
+            score = (round(chance(placed) * 20), -off, quality + letters - filled, letters)
             if best_score is None or score > best_score:
                 best, best_score = placed, score
         if best:
-            return *finish(best), -best_score[0]
+            return (*finish(best), -best_score[1])
     raise RuntimeError("no grid found for these candidates")

@@ -2,9 +2,9 @@
 
 Two parts:
 1. Numbers (code). From every attempt so far it estimates how often a persona solves a word whose
-   answer was in its full reading ("own"), only in a headline ("headline"), or nowhere it looked
-   ("unseen"). It then checks every possible word mix and picks the one most likely to put all three
-   personas on 5 or 6.
+   answer was in its full reading ("own"), only in a headline ("headline"), or in nothing it read,
+   split by whether crossing words reveal at least half the letters. It picks the word mix most likely
+   to put all three personas on 5 or 6, and the creator scores every possible grid with the same rates.
 2. Words (Claude). It reads the clues and guesses and rewrites a short list of clue-writing lessons.
 """
 import json
@@ -13,12 +13,14 @@ from itertools import product
 from . import llm
 from .config import CREATOR_MODEL, PERSONAS, TARGET, TOPICS, WORDS
 
+BUCKETS = ("own", "headline", "unread, open", "unread, crossed")
+
 START = {
     "version": 0,
     # No view yet on what makes a word easy: just a spread of topics.
     "plan": {"sports/any": 3, "entertainment/any": 3, "current_affairs/any": 2},
     # solved / tried counts, starting from one imaginary solve and one imaginary miss each
-    "evidence": {k: {"solved": 0, "tried": 0} for k in ("own", "headline", "unseen")},
+    "evidence": {k: {"solved": 0, "tried": 0} for k in BUCKETS},
     "lessons": [],
 }
 
@@ -46,6 +48,8 @@ def chance_on_target(probabilities):
 def best_plan(evidence):
     """Score every mix of topic x (in a headline / only in the text) and return the best."""
     rate, best = rates(evidence), None
+    unread = [evidence[k] for k in BUCKETS if k.startswith("unread")]  # crossings are not known until there is a grid
+    missing = (sum(v["solved"] for v in unread) + 1) / (sum(v["tried"] for v in unread) + 2)
     for counts in product(range(5), repeat=6):
         if sum(counts) != WORDS:
             continue
@@ -58,7 +62,7 @@ def best_plan(evidence):
             own = head[topic] + body[topic]
             other_heads = sum(head.values()) - head[topic]
             score *= chance_on_target([rate["own"]] * own + [rate["headline"]] * other_heads
-                                      + [rate["unseen"]] * (WORDS - own - other_heads))
+                                      + [missing] * (WORDS - own - other_heads))
         key = (round(score, 6), min(total) - max(total))  # ties go to the more even spread of topics
         if best is None or key > best[0]:
             best = (key, head, body)

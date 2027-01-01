@@ -2,7 +2,7 @@
 import re
 from concurrent.futures import ThreadPoolExecutor
 
-from . import grid, llm
+from . import grid, learn, llm
 from .config import CREATOR_MODEL, PERSONAS, TOPICS
 from .news import full_texts, headlines, tokens
 
@@ -88,15 +88,17 @@ def best_rated(cands, day):
     return good if len(good) >= 20 else sorted(cands, key=lambda x: -x["rating"])[:20]
 
 
-def access(day, words):
-    """For each persona and word: is the answer in their full reading, only in a headline, or unseen?
+def access(day):
+    """For each persona and answer: was it in their full reading ("own"), only in a headline ("headline"), or in nothing
+    they read? Unread words are split by whether crossing words reveal at least half the letters.
 
     This uses only the persona table in the brief, not anything about how the player works.
     """
     heads = tokens(" ".join(headlines(day)))
     own = {p: tokens(" ".join(a["title"] + " " + a["text"] for a in full_texts(day, t))) for p, (t, _) in PERSONAS.items()}
-    return {p: {w["id"]: "own" if w["answer"] in own[p] else "headline" if w["answer"] in heads else "unseen"
-                for w in words} for p in PERSONAS}
+    return lambda placed: {p: {w: "own" if w in own[p] else "headline" if w in heads else
+                               "unread, crossed" if share >= 0.5 else "unread, open"
+                               for w, share in grid.crossed_share(placed).items()} for p in PERSONAS}
 
 
 def create(day, strategy, puzzle_id):
@@ -104,7 +106,18 @@ def create(day, strategy, puzzle_id):
         cands = [x for part in pool.map(lambda t: candidates_for(day, t, strategy), TOPICS) for x in part]
     cands = best_rated(cands, day)
     plan = {tuple(k.split("/")): n for k, n in strategy["plan"].items() if n}
-    rows, words, off = grid.build(cands, plan, seed=day["date"])
+    find = access(day)
+    rate = learn.rates(strategy["evidence"])
+
+    def chance(placed):  # with no evidence yet every grid scores the same, so this does nothing in round 1
+        score = 1.0
+        for seen in find(placed).values():
+            score *= learn.chance_on_target([rate[b] for b in seen.values()])
+        return score
+
+    rows, words, off = grid.build(cands, plan, seed=day["date"], chance=chance)
+    placed = [(w["answer"], w["row"] - 1, w["col"] - 1, w["direction"]) for w in words]
+    seen, ids = find(placed), {w["answer"]: w["id"] for w in words}
     info, arts = {x["answer"]: x for x in cands}, {a["id"]: a for a in day["articles"]}
 
     entries = "\n\n".join(f"ANSWER: {w['answer']}\nDRAFT: {info[w['answer']]['clue']}\nSOURCE: "
@@ -119,6 +132,7 @@ def create(day, strategy, puzzle_id):
         w.update(clue=new if good else x["clue"], topic=x["topic"],
                  source={"title": art["title"], "url": art["url"], "published_date": day["date"]})
     puzzle = {"puzzle_id": puzzle_id, "news_date": day["date"], "grid": rows, "words": words, "plays": []}
-    notes = {"candidates": len(cands), "off_plan": off, "access": access(day, words),
+    notes = {"candidates": len(cands), "off_plan": off, "predicted_chance_all_on_target": round(chance(placed), 2),
+             "access": {p: {ids[a]: b for a, b in s.items()} for p, s in seen.items()},
              "visibility": {w["id"]: info[w["answer"]]["visibility"] for w in words}}
     return puzzle, notes

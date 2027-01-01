@@ -29,6 +29,15 @@ class Grid(unittest.TestCase):
         self.assertEqual(grid.crossings(cells, "TREND", 2, 4, "across"), 1)
 
 
+class Choice(unittest.TestCase):
+    def test_grid_choice_uses_chance_and_crossings(self):
+        placed = [("RENT", 2, 5, "down"), ("TREND", 2, 4, "across")]
+        self.assertEqual(grid.crossed_share(placed), {"RENT": 0.25, "TREND": 0.2})
+        plan = {("sports", "any"): 3, ("entertainment", "any"): 3, ("current_affairs", "any"): 2}
+        _, words, _ = grid.build(cands(), plan, 1, 300, chance=lambda p: float(any(w == "GOAL" for w, *_ in p)))
+        self.assertIn("GOAL", [w["answer"] for w in words])
+
+
 class Player(unittest.TestCase):
     day = {"articles": [{"title": "Last-ball wicket seals win", "text": "A late wicket.", "topic": "sports"},
                         {"title": "New rules", "text": "The budget is out.", "topic": "current_affairs"}]}
@@ -69,7 +78,7 @@ class Player(unittest.TestCase):
 
 class Learn(unittest.TestCase):
     def test_plan_follows_evidence(self):
-        ev = {"own": {"solved": 38, "tried": 40}, "headline": {"solved": 38, "tried": 40}, "unseen": {"solved": 0, "tried": 40}}
+        ev = {"own": {"solved": 38, "tried": 40}, "headline": {"solved": 38, "tried": 40}, "unread, open": {"solved": 0, "tried": 30}, "unread, crossed": {"solved": 3, "tried": 10}}
         plan, score = learn.best_plan(ev)
         self.assertEqual(sum(plan.values()), 8)
         self.assertGreater(score, 0.5)
