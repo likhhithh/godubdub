@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-trained-2026-12-21",
+  "news_date": "2026-12-21",
+  "grid": [
+    "####N#G##",
+    "###SAMAY#",
+    "##A#R#I#A",
+    "D#STIPEND",
+    "A#H#N#T#I",
+    "N#W#E#Y#V",
+    "I#I#####A",
+    "SUNRISERS",
+    "H#######I"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "NARINE",
+      "clue": "Sunil whose 1 for 8 helped restrict Gulf Giants in ILT20 final",
+      "topic": "sports",
+      "source": {
+        "title": "Shah Rukh Khan Celebrates Abu Dhabi Knight Riders ILT20 Title Triumph",
+        "url": "https://www.rediff.com/cricket/report/shah-rukh-khan-celebrates-abu-dhabi-knight-riders-ilt20-title-triumph/20261221.htm",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "GAIETY",
+      "clue": "Galaxy's partner at the Mumbai cinema giving Shah Rukh's 'King' 5:30am show",
+      "topic": "entertainment",
+      "source": {
+        "title": "BREAKING: Shah Rukh Khan’s King creates HISTORY at Gaiety-Galaxy; to have its earliest show in the WORLD at 5:30 am; bookings open to general public",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-shah-rukh-khans-king-creates-history-at-gaiety-galaxy-to-have-its-earliest-show-in-the-world-at-530-am-bookings-open-to-general-public/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "SAMAY",
+      "clue": "Comic Raina, joining Farah and Tanmay on Karan's Koffee couch",
+      "topic": "entertainment",
+      "source": {
+        "title": "KJo asks for prayers as Farah, Samay and Tanmay bring unfiltered banter to KWK 9",
+        "url": "https://www.indiatoday.in/entertainment/ott/story/koffee-with-karan-season-9-farah-khan-samay-raina-tanmay-bhat-unfiltered-banter-3066171-2026-12-21",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "ASHWIN",
+      "clue": "Ex-spinner predicting Virat will finish with 97 to 99 tons",
+      "topic": "sports",
+      "source": {
+        "title": "Virat Kohli will ‘finish between 97 and 99’ tons: Ravichandran Ashwin says 100-century milestone looks tough",
+        "url": "https://www.hindustantimes.com/cricket/virat-kohli-will-get-really-close-to-100-international-centuries-ravichandran-ashwin-says-former-india-captain-will-finish-between-97-and-99-tons-101797823173019.html",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "ADIVASI",
+      "clue": "Rahul Gandhi's adjournment notice concerns this community's land and forest rights",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rahul Gandhi gives adjournment notice on Adivasi rights",
+        "url": "https://www.hindustantimes.com/india-news/rahul-gandhi-gives-adjournment-notice-on-adivasi-rights-unusual-move-for-lop-101797829625875.html",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "DANISH",
+      "clue": "Nationality of Carlsberg Group, whose Indian arm's IPO drew heavy demand",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Carlsberg India IPO subscribed over 4.5x so far on Day 3; NII, retail investors lead demand",
+        "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/news/business/ipo/carlsberg-india-ipo-subscription-status-day-2-december-21-should-you-apply-or-avoid-carlsberg-ipo-14108226.html",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "STIPEND",
+      "clue": "Five-year JNU payment Kuzhalnadan offers to return if plagiarism is proved",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Keralam MLA offers to surrender JNU PhD, return 5-year stipend if plagiarism proved",
+        "url": "https://www.indiatoday.in/education-today/news/story/kerala-mla-mathew-kuzhalnadan-offers-to-surrender-jnu-phd-if-plagiarism-proved-in-thesis-3065723-2026-12-21",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "SUNRISERS",
+      "clue": "___ Hyderabad, IPL side whose CEO Kavya Maran married Anirudh",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anirudh Ravichander to reportedly receive multi-crore recording studio from wife Kavya Maran's father Kalanithi Maran as wedding gift",
+        "url": "https://www.moneycontrol.com/entertainment/anirudh-ravichander-to-reportedly-receive-multi-crore-recording-studio-from-wife-kavya-maran-s-father-kalanithi-maran-as-wedding-gift-article-14108655.html",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NARINE"
+        },
+        {
+          "word": "4D",
+          "guess": "ASHWIN"
+        },
+        {
+          "word": "3A",
+          "guess": "SAMAY"
+        },
+        {
+          "word": "2D",
+          "guess": "GAIETY"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "ADIVASI"
+        },
+        {
+          "word": "7A",
+          "guess": "STIPEND"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "SUNRISERS"
+        },
+        {
+          "word": "4D",
+          "guess": "ASHWIN"
+        },
+        {
+          "word": "3A",
+          "guess": "SAMAY"
+        },
+        {
+          "word": "2D",
+          "guess": "GAIETY"
+        },
+        {
+          "word": "5D",
+          "guess": "ADIVASI"
+        },
+        {
+          "word": "7A",
+          "guess": "STIPEND"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SAMAY"
+        },
+        {
+          "word": "2D",
+          "guess": "GAIETY"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "ADIVASI"
+        },
+        {
+          "word": "4D",
+          "guess": "ASHWIN"
+        },
+        {
+          "word": "6D",
+          "guess": "DANISH"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

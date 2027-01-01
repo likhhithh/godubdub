@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-30",
+  "grid": [
+    "FRANCESCA",
+    "##D#E####",
+    "#VAANAM##",
+    "##N#T#Y##",
+    "##I#U#S##",
+    "####R#A##",
+    "DHANIYA##",
+    "U###O####",
+    "O#BENGALI"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "FRANCESCA",
+      "clue": "First name of Gucci's chief, sorry after saying buyers felt ripped off",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘We milked them like cows’: Kering CEO apologises after calling Gucci’s crazy",
+        "url": "https://economictimes.indiatimes.com/news/international/business/we-milked-them-like-cows-kering-ceo-apologises-after-calling-guccis-crazy-rich-customers-ill-in-leaked-remarks/articleshow/137175677.cms?from=mdr",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "ADANI",
+      "clue": "Group rejecting Congress charge that 1.5 lakh Adivasi acres were gifted to it",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Adani Group rejects Congress charge, calls 1.5-lakh-acre land allegation a misrepresentation of facts",
+        "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/news/business/adani-group-rejects-congress-charge-calls-1-5-lakh-acre-land-allegation-a-misrepresentation-of-facts-14114070.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "CENTURION",
+      "clue": "Venue of England's defeat that, with the MCG draw, reshuffled WTC standings",
+      "topic": "sports",
+      "source": {
+        "title": "WTC Scenarios: South Africa eye another final; India’s faint hopes alive",
+        "url": "https://www.cricbuzz.com/cricket-news/141476/wtc-scenarios-south-africa-eye-another-final-indias-faint-hopes-alive-cricbuzzcom",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "VAANAM",
+      "clue": "Irandu ___, the Tamil sleeper that overtook a Shah Rukh juggernaut",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tamil sleeper hit Irandu Vaanam outearns Bollywood star vehicle King at the box office despite having fewer shows",
+        "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/tamil-vishnu-vishal-mamitha-baiju-irandu-vaanam-outearns-shah-rukh-khan-suhana-king-box-office-despite-fewer-shows-101798636942465.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "MYSAA",
+      "clue": "Rashmika Mandanna drama for which Eetha's success paves the way",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shraddha Kapoor's Eetha Paves The Way for Rashmika Mandanna's Mysaa",
+        "url": "https://m.rediff.com/movies/report/shraddha-kapoors-eetha-paves-the-way-for-rashmika-mandannas-mysaa/20261230.htm",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "DHANIYA",
+      "clue": "Garnish behind a Rs 31,533 spend in the Blinkit-Zepto shopping story",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rs 3.86 Lakh Single Order, Rs 1.54 Lakh In Tips And Rs 31,533 On Dhaniya: How India Shopped On Blinkit, Zepto In 2026",
+        "url": "https://www.ndtv.com/offbeat/rs-3-86-lakh-single-order-rs-1-54-lakh-in-tips-and-rs-31-533-on-dhaniya-how-india-shopped-on-blinkit-zepto-in-2026-12532330",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 7,
+      "col": 1,
+      "answer": "DUO",
+      "clue": "Article's tag for the Kiwis in that viral Boxing Day Test exchange",
+      "topic": "sports",
+      "source": {
+        "title": "Nathan Smith's Mysterious Exchange With Devon Conway Caught On Camera, Video Goes Viral",
+        "url": "https://www.news18.com/cricket/nathan-smiths-mysterious-exchange-with-devon-conway-caught-on-camera-video-goes-viral-10489803.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "BENGALI",
+      "clue": "Community of the women shown fighting Shah Rukh in a disputed King scene",
+      "topic": "entertainment",
+      "source": {
+        "title": "King box office collection day 7: Shah Rukh Khan film crosses ₹200 crore but fails to show any growth midweek",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/king-box-office-collection-day-7-shah-rukh-khan-film-crosses-200-crore-but-fails-to-show-any-growth-midweek-suhana-khan-siddharth-anand-101798649223642.html",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "CENTURION"
+        },
+        {
+          "word": "4A",
+          "guess": "VAANAM"
+        },
+        {
+          "word": "2D",
+          "guess": "ADANI"
+        },
+        {
+          "word": "5D",
+          "guess": "MYSAA"
+        },
+        {
+          "word": "6A",
+          "guess": "DHANIYA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "DUO"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ADANI"
+        },
+        {
+          "word": "5D",
+          "guess": "MYSAA"
+        },
+        {
+          "word": "7A",
+          "guess": "BENGALI"
+        },
+        {
+          "word": "4A",
+          "guess": "VAANAM"
+        },
+        {
+          "word": "6A",
+          "guess": "DHANIYA"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ADANI"
+        },
+        {
+          "word": "1A",
+          "guess": "FRANCESCA"
+        },
+        {
+          "word": "4A",
+          "guess": "VAANAM"
+        },
+        {
+          "word": "5D",
+          "guess": "MYSAA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "DHANIYA"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

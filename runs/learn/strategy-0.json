@@ -1,0 +1,27 @@
+{
+  "version": 0,
+  "plan": {
+    "sports/any": 3,
+    "entertainment/any": 3,
+    "current_affairs/any": 2
+  },
+  "evidence": {
+    "own": {
+      "solved": 0,
+      "tried": 0
+    },
+    "headline": {
+      "solved": 0,
+      "tried": 0
+    },
+    "unread, open": {
+      "solved": 0,
+      "tried": 0
+    },
+    "unread, crossed": {
+      "solved": 0,
+      "tried": 0
+    }
+  },
+  "lessons": []
+}

@@ -1,0 +1,34 @@
+{
+  "version": 5,
+  "plan": {
+    "sports/headline": 1,
+    "entertainment/headline": 2,
+    "current_affairs/headline": 2,
+    "sports/body": 1,
+    "entertainment/body": 1,
+    "current_affairs/body": 1
+  },
+  "evidence": {
+    "own": {
+      "solved": 42,
+      "tried": 42
+    },
+    "headline": {
+      "solved": 46,
+      "tried": 46
+    },
+    "unread, open": {
+      "solved": 0,
+      "tried": 32
+    },
+    "unread, crossed": {
+      "solved": 0,
+      "tried": 0
+    }
+  },
+  "lessons": [
+    "When the answer is in a headline, point clearly to that story's person or event so headline-only readers can connect the two.",
+    "When the answer is only in the article body, anchor the clue in specific details from that article so its readers can confirm the answer.",
+    "For body-only answers, rely on the article's own facts rather than adding wordplay or general-knowledge hints that open another route to the answer."
+  ]
+}

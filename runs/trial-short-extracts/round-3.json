@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-28",
+  "grid": [
+    "##INFOSYS",
+    "A#####H#A",
+    "G##RETAIL",
+    "E#####N#M",
+    "N##DEVARA",
+    "T##U##K#N",
+    "SRINAGAR#",
+    "###E#####",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "INFOSYS",
+      "clue": "IT firm weighing 4-6% hikes, with revision letters via its eDocket portal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "6% across job levels, pay arrears in January",
+        "url": "https://www.moneycontrol.com/news/business/information-technology/infosys-may-give-average-salary-hikes-of-4-6-across-job-levels-pay-arrears-in-january-14112278.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "SHANAKA",
+      "clue": "Sri Lankan ex-skipper who calls Sooryavanshi a \"special talent\"",
+      "topic": "sports",
+      "source": {
+        "title": "RR Teammate Shanaka: Vaibhav Sooryavanshi Doesn't Care Who The Bowler Is",
+        "url": "https://www.rediff.com/cricket/report/rr-teammate-shanaka-vaibhav-sooryavanshi-doesnt-care-who-the-bowler-is/20261228.htm",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "SALMAN",
+      "clue": "Maatrubhumi's leading man; director Apoorva Lakhia calls its box-office failure a lesson",
+      "topic": "entertainment",
+      "source": {
+        "title": "Maatrubhumi director Apoorva Lakhia REACTS to Salman Khan-starrer’s box-office failure: “It’s a lesson one learns to live with”",
+        "url": "https://www.bollywoodhungama.com/news/features/maatrubhumi-director-apoorva-lakhia-reacts-to-salman-khan-starrers-box-office-failure-its-a-lesson-one-learns-to-live-with/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "AGENTS",
+      "clue": "AI helpers that Microsoft is putting inside rule-bound containers on Windows",
+      "topic": "current_affairs",
+      "source": {
+        "title": "A year after Windows head Pavan Davuluri faced ‘hate’ for calling Windows an ‘Agentic OS’, he admits AI Agents are a ‘problem’ on Windows, so Microsoft is putting them inside containers with rules the",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/a-year-after-windows-head-pavan-davuluri-faced-hate-for-calling-windows-an-agentic-os-he-admits-ai-agents-are-a-problem-on-windows-so-microsoft-is-putting-them-inside-containers-with-rules-they-cannot-change/articleshow/137098167.cms",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "RETAIL",
+      "clue": "Small investors' portion of Shriram Food's IPO, 48% booked on day one",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Shriram Food Industry IPO subscribed nearly 3x on opening day; retail portion booked 48%",
+        "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/news/business/ipo/shriram-food-industry-ipo-subscribed-52-so-far-on-day-1-qib-portion-booked-nearly-8-times-14112325.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "DEVARA",
+      "clue": "Film whose Chuttamalle song was AI-morphed, prompting a Hyderabad police case",
+      "topic": "entertainment",
+      "source": {
+        "title": "Police say arrests have been made in Janhvi Kapoor, Jr NTR's Chuttamalle song AI deepfake case",
+        "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/police-say-arrests-have-been-made-in-janhvi-kapoor-jr-ntr-chuttamalle-song-ai-deepfake-case-101798464854258.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "DUNE",
+      "clue": "Sci-fi saga whose Part Three netted ₹35.23 crore in India in 10 days",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dune: Part Three Box Office Collection Day 11",
+        "url": "https://www.sacnilk.com/quicknews/Dune_Part_Three_2026_Box_Office_Collection_Day_11",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "SRINAGAR",
+      "clue": "City whose \"Veer\" side met Tiigers of Kolkata in ISPL's 40th match",
+      "topic": "sports",
+      "source": {
+        "title": "Indian Street Premier League",
+        "url": "https://www.espn.in/cricket/series/23175/scorecard/1564807/srinagar-ke-veer-vs-tiigers-of-kolkata-40th-match-indian-street-premier-league-2026-27",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SHANAKA"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "5A",
+          "guess": "RETAIL"
+        },
+        {
+          "word": "7A",
+          "guess": "SRINAGAR"
+        },
+        {
+          "word": "4D",
+          "guess": "AGENTS"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "SALMAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SHANAKA"
+        },
+        {
+          "word": "6A",
+          "guess": "DEVARA"
+        },
+        {
+          "word": "3D",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "5A",
+          "guess": "RETAIL"
+        },
+        {
+          "word": "4D",
+          "guess": "AGENTS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "1A",
+          "guess": "INFOSYS"
+        },
+        {
+          "word": "5A",
+          "guess": "RETAIL"
+        },
+        {
+          "word": "2D",
+          "guess": "SHANAKA"
+        },
+        {
+          "word": "3D",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "4D",
+          "guess": "AGENTS"
+        },
+        {
+          "word": "6A",
+          "guess": "DEVARA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

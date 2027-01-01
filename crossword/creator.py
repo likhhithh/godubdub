@@ -34,6 +34,11 @@ Never mention the article, report or headline itself. Use a fill-in-the-blank fo
 Follow the house lessons if any are given. Reply with JSON only: {"clues": {"ANSWER": "final clue"}}"""
 
 
+# Scandal and family rows: news, but not fun to solve
+UNKIND = re.compile(r"\b(estranged|divorc\w*|smear\w*|alleg\w*|affair|incest\w*|misogyn\w*|sexual\w*|nude|obscen\w*|"
+                    r"married (his|her) (daughter|son)|dowry|custody|bodysham\w*|slur\w*|leaked)\b", re.I)
+
+
 def lessons_text(strategy):
     if not strategy["lessons"]:
         return ""
@@ -84,6 +89,7 @@ def best_rated(cands, day):
     ratings = llm.ask(CREATOR_MODEL, JUDGE_SYSTEM, listing).get("ratings", {})
     for x in cands:
         x["rating"] = int(ratings.get(x["answer"], 1))
+    cands = [x for x in cands if not UNKIND.search(f"{x['answer']} {x['clue']} {titles[x['article']]}")]
     good = [x for x in cands if x["rating"] >= 3]
     return good if len(good) >= 20 else sorted(cands, key=lambda x: -x["rating"])[:20]
 
@@ -128,7 +134,7 @@ def create(day, strategy, puzzle_id):
     for w in words:
         x = info[w["answer"]]
         art, new = arts[x["article"]], str(edited.get(w["answer"], "")).strip()
-        good = clue_ok(w["answer"], new) and not (tokens(new) & answers)
+        good = clue_ok(w["answer"], new) and not UNKIND.search(new) and not (tokens(new) & answers)
         w.update(clue=new if good else x["clue"], topic=x["topic"],
                  source={"title": art["title"], "url": art["url"], "published_date": day["date"]})
     puzzle = {"puzzle_id": puzzle_id, "news_date": day["date"], "grid": rows, "words": words, "plays": []}

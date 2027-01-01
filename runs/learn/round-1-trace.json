@@ -1,0 +1,250 @@
+{
+  "notes": {
+    "candidates": 27,
+    "off_plan": 0,
+    "predicted_chance_all_on_target": 0.04,
+    "access": {
+      "sports_fan": {
+        "1D": "unread, open",
+        "2A": "unread, open",
+        "2D": "own",
+        "3D": "headline",
+        "4A": "unread, open",
+        "5D": "own",
+        "6A": "own",
+        "7A": "headline"
+      },
+      "entertainment_fan": {
+        "1D": "own",
+        "2A": "unread, open",
+        "2D": "headline",
+        "3D": "own",
+        "4A": "unread, open",
+        "5D": "headline",
+        "6A": "headline",
+        "7A": "own"
+      },
+      "current_affairs_fan": {
+        "1D": "unread, open",
+        "2A": "own",
+        "2D": "headline",
+        "3D": "headline",
+        "4A": "own",
+        "5D": "headline",
+        "6A": "headline",
+        "7A": "headline"
+      }
+    },
+    "visibility": {
+      "1D": "body",
+      "2A": "body",
+      "2D": "headline",
+      "3D": "headline",
+      "4A": "body",
+      "5D": "headline",
+      "6A": "headline",
+      "7A": "headline"
+    },
+    "full_text": true
+  },
+  "trace": {
+    "sports_fan": [
+      {
+        "word": "5D",
+        "letters_seen": "_____",
+        "wanted_to_say": "SIRAJ",
+        "evidence": "Travis Head describes Mohammed Siraj as a fierce competitor on the field but a nice person off it",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6A",
+        "letters_seen": "______I",
+        "wanted_to_say": "SHAFALI",
+        "evidence": "vice-captain Shafali anchoring the chase with an unbeaten 61",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "_____A___",
+        "wanted_to_say": "SHREYANKA",
+        "evidence": "Shreyanka Patil smashed 31 runs in an over",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "3D",
+        "letters_seen": "_______",
+        "wanted_to_say": "MONSTER",
+        "evidence": "Salman Khan’s Monster is 85% complete; actor has just 10 days of shoot left",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7A",
+        "letters_seen": "___K_A_E",
+        "wanted_to_say": "NECKLACE",
+        "evidence": "100-carat Lorraine Schwartz diamond necklace",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2A",
+        "letters_seen": "S____",
+        "wanted_to_say": "SEATS",
+        "evidence": "Seat-sharing talks with SP ‘moving in right direction’",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "4A",
+        "letters_seen": "___E_",
+        "wanted_to_say": "FARES",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "1D",
+        "letters_seen": "_____A",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "1D",
+        "letters_seen": "______",
+        "wanted_to_say": "SUHANA",
+        "evidence": "starring Shah Rukh Khan and his daughter Suhana Khan in the leading roles",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7A",
+        "letters_seen": "________",
+        "wanted_to_say": "NECKLACE",
+        "evidence": "Kim Kardashian's 100-carat Lorraine Schwartz diamond necklace worth around ₹13.5 crore steals the show",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "3D",
+        "letters_seen": "_____E_",
+        "wanted_to_say": "MONSTER",
+        "evidence": "Salman Khan’s Monster is 85% complete; actor has just 10 days of shoot left",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6A",
+        "letters_seen": "__A____",
+        "wanted_to_say": "SHAFALI",
+        "evidence": "IND vs SA Women 1st T20I: Shafali Slams Fifty As India Women Outclass South Africa By 5 Wickets",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "_____A_K_",
+        "wanted_to_say": "SHREYANKA",
+        "evidence": "Shreyanka Patil sets World record in women's List A cricket",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2A",
+        "letters_seen": "S____",
+        "wanted_to_say": "SEATS",
+        "evidence": "Seat-sharing talks with SP ‘moving in right direction’, picture to become clear next week",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "5D",
+        "letters_seen": "_I_A_",
+        "wanted_to_say": "SIRAJ",
+        "evidence": "Rivalry With Mohammed Siraj",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4A",
+        "letters_seen": "_A_E_",
+        "wanted_to_say": "FARES",
+        "evidence": "lukewarm response prompts corridor rejig plan",
+        "allowed_because": null,
+        "right": false
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "7A",
+        "letters_seen": "________",
+        "wanted_to_say": "NECKLACE",
+        "evidence": "Kim Kardashian's 100-carat Lorraine Schwartz diamond necklace",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "_______K_",
+        "wanted_to_say": "SHREYANKA",
+        "evidence": "Shreyanka Patil sets World record in women's List A cricket",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2A",
+        "letters_seen": "S____",
+        "wanted_to_say": "SEATS",
+        "evidence": "SP-Congress seat-sharing talks to get momentum in next week",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "3D",
+        "letters_seen": "_____E_",
+        "wanted_to_say": "MONSTER",
+        "evidence": "Salman Khan’s Monster is 85% complete; actor has just 10 days of shoot left",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4A",
+        "letters_seen": "___E_",
+        "wanted_to_say": "FARES",
+        "evidence": "the steep fares discouraged commuters from using the service",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "5D",
+        "letters_seen": "___A_",
+        "wanted_to_say": "SIRAJ",
+        "evidence": "Rivalry With Mohammed Siraj",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6A",
+        "letters_seen": "____A_I",
+        "wanted_to_say": "SHAFALI",
+        "evidence": "Shafali Slams Fifty As India Women Outclass South Africa By 5 Wickets",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1D",
+        "letters_seen": "_____A",
+        "wanted_to_say": "SUHANA",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ]
+  }
+}

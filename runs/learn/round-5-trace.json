@@ -1,0 +1,250 @@
+{
+  "notes": {
+    "candidates": 30,
+    "off_plan": 3,
+    "predicted_chance_all_on_target": 0.25,
+    "access": {
+      "sports_fan": {
+        "1A": "headline",
+        "2D": "own",
+        "3A": "own",
+        "4A": "unread, open",
+        "5D": "headline",
+        "6D": "headline",
+        "7A": "unread, open",
+        "8A": "own"
+      },
+      "entertainment_fan": {
+        "1A": "own",
+        "2D": "unread, crossed",
+        "3A": "headline",
+        "4A": "unread, open",
+        "5D": "own",
+        "6D": "own",
+        "7A": "unread, open",
+        "8A": "unread, open"
+      },
+      "current_affairs_fan": {
+        "1A": "headline",
+        "2D": "unread, crossed",
+        "3A": "headline",
+        "4A": "own",
+        "5D": "headline",
+        "6D": "headline",
+        "7A": "own",
+        "8A": "unread, open"
+      }
+    },
+    "visibility": {
+      "1A": "headline",
+      "2D": "body",
+      "3A": "headline",
+      "4A": "body",
+      "5D": "headline",
+      "6D": "headline",
+      "7A": "body",
+      "8A": "body"
+    },
+    "full_text": true
+  },
+  "trace": {
+    "sports_fan": [
+      {
+        "word": "3A",
+        "letters_seen": "_______",
+        "wanted_to_say": "CARLSEN",
+        "evidence": "Magnus Carlsen won his record-extending 10th world blitz chess title in Istanbul on Wednesday.",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "8A",
+        "letters_seen": "____",
+        "wanted_to_say": "RAZA",
+        "evidence": "Zimbabwe captain Sikandar Raza is looking forward to the teams return to India",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "__L__",
+        "wanted_to_say": "SOLAN",
+        "evidence": "Solan plundered an astonishing 66 runs from a single over against Hamirpur",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5D",
+        "letters_seen": "_____",
+        "wanted_to_say": "KIRIK",
+        "evidence": "Kirik Party completing 10 years of release",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7A",
+        "letters_seen": "_R_____",
+        "wanted_to_say": "ARTEMIS",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "1A",
+        "letters_seen": "____S___",
+        "wanted_to_say": "DOOMSDAY",
+        "evidence": "Avengers: Doomsday Box Office Collection Day 14",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6D",
+        "letters_seen": "____A",
+        "wanted_to_say": "MYSAA",
+        "evidence": "Shraddha Kapoor's Eetha Paves The Way for Rashmika Mandanna's Mysaa",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4A",
+        "letters_seen": "__K_N_",
+        "wanted_to_say": "TOKENS",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "3A",
+        "letters_seen": "_______",
+        "wanted_to_say": "CARLSEN",
+        "evidence": "Carlsen Wins 10th World Blitz Title",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1A",
+        "letters_seen": "________",
+        "wanted_to_say": "DOOMSDAY",
+        "evidence": "Avengers: Doomsday Box Office Collection Day 14",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5D",
+        "letters_seen": "_____",
+        "wanted_to_say": "KIRIK",
+        "evidence": "The much-loved campus drama Kirik Party completed 10 years on December 30, 2026.",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6D",
+        "letters_seen": "_____",
+        "wanted_to_say": "MYSAA",
+        "evidence": "Rashmika Mandannas upcoming film Mysaa is a gritty action drama",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4A",
+        "letters_seen": "__K___",
+        "wanted_to_say": "TOKENS",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "8A",
+        "letters_seen": "___A",
+        "wanted_to_say": "RAZA",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "7A",
+        "letters_seen": "_R____S",
+        "wanted_to_say": "ARTEMIS",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "2D",
+        "letters_seen": "S_L__",
+        "wanted_to_say": "SOLAN",
+        "evidence": "66 runs in a single over! Himachal Pradesh youngster",
+        "allowed_because": null,
+        "right": false
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "3A",
+        "letters_seen": "_______",
+        "wanted_to_say": "CARLSEN",
+        "evidence": "Carlsen Wins 10th World Blitz Title, Indian GMs Miss Semifinals",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4A",
+        "letters_seen": "______",
+        "wanted_to_say": "TOKENS",
+        "evidence": "the units of text AI companies charge by",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7A",
+        "letters_seen": "_______",
+        "wanted_to_say": "ARTEMIS",
+        "evidence": "Nasa's Artemis II mission carried four astronauts around the Moon.",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5D",
+        "letters_seen": "K_R__",
+        "wanted_to_say": "KIRIK",
+        "evidence": "Kirik Party completing 10 years of release",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1A",
+        "letters_seen": "________",
+        "wanted_to_say": "DOOMSDAY",
+        "evidence": "Avengers: Doomsday Box Office Collection Day 14",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6D",
+        "letters_seen": "__S__",
+        "wanted_to_say": "MYSAA",
+        "evidence": "Shraddha Kapoor's Eetha Paves The Way for Rashmika Mandanna's Mysaa",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "8A",
+        "letters_seen": "___A",
+        "wanted_to_say": "VISA",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "2D",
+        "letters_seen": "S_L_N",
+        "wanted_to_say": "SOLAN",
+        "evidence": "",
+        "allowed_because": "crossing letters",
+        "right": true
+      }
+    ]
+  }
+}

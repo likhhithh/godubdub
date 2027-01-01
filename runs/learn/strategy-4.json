@@ -1,0 +1,37 @@
+{
+  "version": 4,
+  "plan": {
+    "sports/headline": 1,
+    "entertainment/headline": 2,
+    "current_affairs/headline": 2,
+    "sports/body": 1,
+    "entertainment/body": 1,
+    "current_affairs/body": 1
+  },
+  "evidence": {
+    "own": {
+      "solved": 32,
+      "tried": 33
+    },
+    "headline": {
+      "solved": 38,
+      "tried": 39
+    },
+    "unread, open": {
+      "solved": 0,
+      "tried": 24
+    },
+    "unread, crossed": {
+      "solved": 0,
+      "tried": 0
+    }
+  },
+  "lessons": [
+    "For a body-only answer, build the clue on a fact the article states plainly, so a full reader can confirm the word.",
+    "Check that every descriptive phrase in the clue matches what the article says about the answer itself, without stretching or embellishing it.",
+    "For a headline answer, add a story detail that points to that headline, so readers who saw only the headline can recognise the answer.",
+    "When a headline answer is a common noun, echo the headline's context so readers can confirm that exact word over related terms.",
+    "Do not rely on general knowledge or clever hints to make an unread body-only answer solvable, because solvers may leave unconfirmed guesses blank.",
+    "Name the person, event or setting from the story, so the solver knows which article backs the answer."
+  ]
+}

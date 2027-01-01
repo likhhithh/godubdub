@@ -1,0 +1,250 @@
+{
+  "notes": {
+    "candidates": 33,
+    "off_plan": 0,
+    "predicted_chance_all_on_target": 0.51,
+    "access": {
+      "sports_fan": {
+        "1D": "own",
+        "2D": "own",
+        "3D": "headline",
+        "4A": "headline",
+        "5D": "headline",
+        "6A": "headline",
+        "7D": "unread, open",
+        "8A": "unread, open"
+      },
+      "entertainment_fan": {
+        "1D": "unread, open",
+        "2D": "headline",
+        "3D": "headline",
+        "4A": "headline",
+        "5D": "own",
+        "6A": "own",
+        "7D": "own",
+        "8A": "unread, open"
+      },
+      "current_affairs_fan": {
+        "1D": "unread, open",
+        "2D": "headline",
+        "3D": "own",
+        "4A": "own",
+        "5D": "headline",
+        "6A": "headline",
+        "7D": "unread, open",
+        "8A": "own"
+      }
+    },
+    "visibility": {
+      "1D": "body",
+      "2D": "headline",
+      "3D": "headline",
+      "4A": "headline",
+      "5D": "headline",
+      "6A": "headline",
+      "7D": "body",
+      "8A": "body"
+    },
+    "full_text": true
+  },
+  "trace": {
+    "sports_fan": [
+      {
+        "word": "2D",
+        "letters_seen": "____",
+        "wanted_to_say": "IYER",
+        "evidence": "India captain Shreyas Iyer surpassed Babar Azam to claim the record for most T20 runs by an Asian captain in a calendar year",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4A",
+        "letters_seen": "_____E__",
+        "wanted_to_say": "CONGRESS",
+        "evidence": "Congress explores Plan-B ahead of UP polls amid strains with SP",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1D",
+        "letters_seen": "__C__",
+        "wanted_to_say": "RICHA",
+        "evidence": "Richa Ghosh sealed the victory with a six",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5D",
+        "letters_seen": "S___",
+        "wanted_to_say": "SARA",
+        "evidence": "Sara Ali Khan buys her first home, performs Ganesh Puja",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6A",
+        "letters_seen": "______A_",
+        "wanted_to_say": "DOOMSDAY",
+        "evidence": "Avengers: Doomsday Box Office Collection Day 11",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "3D",
+        "letters_seen": "_N__O__",
+        "wanted_to_say": "UNICORN",
+        "evidence": "A surprise 2026 unicorn could be the start of something much bigger",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7D",
+        "letters_seen": "D___",
+        "wanted_to_say": "DUNE",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "8A",
+        "letters_seen": "__N_",
+        "wanted_to_say": "ZINC",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "6A",
+        "letters_seen": "________",
+        "wanted_to_say": "DOOMSDAY",
+        "evidence": "On Day 11, Avengers: Doomsday collected a net of ₹14.05 Cr across 6,136 shows",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5D",
+        "letters_seen": "___A",
+        "wanted_to_say": "SARA",
+        "evidence": "Sara Ali Khan buys her first home, performs Ganesh Puja",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7D",
+        "letters_seen": "D___",
+        "wanted_to_say": "DUNE",
+        "evidence": "The arrival of Avengers: Doomsday and Dune: Part Three",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4A",
+        "letters_seen": "_______S",
+        "wanted_to_say": "CONGRESS",
+        "evidence": "Congress explores Plan-B ahead of UP polls amid strains with SP: Sources",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "__E_",
+        "wanted_to_say": "IYER",
+        "evidence": "Shreyas Iyer Breaks Babar Azam's Record With 2026 T20 Run-Spree",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1D",
+        "letters_seen": "__C__",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "3D",
+        "letters_seen": "_N__O__",
+        "wanted_to_say": "UNICORN",
+        "evidence": "A surprise 2026 unicorn could be the start of something much bigger",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "8A",
+        "letters_seen": "__N_",
+        "wanted_to_say": "ZINC",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "8A",
+        "letters_seen": "____",
+        "wanted_to_say": "ZINC",
+        "evidence": "Zinc is up approximately 16% in 2026, making it the only major metal among those tracked to deliver positive annual returns.",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "____",
+        "wanted_to_say": "IYER",
+        "evidence": "Shreyas Iyer Breaks Babar Azam's Record With 2026 T20 Run-Spree",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "3D",
+        "letters_seen": "______N",
+        "wanted_to_say": "UNICORN",
+        "evidence": "Noida-based Raphe mPhibr became India's first defence-tech unicorn",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5D",
+        "letters_seen": "____",
+        "wanted_to_say": "SARA",
+        "evidence": "Sara Ali Khan buys her first home, performs Ganesh Puja",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4A",
+        "letters_seen": "__N__E_S",
+        "wanted_to_say": "CONGRESS",
+        "evidence": "The Congress is exploring a 'Plan-B', an alliance with Bihar-based Vikasheel Insan Party (VIP) led by Mukesh Sahani",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6A",
+        "letters_seen": "_O____A_",
+        "wanted_to_say": "DOOMSDAY",
+        "evidence": "Avengers: Doomsday Box Office Collection Day 11",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1D",
+        "letters_seen": "__C__",
+        "wanted_to_say": "RICHA",
+        "evidence": "SOuth Africa vs India, 1st T20I: Mandhana lauds Shafali Verma's 'mature innings'",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "7D",
+        "letters_seen": "D___",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ]
+  }
+}

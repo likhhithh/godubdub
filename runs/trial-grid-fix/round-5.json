@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-30",
+  "grid": [
+    "SOLAN####",
+    "H####K###",
+    "ARTEMIS##",
+    "M####N###",
+    "I####GOA#",
+    "#######D#",
+    "#PADIKKAL",
+    "#######N#",
+    "###GUCCI#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "SOLAN",
+      "clue": "Namhey Mittal's side, which plundered 66 off one Under-14 over",
+      "topic": "sports",
+      "source": {
+        "title": "66 runs in a single over! Himachal Pradesh youngster pulls off astonishing feat in U14 tournament",
+        "url": "https://www.hindustantimes.com/cricket/66-runs-in-a-single-over-himachal-pradesh-youngster-pulls-off-astonishing-feat-in-u14-tournament-101798631124068.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "SHAMI",
+      "clue": "Pacer who hints Gambhir's likes and dislikes explain his India snub",
+      "topic": "sports",
+      "source": {
+        "title": "‘It's his likes and dislikes’: Mohammed Shami hints at Gautam Gambhir's role in his India snub",
+        "url": "https://www.hindustantimes.com/cricket/its-his-likes-and-dislikes-mohammed-shami-hints-at-gautam-gambhirs-role-in-his-india-snub-101798602451563.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "KING",
+      "clue": "Shah Rukh film past ₹200 crore but stalling midweek",
+      "topic": "entertainment",
+      "source": {
+        "title": "King box office collection day 7: Shah Rukh Khan film crosses ₹200 crore but fails to show any growth midweek",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/king-box-office-collection-day-7-shah-rukh-khan-film-crosses-200-crore-but-fails-to-show-any-growth-midweek-suhana-khan-siddharth-anand-101798649223642.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "ARTEMIS",
+      "clue": "NASA Moon programme that took astronauts farther from Earth than ever",
+      "topic": "current_affairs",
+      "source": {
+        "title": "From AI agents that slipped past safeguards and machines tackling century-old mathematical puzzles to a $6.3 billion crypto heist and Apple's first foldable iPhone: 10 technology stories that made 202",
+        "url": "https://timesofindia.indiatimes.com/technology/aiq/from-ai-agents-that-slipped-past-safeguards-and-machines-tackling-century-old-mathematical-puzzles-to-a-6-3-billion-crypto-heist-and-apples-first-foldable-iphone-10-technology-stories-that-made-2026-a-year-of-extraordinary-breakthroughs-and-uncomfortable-questions/articleshow/137149660.cms",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "GOA",
+      "clue": "Where Allu Arjun partied with Tamannaah before New Year",
+      "topic": "entertainment",
+      "source": {
+        "title": "Allu Arjun parties with Tamannaah Bhatia, Rakul Preet Singh in Goa ahead of New Year; heads on a family vacation later",
+        "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/allu-arjun-parties-with-tamannaah-bhatia-rakul-preet-singh-in-goa-ahead-of-new-year-heads-on-a-family-vacation-later-101798621084467.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "ADANI",
+      "clue": "Group saying Congress's 1.5-lakh-acre list muddles projects with land ownership",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Adani Group rejects Congress charge, calls 1.5-lakh-acre land allegation a misrepresentation of facts",
+        "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/news/business/adani-group-rejects-congress-charge-calls-1-5-lakh-acre-land-allegation-a-misrepresentation-of-facts-14114070.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "PADIKKAL",
+      "clue": "Left-hander with a Galle 167 among 488 runs, none at home",
+      "topic": "sports",
+      "source": {
+        "title": "Men's Test XI of 2026: Beyond runs and wickets, picking the players who made the biggest difference throughout the year",
+        "url": "https://www.hindustantimes.com/cricket/mens-test-xi-of-2026-beyond-runs-and-wickets-picking-the-players-who-made-the-biggest-difference-throughout-the-year-101798293587378.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "GUCCI",
+      "clue": "Label whose big spenders Kering's boss apologised for likening to cows",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘We milked them like cows’: Kering CEO apologises after calling Gucci’s crazy",
+        "url": "https://economictimes.indiatimes.com/news/international/business/we-milked-them-like-cows-kering-ceo-apologises-after-calling-guccis-crazy-rich-customers-ill-in-leaked-remarks/articleshow/137175677.cms?from=mdr",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SOLAN"
+        },
+        {
+          "word": "7A",
+          "guess": "GUCCI"
+        },
+        {
+          "word": "1D",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "6A",
+          "guess": "PADIKKAL"
+        },
+        {
+          "word": "4A",
+          "guess": "GOA"
+        },
+        {
+          "word": "2D",
+          "guess": "KING"
+        },
+        {
+          "word": "5D",
+          "guess": "ADANI"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "GOA"
+        },
+        {
+          "word": "7A",
+          "guess": "GUCCI"
+        },
+        {
+          "word": "2D",
+          "guess": "KING"
+        },
+        {
+          "word": "1D",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "5D",
+          "guess": "ADANI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "GOA"
+        },
+        {
+          "word": "5D",
+          "guess": "ADANI"
+        },
+        {
+          "word": "2D",
+          "guess": "KING"
+        },
+        {
+          "word": "3A",
+          "guess": "ARTEMIS"
+        },
+        {
+          "word": "7A",
+          "guess": "GUCCI"
+        },
+        {
+          "word": "1D",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

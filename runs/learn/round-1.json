@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-26",
+  "grid": [
+    "##S#SEATS",
+    "##U#H####",
+    "##H#R###M",
+    "#FARES##O",
+    "##N#Y#S#N",
+    "SHAFALI#S",
+    "####N#R#T",
+    "#NECKLACE",
+    "####A#J#R"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "SUHANA",
+      "clue": "Shah Rukh's daughter, sharing the big screen with him in King",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box Office Collection Day 3",
+        "url": "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_3",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "SEATS",
+      "clue": "What the Congress and SP are haggling over before polls",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Seat-sharing talks with SP ‘moving in right direction’, picture to become clear next week: Congress's UP in-charge",
+        "url": "https://www.hindustantimes.com/india-news/seat-sharing-talks-with-sp-moving-in-right-direction-picture-to-become-clear-next-week-congress-up-in-charge-rajendra-pal-gautam-101798296727194.html",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "SHREYANKA",
+      "clue": "Patil who plundered 31 runs in a single over",
+      "topic": "sports",
+      "source": {
+        "title": "Shreyanka Patil sets World record in women's List A cricket",
+        "url": "https://m.rediff.com/cricket/report/shreyanka-patil-sets-world-record-in-womens-list-a-cricket/20261226.htm",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "MONSTER",
+      "clue": "Salman's next, with just ten days of shooting left",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan’s Monster is 85% complete; actor has just 10 days of shoot left, film to wrap by January-end 2027",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/salman-khans-monster-is-85-complete-actor-has-just-10-days-of-shoot-left-film-to-wrap-by-january-end-2027/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "FARES",
+      "clue": "Steep ones left Chennai's cool new local trains short of takers",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Chennai-Arakkonam AC EMU trial run ends, lukewarm response prompts corridor rejig plan",
+        "url": "https://www.dtnext.in/news/chennai/chennai-arakkonam-ac-emu-trial-run-ends-lukewarm-response-prompts-corridor-rejig-plan",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "SIRAJ",
+      "clue": "India quick whom Travis Head calls fierce, yet nice off-field",
+      "topic": "sports",
+      "source": {
+        "title": "Rivalry With Mohammed Siraj",
+        "url": "https://m.rediff.com/cricket/report/travis-head-discusses-fierce-rivalry-with-mohammed-siraj-ahead-of-border-gavaskar-trophy/20261226.htm",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "SHAFALI",
+      "clue": "Vice-captain whose unbeaten 61 steered the chase against South Africa",
+      "topic": "sports",
+      "source": {
+        "title": "IND vs SA Women 1st T20I: Shafali Slams Fifty As India Women Outclass South Africa By 5 Wickets",
+        "url": "https://m.rediff.com/cricket/report/ind-vs-sa-women-1st-t20i-india-women-fight-back-to-restrict-south-africa-to-157/20261226.htm",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "NECKLACE",
+      "clue": "Kim Kardashian's 100-carat diamond showstopper at a Christmas Eve bash",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kim Kardashian's 100-carat Lorraine Schwartz diamond necklace worth around ₹13.5 crore steals the show at lavish Christmas bash",
+        "url": "https://www.hindustantimes.com/lifestyle/fashion/kim-kardashians-100-carat-lorraine-schwartz-diamond-necklace-worth-around-13-5-crore-steals-the-show-at-lavish-christmas-bash-101798262673411.html",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "6A",
+          "guess": "SHAFALI"
+        },
+        {
+          "word": "2D",
+          "guess": "SHREYANKA"
+        },
+        {
+          "word": "3D",
+          "guess": "MONSTER"
+        },
+        {
+          "word": "7A",
+          "guess": "NECKLACE"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "7A",
+          "guess": "NECKLACE"
+        },
+        {
+          "word": "3D",
+          "guess": "MONSTER"
+        },
+        {
+          "word": "6A",
+          "guess": "SHAFALI"
+        },
+        {
+          "word": "2D",
+          "guess": "SHREYANKA"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "NECKLACE"
+        },
+        {
+          "word": "2D",
+          "guess": "SHREYANKA"
+        },
+        {
+          "word": "2A",
+          "guess": "SEATS"
+        },
+        {
+          "word": "3D",
+          "guess": "MONSTER"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "6A",
+          "guess": "SHAFALI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

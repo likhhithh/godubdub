@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "plan": {
+    "sports/headline": 1,
+    "entertainment/headline": 2,
+    "current_affairs/headline": 2,
+    "sports/body": 1,
+    "entertainment/body": 1,
+    "current_affairs/body": 1
+  },
+  "evidence": {
+    "own": {
+      "solved": 15,
+      "tried": 16
+    },
+    "headline": {
+      "solved": 18,
+      "tried": 18
+    },
+    "unseen": {
+      "solved": 0,
+      "tried": 14
+    }
+  },
+  "lessons": [
+    "Anchor each clue in a concrete story fact, such as a person, event, number or place, so readers can confirm the answer.",
+    "When the answer appears in a headline, point clearly to that story's main subject, so headline-only readers can recognise it.",
+    "When the answer appears only in the article body, clue it with a specific detail from the text rather than general knowledge."
+  ]
+}

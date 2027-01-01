@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-trained-2026-12-21",
+  "news_date": "2026-12-21",
+  "grid": [
+    "####D####",
+    "##ADIVASI",
+    "B###M##A#",
+    "ANCHOR#I#",
+    "B###N##Y#",
+    "A##Q###A#",
+    "RAMAYANA#",
+    "###Z###R#",
+    "LALIT##A#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "DIMON",
+      "clue": "JPMorgan boss Jamie, whose 'arsonists' jibe at AI labs Nadella understands",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Microsoft CEO Satya Nadella understands why JPMorgan CEO Jamie Dimon compared paying AI labs for cyber defence to 'buying a fire extinguisher from the arsonists', and asks: Are we breaking more things",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-ceo-satya-nadella-understands-why-jpmorgan-ceo-jamie-dimon-compared-paying-ai-labs-for-cyber-defence-to-buying-a-fire-extinguisher-from-the-arsonists-and-asks-are-we-breaking-more-things-than-/articleshow/136912767.cms",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "ADIVASI",
+      "clue": "Tribal, as in Rahul Gandhi's adjournment notice on land and forest rights",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rahul Gandhi gives adjournment notice on Adivasi rights",
+        "url": "https://www.hindustantimes.com/india-news/rahul-gandhi-gives-adjournment-notice-on-adivasi-rights-unusual-move-for-lop-101797829625875.html",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "SAIYAARA",
+      "clue": "Mohit Suri's July 2025 musical hit that launched Ahaan and Aneet",
+      "topic": "entertainment",
+      "source": {
+        "title": "BREAKING: YRF announces Christmas 2027 release for Mohit Suri’s next with Ahaan Panday and Aneet Padda",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-yrf-announces-christmas-2027-release-for-mohit-suris-next-with-ahaan-panday-and-aneet-padda/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "BABAR",
+      "clue": "Hafeez's pick over pricey PSL imports, earning about ₹2.5 crore a season",
+      "topic": "sports",
+      "source": {
+        "title": "Mohammad Hafeez slams PSL owners for splurging big money on overseas stars: ‘Under rating our own players and product’",
+        "url": "https://www.hindustantimes.com/cricket/mohammad-hafeez-slams-psl-owners-for-splurging-big-money-on-overseas-stars-under-rating-our-own-players-and-product-101797817488333.html",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "ANCHOR",
+      "clue": "Kind of investors, 98 strong, who backed Carlsberg India before bidding opened",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Carlsberg India IPO subscribed over 4.5x so far on Day 3; NII, retail investors lead demand",
+        "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/news/business/ipo/carlsberg-india-ipo-subscription-status-day-2-december-21-should-you-apply-or-avoid-carlsberg-ipo-14108226.html",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "QAZI",
+      "clue": "Touqeer, the 'Bigg Boss 20' runner-up with no regrets",
+      "topic": "entertainment",
+      "source": {
+        "title": "Asim Riaz slams 'Bigg Boss 20' makers over Qazi Touqeer's defeat; says \"They use J&K's youth for TRP, then throw them away\"",
+        "url": "https://timesofindia.indiatimes.com/tv/news/hindi/asim-riaz-slams-bigg-boss-20-makers-over-qazi-touqeers-defeat-says-they-use-jks-youth-for-trp-then-throw-them-away/articleshow/136925016.cms",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "RAMAYANA",
+      "clue": "Epic whose 'hit' tag has Jeetendra doing some puzzled arithmetic",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jeetendra: 'How Did Ramayana Become A Hit?'",
+        "url": "https://m.rediff.com/movies/report/jeetendra-how-did-ramayana-become-a-hit/20261221.htm",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "LALIT",
+      "clue": "First name of the ex-IPL chairman seeking one team per owner",
+      "topic": "sports",
+      "source": {
+        "title": "Enough of multi-team control: Lalit Modi wants Indian owners to quit foreign leagues",
+        "url": "https://www.indiatoday.in/sports/cricket/story/lalit-modi-clt20-indian-owners-exit-foreign-t20-leagues-one-team-rule-3066274-2026-12-21",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "LALIT"
+        },
+        {
+          "word": "1D",
+          "guess": "DIMON"
+        },
+        {
+          "word": "4D",
+          "guess": "BABAR"
+        },
+        {
+          "word": "2A",
+          "guess": "ADIVASI"
+        },
+        {
+          "word": "7A",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "KAZI"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "3D",
+          "guess": "SAIYAARA"
+        },
+        {
+          "word": "1D",
+          "guess": "DIMON"
+        },
+        {
+          "word": "8A",
+          "guess": "LALIT"
+        },
+        {
+          "word": "6D",
+          "guess": "QAZI"
+        },
+        {
+          "word": "2A",
+          "guess": "ADIVASI"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "LALIT"
+        },
+        {
+          "word": "2A",
+          "guess": "ADIVASI"
+        },
+        {
+          "word": "5A",
+          "guess": "ANCHOR"
+        },
+        {
+          "word": "1D",
+          "guess": "DIMON"
+        },
+        {
+          "word": "7A",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "6D",
+          "guess": "QAZI"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

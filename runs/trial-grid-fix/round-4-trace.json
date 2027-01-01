@@ -1,0 +1,250 @@
+{
+  "notes": {
+    "candidates": 36,
+    "off_plan": 0,
+    "predicted_chance_all_on_target": 0.76,
+    "access": {
+      "sports_fan": {
+        "1D": "headline",
+        "2D": "unread, open",
+        "3D": "own",
+        "4D": "unread, open",
+        "5A": "own",
+        "6A": "headline",
+        "7D": "headline",
+        "8A": "headline"
+      },
+      "entertainment_fan": {
+        "1D": "headline",
+        "2D": "unread, open",
+        "3D": "unread, open",
+        "4D": "own",
+        "5A": "headline",
+        "6A": "own",
+        "7D": "headline",
+        "8A": "own"
+      },
+      "current_affairs_fan": {
+        "1D": "own",
+        "2D": "own",
+        "3D": "unread, open",
+        "4D": "unread, open",
+        "5A": "headline",
+        "6A": "headline",
+        "7D": "own",
+        "8A": "headline"
+      }
+    },
+    "visibility": {
+      "1D": "headline",
+      "2D": "body",
+      "3D": "body",
+      "4D": "body",
+      "5A": "headline",
+      "6A": "headline",
+      "7D": "headline",
+      "8A": "headline"
+    },
+    "full_text": true
+  },
+  "trace": {
+    "sports_fan": [
+      {
+        "word": "1D",
+        "letters_seen": "____",
+        "wanted_to_say": "TATA",
+        "evidence": "Tata Trusts to meet on January 4",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5A",
+        "letters_seen": "_A___",
+        "wanted_to_say": "WAUGH",
+        "evidence": "Former Australia captain Steve Waugh reflected on Indias memorable Test triumphs in Kolkata and Chennai in 2001",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "3D",
+        "letters_seen": "______",
+        "wanted_to_say": "BISHOP",
+        "evidence": "sealing the win with 51...Bd5",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "8A",
+        "letters_seen": "_____",
+        "wanted_to_say": "JALSA",
+        "evidence": "to settle Jalsa property dispute",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6A",
+        "letters_seen": "S____A",
+        "wanted_to_say": "SUHANA",
+        "evidence": "Shah Rukh Khan And Suhana Khan's Action Drama",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7D",
+        "letters_seen": "N____A",
+        "wanted_to_say": "NVIDIA",
+        "evidence": "Nvidia faces growing customer pushback as Google, AMD gain ground",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "_H____",
+        "wanted_to_say": "SHRIMP",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "4D",
+        "letters_seen": "__H____L",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "8A",
+        "letters_seen": "_____",
+        "wanted_to_say": "JALSA",
+        "evidence": "a property dispute involving Amitabh Bachchan's iconic Mumbai bungalow, Jalsa, came to light",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5A",
+        "letters_seen": "_____",
+        "wanted_to_say": "WAUGH",
+        "evidence": "'Almost forgotten': Waugh revives India's 2001 glory",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4D",
+        "letters_seen": "_______L",
+        "wanted_to_say": "MOHANLAL",
+        "evidence": "Superstar Mohanlal's latest outing Athimanoharam",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6A",
+        "letters_seen": "__H___",
+        "wanted_to_say": "SUHANA",
+        "evidence": "He plays a former assassin who mentors Suhanas character and helps her seek vengeance",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1D",
+        "letters_seen": "_A_A",
+        "wanted_to_say": "TATA",
+        "evidence": "Tata Trusts to meet on January 4; Charity Commissioner’s ultimatum likely to dominate discussions",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7D",
+        "letters_seen": "N____A",
+        "wanted_to_say": "NVIDIA",
+        "evidence": "Nvidia faces growing customer pushback as Google, AMD gain ground",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "3D",
+        "letters_seen": "__S___",
+        "wanted_to_say": "BISHOP",
+        "evidence": "World Blitz Chess Championship: R Praggnanandhaa hands Magnus Carlsen another painful defeat",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "2D",
+        "letters_seen": "_H____",
+        "wanted_to_say": "SHRIMP",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "2D",
+        "letters_seen": "______",
+        "wanted_to_say": "SHRIMP",
+        "evidence": "Shrimp is also India’s largest marine export to the US",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5A",
+        "letters_seen": "____H",
+        "wanted_to_say": "WAUGH",
+        "evidence": "'Almost forgotten': Waugh revives India's 2001 glory",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "8A",
+        "letters_seen": "_____",
+        "wanted_to_say": "JALSA",
+        "evidence": "settle Jalsa property dispute",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7D",
+        "letters_seen": "_____A",
+        "wanted_to_say": "NVIDIA",
+        "evidence": "Nvidia faces growing customer pushback as Google, AMD gain ground",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1D",
+        "letters_seen": "_A__",
+        "wanted_to_say": "TATA",
+        "evidence": "Tata Trusts are scheduled to hold a meeting on January 4",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6A",
+        "letters_seen": "____NA",
+        "wanted_to_say": "SUHANA",
+        "evidence": "King Movie Review: Shah Rukh Khan And Suhana Khan's Action Drama",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "3D",
+        "letters_seen": "__S___",
+        "wanted_to_say": "BISHOP",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "4D",
+        "letters_seen": "__H____L",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ]
+  }
+}

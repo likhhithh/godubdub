@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-trained-2026-12-31",
+  "news_date": "2026-12-31",
+  "grid": [
+    "SAMSON#B#",
+    "T######R#",
+    "R#S####A#",
+    "EDEN###H#",
+    "A#N##E#M#",
+    "K#S##E#O#",
+    "#NEPOTISM",
+    "##X##H###",
+    "####KAJOL"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "SAMSON",
+      "clue": "Sanju, India's Player of the Tournament at the 2026 T20 World Cup",
+      "topic": "sports",
+      "source": {
+        "title": "From Vaibhav Sooryavanshi's debut to Suryakumar Yadav's T20I exit: India's 7 biggest selection calls of 2026",
+        "url": "https://www.hindustantimes.com/cricket/from-vaibhav-sooryavanshis-debut-to-suryakumar-yadavs-t20i-exit-indias-7-biggest-selection-calls-of-2026-101798625829392.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "STREAK",
+      "clue": "Rupee's longest losing ___ since 2001 reached ten straight sessions",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rs Logs Longest Losing Streak Since 2001",
+        "url": "https://m.rediff.com/news/commentary/2026/dec/31/rs-logs-longest-losing-streak-since-2001/a5e74d2d7453ba0a41e54d218c13f404",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "BRAHMOS",
+      "clue": "India-Russia supersonic cruise missile among objects telling India's 2026 story",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The year in things: 10 objects that tell the story of India in 2026",
+        "url": "https://economictimes.indiatimes.com/news/india/the-year-in-things-10-objects-that-tell-the-story-of-india-in-2026/articleshow/137190184.cms?from=mdr",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "SENSEX",
+      "clue": "BSE benchmark that gave up a near-300-point rally on 2026's final session",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sensex falls 300 pts from day's high, Nifty near 25,050: 5 key factors behind markets turning red",
+        "url": "https://www.moneycontrol.com/news/business/markets/sensex-falls-300-pts-from-day-s-high-nifty-near-25-050-3-key-factors-behind-markets-turning-red-14114238.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "EDEN",
+      "clue": "Kolkata's famous 'Gardens', where Rohit is set for ODI number 300",
+      "topic": "sports",
+      "source": {
+        "title": "IND vs ZIM 1st ODI: Rohit Sharma Set For Landmark 300th ODI At Eden Gardens",
+        "url": "https://m.rediff.com/cricket/report/ind-vs-zim-1st-odi-rohit-sharma-set-for-landmark-300th-odi-at-eden-gardens/20261231.htm",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "EETHA",
+      "clue": "Shraddha Kapoor film that struck gold amid December's Avengers and King",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday and King Lead December's 1500+ Crore Gross Box Office Haul as Eetha and Irandu Vaanam Strike Gold",
+        "url": "https://www.sacnilk.com/news/avengers-doomsday-and-king-lead-decembers-1500-crore-gross-box-office-haul-as-eetha-and-irandu-vaanam-strike-gold",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "NEPOTISM",
+      "clue": "Kangana called Karan the 'flag bearer' of this on Koffee in 2017",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kangana calls KJo a sore loser, renews nepotism attack over 2017 Koffee episode",
+        "url": "https://www.indiatoday.in/movies/celebrities/story/kangana-ranaut-karan-johar-koffee-with-karan-2017-nepotism-row-3072369-2026-12-31",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "KAJOL",
+      "clue": "Actress who joined Shah Rukh for Koffee With Karan's very first episode",
+      "topic": "entertainment",
+      "source": {
+        "title": "Karan Johar gives three hints about who will be his final guests on Koffee with Karan. Can you decode them?",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/karan-johar-teases-three-surprise-guests-for-koffee-with-karan-season-9-finale-shah-rukh-khan-return-101798686889219.html",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SAMSON"
+        },
+        {
+          "word": "1D",
+          "guess": "STREAK"
+        },
+        {
+          "word": "4A",
+          "guess": "EDEN"
+        },
+        {
+          "word": "3D",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "6A",
+          "guess": "NEPOTISM"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "KAJOL"
+        },
+        {
+          "word": "6A",
+          "guess": "NEPOTISM"
+        },
+        {
+          "word": "5D",
+          "guess": "EETHA"
+        },
+        {
+          "word": "4A",
+          "guess": "EDEN"
+        },
+        {
+          "word": "1D",
+          "guess": "STREAK"
+        },
+        {
+          "word": "3D",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "EDEN"
+        },
+        {
+          "word": "1D",
+          "guess": "STREAK"
+        },
+        {
+          "word": "2D",
+          "guess": "BRAHMOS"
+        },
+        {
+          "word": "3D",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "6A",
+          "guess": "NEPOTISM"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

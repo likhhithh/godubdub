@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-trained-2026-12-21",
+  "news_date": "2026-12-21",
+  "grid": [
+    "######S#R",
+    "#H#PLOT#A",
+    "#A####I#M",
+    "#S##N#P#A",
+    "#D#GAIETY",
+    "#E##R#N#A",
+    "KOHLI#D#N",
+    "####N###A",
+    "#NADELLA#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "STIPEND",
+      "clue": "Five years of JNU money a Congress MLA offers to hand back",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Keralam MLA offers to surrender JNU PhD, return 5-year stipend if plagiarism proved",
+        "url": "https://www.indiatoday.in/education-today/news/story/kerala-mla-mathew-kuzhalnadan-offers-to-surrender-jnu-phd-if-plagiarism-proved-in-thesis-3065723-2026-12-21",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "RAMAYANA",
+      "clue": "Rs 2,000-crore epic whose 'hit' label has Jeetendra doing the maths",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jeetendra: 'How Did Ramayana Become A Hit?'",
+        "url": "https://m.rediff.com/movies/report/jeetendra-how-did-ramayana-become-a-hit/20261221.htm",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "HASDEO",
+      "clue": "Mining-hit Chhattisgarh forest central to tribal anger over land and rights",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rahul Gandhi gives adjournment notice on Adivasi rights",
+        "url": "https://www.hindustantimes.com/india-news/rahul-gandhi-gives-adjournment-notice-on-adivasi-rights-unusual-move-for-lop-101797829625875.html",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "PLOT",
+      "clue": "Patch of land Nagarjuna says he made Tabu buy instead of taking pay",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss Telugu 10 contestant Aman Masud flirts with Tabu in Hyderabadi Dakhni during finale; requests she sa ‘love you’ in return",
+        "url": "https://www.hindustantimes.com/entertainment/tv/bigg-boss-telugu-10-contestant-aman-masud-flirts-with-tabu-in-hyderabadi-dakhni-during-finale-requests-she-sa-love-you-in-return-101797855813903.html",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "NARINE",
+      "clue": "His four overs in the Dubai final cost just eight runs",
+      "topic": "sports",
+      "source": {
+        "title": "Shah Rukh Khan Celebrates Abu Dhabi Knight Riders ILT20 Title Triumph",
+        "url": "https://www.rediff.com/cricket/report/shah-rukh-khan-celebrates-abu-dhabi-knight-riders-ilt20-title-triumph/20261221.htm",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "GAIETY",
+      "clue": "991-seat Mumbai hall where King fans will rise for a 5:30 am show",
+      "topic": "entertainment",
+      "source": {
+        "title": "BREAKING: Shah Rukh Khan’s King creates HISTORY at Gaiety-Galaxy; to have its earliest show in the WORLD at 5:30 am; bookings open to general public",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-shah-rukh-khans-king-creates-history-at-gaiety-galaxy-to-have-its-earliest-show-in-the-world-at-530-am-bookings-open-to-general-public/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "KOHLI",
+      "clue": "Star with 88 international hundreds, tipped to stop just shy of 100",
+      "topic": "sports",
+      "source": {
+        "title": "Virat Kohli will ‘finish between 97 and 99’ tons: Ravichandran Ashwin says 100-century milestone looks tough",
+        "url": "https://www.hindustantimes.com/cricket/virat-kohli-will-get-really-close-to-100-international-centuries-ravichandran-ashwin-says-former-india-captain-will-finish-between-97-and-99-tons-101797823173019.html",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "NADELLA",
+      "clue": "Boss who understands Dimon's gripe about buying fire extinguishers from AI 'arsonists'",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Microsoft CEO Satya Nadella understands why JPMorgan CEO Jamie Dimon compared paying AI labs for cyber defence to 'buying a fire extinguisher from the arsonists', and asks: Are we breaking more things",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-ceo-satya-nadella-understands-why-jpmorgan-ceo-jamie-dimon-compared-paying-ai-labs-for-cyber-defence-to-buying-a-fire-extinguisher-from-the-arsonists-and-asks-are-we-breaking-more-things-than-/articleshow/136912767.cms",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "5D",
+          "guess": "NARINE"
+        },
+        {
+          "word": "6A",
+          "guess": "GAIETY"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "1D",
+          "guess": "STIPEND"
+        },
+        {
+          "word": "8A",
+          "guess": "NADELLA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "PLOT"
+        },
+        {
+          "word": "1D",
+          "guess": "STIPEND"
+        },
+        {
+          "word": "6A",
+          "guess": "GAIETY"
+        },
+        {
+          "word": "7A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "8A",
+          "guess": "NADELLA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "NADELLA"
+        },
+        {
+          "word": "7A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "1D",
+          "guess": "STIPEND"
+        },
+        {
+          "word": "6A",
+          "guess": "GAIETY"
+        },
+        {
+          "word": "3D",
+          "guess": "HASDEO"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

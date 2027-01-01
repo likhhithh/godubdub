@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-27",
+  "grid": [
+    "##Z#R####",
+    "##I#I####",
+    "#UNICORN#",
+    "##C#H##A#",
+    "#S##A##D#",
+    "#Q###IYER",
+    "DUNE###L#",
+    "#I#####L#",
+    "#DOOMSDAY"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "ZINC",
+      "clue": "Galvanising metal in a year that saw gold and silver slump",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Gold falls 16%, silver drops 41% in 2026: What drove the sharp correction in metal prices and what investors should know",
+        "url": "https://www.livemint.com/money/personal-finance/gold-falls-16-silver-drops-41-in-2026-what-drove-the-sharp-correction-in-metal-prices-and-what-investors-should-know-11798390084235.html",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "RICHA",
+      "clue": "Ghosh who sealed India's five-wicket T20I win over South Africa",
+      "topic": "sports",
+      "source": {
+        "title": "SOuth Africa vs India, 1st T20I: Mandhana lauds Shafali Verma's 'mature innings'",
+        "url": "https://m.rediff.com/cricket/report/south-africa-vs-india-1st-womens-t20i-mandhana-lauds-shafali-vermas-mature-innings/20261227.htm",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "UNICORN",
+      "clue": "Rare billion-dollar beast Raphe mPhibr became, a first for Indian defence tech",
+      "topic": "current_affairs",
+      "source": {
+        "title": "A surprise 2026 unicorn could be the start of something much bigger",
+        "url": "https://economictimes.indiatimes.com/news/defence/a-surprise-2026-unicorn-could-be-the-start-of-something-much-bigger-india-defence-tech-sector-raphe-mphibr-unicorn-growth-2027/articleshow/137075585.cms?from=mdr",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "NADELLA",
+      "clue": "Microsoft boss wondering whether AI will really leave people better off",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Microsoft CEO Satya Nadella has a confession about the AI boom; says: While often the scaling laws feel like they're handing us superpowers, I sometimes catch myself wondering whether...",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-ceo-satya-nadella-has-a-confession-about-the-ai-boom-says-while-often-the-scaling-laws-feel-like-theyre-handing-us-superpowers-i-sometimes-catch-myself-wondering-whether-/articleshow/137088168.cms",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "SQUID",
+      "clue": "___ Game, the Korean hit MrBeast recreated for a billion views",
+      "topic": "entertainment",
+      "source": {
+        "title": "MrBeast reveals YouTube earnings of $3.7 million after Squid Game video hits 1 billion views",
+        "url": "https://www.hindustantimes.com/trending/us/mrbeast-reveals-youtube-earnings-of-3-7-million-after-squid-game-video-hits-1-billion-views-101798365494006.html",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "IYER",
+      "clue": "Skipper who broke Babar Azam's calendar-year T20 record for Asian captains",
+      "topic": "sports",
+      "source": {
+        "title": "Shreyas Iyer Breaks Babar Azam's Record With 2026 T20 Run-Spree",
+        "url": "https://m.rediff.com/cricket/report/shreyas-iyer-breaks-babar-azams-record-with-2026-t20-run-spree/20261227.htm",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "DUNE",
+      "clue": "Sci-fi saga whose Part Three opened against the latest Avengers film",
+      "topic": "entertainment",
+      "source": {
+        "title": "THE YEAR OF THE BLOCKBUSTER",
+        "url": "https://timesofindia.indiatimes.com/toi-select/immersive-story/behind-the-scenes/2026-the-year-of-the-blockbuster/freeform/137064066/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "DOOMSDAY",
+      "clue": "Subtitle of the Avengers film that netted ₹14.05 crore on Day 11",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday Box Office Collection Day 11",
+        "url": "https://www.sacnilk.com/quicknews/Avengers_Doomsday_2026_Box_Office_Collection_Day_11",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RICHA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "SQUID"
+        },
+        {
+          "word": "8A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "NADELLA"
+        },
+        {
+          "word": "3A",
+          "guess": "UNICORN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "7A",
+          "guess": "DUNE"
+        },
+        {
+          "word": "5D",
+          "guess": "SQUID"
+        },
+        {
+          "word": "6A",
+          "guess": "IYER"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": "UNICORN"
+        },
+        {
+          "word": "4D",
+          "guess": "NADELLA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "UNICORN"
+        },
+        {
+          "word": "4D",
+          "guess": "NADELLA"
+        },
+        {
+          "word": "5D",
+          "guess": "SQUID"
+        },
+        {
+          "word": "1D",
+          "guess": "ZINC"
+        },
+        {
+          "word": "6A",
+          "guess": "IYER"
+        },
+        {
+          "word": "8A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

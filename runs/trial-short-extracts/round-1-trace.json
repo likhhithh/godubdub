@@ -1,0 +1,241 @@
+{
+  "notes": {
+    "candidates": 48,
+    "off_plan": 0,
+    "access": {
+      "sports_fan": {
+        "1A": "headline",
+        "2D": "own",
+        "3A": "own",
+        "4D": "unseen",
+        "5D": "unseen",
+        "6D": "own",
+        "7A": "unseen",
+        "8A": "unseen"
+      },
+      "entertainment_fan": {
+        "1A": "own",
+        "2D": "headline",
+        "3A": "unseen",
+        "4D": "own",
+        "5D": "unseen",
+        "6D": "headline",
+        "7A": "unseen",
+        "8A": "own"
+      },
+      "current_affairs_fan": {
+        "1A": "own",
+        "2D": "headline",
+        "3A": "unseen",
+        "4D": "unseen",
+        "5D": "own",
+        "6D": "headline",
+        "7A": "own",
+        "8A": "unseen"
+      }
+    },
+    "visibility": {
+      "1A": "headline",
+      "2D": "headline",
+      "3A": "body",
+      "4D": "body",
+      "5D": "body",
+      "6D": "headline",
+      "7A": "body",
+      "8A": "body"
+    },
+    "full_text": false
+  },
+  "trace": {
+    "sports_fan": [
+      {
+        "word": "2D",
+        "letters_seen": "_________",
+        "wanted_to_say": "SHREYANKA",
+        "evidence": "smashing 31 runs in a single over",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "3A",
+        "letters_seen": "_____E",
+        "wanted_to_say": "HADLEE",
+        "evidence": "equalling the legendary Richard Hadlee's record",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6D",
+        "letters_seen": "____",
+        "wanted_to_say": "PANT",
+        "evidence": "Star Indian wicketkeeper-batter Rishabh Pant will play for Delhi Capitals",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1A",
+        "letters_seen": "_____S",
+        "wanted_to_say": "RIGHTS",
+        "evidence": "says she supports equal rights for women",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5D",
+        "letters_seen": "L____",
+        "wanted_to_say": "LABEL",
+        "evidence": "Instagram Head Explains Why Posts Get AI Labels Even Without Using AI",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "8A",
+        "letters_seen": "T____",
+        "wanted_to_say": "TAMIL",
+        "evidence": "Irandu Vaanam Box Office Collection Day 2",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "7A",
+        "letters_seen": "____A",
+        "wanted_to_say": "SABHA",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "2D",
+        "letters_seen": "_________",
+        "wanted_to_say": "SHREYANKA",
+        "evidence": "Shreyanka Patil sets World record in women's List A cricket",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1A",
+        "letters_seen": "_____S",
+        "wanted_to_say": "RIGHTS",
+        "evidence": "she believes in equal rights and opportunities for women",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "8A",
+        "letters_seen": "_____",
+        "wanted_to_say": "TAMIL",
+        "evidence": "Tamil (Day 2) ₹5.75 Cr from 1,460 shows",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4D",
+        "letters_seen": "____M",
+        "wanted_to_say": "ASSAM",
+        "evidence": "further east into Assam",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5D",
+        "letters_seen": "____L",
+        "wanted_to_say": "LABEL",
+        "evidence": "Instagram Head Explains Why Posts Get AI Labels Even Without Using AI",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "6D",
+        "letters_seen": "___T",
+        "wanted_to_say": "PANT",
+        "evidence": "How Rishabh Pant Returned To Delhi Capitals",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7A",
+        "letters_seen": "S___A",
+        "wanted_to_say": "SABHA",
+        "evidence": "It's official: Pappu Yadav, Misa Bharti, 7 Opposition MPs backed Delimitation Bill",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "3A",
+        "letters_seen": "_A___E",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "6D",
+        "letters_seen": "____",
+        "wanted_to_say": "PANT",
+        "evidence": "How Rishabh Pant Returned To Delhi Capitals",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7A",
+        "letters_seen": "_____",
+        "wanted_to_say": "SABHA",
+        "evidence": "An official record released by the Lok Sabha secretariat has corroborated reports that nine opposition MPs",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5D",
+        "letters_seen": "__B__",
+        "wanted_to_say": "LABEL",
+        "evidence": "Instagram users may sometimes find an \"AI content\" label on their posts",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "_____A___",
+        "wanted_to_say": "SHREYANKA",
+        "evidence": "Shreyanka Patil sets World record in women's List A cricket",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1A",
+        "letters_seen": "_____S",
+        "wanted_to_say": "RIGHTS",
+        "evidence": "Actor backs equal rights",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "3A",
+        "letters_seen": "___L_E",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "8A",
+        "letters_seen": "T___L",
+        "wanted_to_say": "TAMIL",
+        "evidence": "Irandu Vaanam Box Office Collection Day 2",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "4D",
+        "letters_seen": "__S__",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-26",
+  "grid": [
+    "C####S###",
+    "H##SUHANA",
+    "E####A#E#",
+    "S##S#F#C#",
+    "SHREYANKA",
+    "###A#L#L#",
+    "#KATRINA#",
+    "###S###C#",
+    "####FARES"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "CHESS",
+      "clue": "Game in which 76th seed Nitin Pai finished joint second at Benidorm",
+      "topic": "sports",
+      "source": {
+        "title": "Nitin Pai: From 76th seed to joint 2nd in Benidorm",
+        "url": "https://chessbase.in/news/nitin-pai-76th-seed-to-joint-second-benidorm-2026",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "SHAFALI",
+      "clue": "Vice-captain whose unbeaten 61 steered the chase against South Africa",
+      "topic": "sports",
+      "source": {
+        "title": "IND vs SA Women 1st T20I: Shafali Slams Fifty As India Women Outclass South Africa By 5 Wickets",
+        "url": "https://m.rediff.com/cricket/report/ind-vs-sa-women-1st-t20i-india-women-fight-back-to-restrict-south-africa-to-157/20261226.htm",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "SUHANA",
+      "clue": "Shah Rukh's daughter, sharing the big screen with him in King",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box Office Collection Day 3",
+        "url": "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_3",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "NECKLACE",
+      "clue": "Kim Kardashian's 100-carat diamond showstopper at the family's Christmas Eve party",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kim Kardashian's 100-carat Lorraine Schwartz diamond necklace worth around ₹13.5 crore steals the show at lavish Christmas bash",
+        "url": "https://www.hindustantimes.com/lifestyle/fashion/kim-kardashians-100-carat-lorraine-schwartz-diamond-necklace-worth-around-13-5-crore-steals-the-show-at-lavish-christmas-bash-101798262673411.html",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "SEATS",
+      "clue": "What the Congress and SP are haggling over before polls",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Seat-sharing talks with SP ‘moving in right direction’, picture to become clear next week: Congress's UP in-charge",
+        "url": "https://www.hindustantimes.com/india-news/seat-sharing-talks-with-sp-moving-in-right-direction-picture-to-become-clear-next-week-congress-up-in-charge-rajendra-pal-gautam-101798296727194.html",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "SHREYANKA",
+      "clue": "Patil who plundered 31 runs in a single over",
+      "topic": "sports",
+      "source": {
+        "title": "Shreyanka Patil sets World record in women's List A cricket",
+        "url": "https://m.rediff.com/cricket/report/shreyanka-patil-sets-world-record-in-womens-list-a-cricket/20261226.htm",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "KATRINA",
+      "clue": "Star who glowed as 'Mama Claus' at a cosy Christmas party",
+      "topic": "entertainment",
+      "source": {
+        "title": "Inside Katrina Kaif's Christmas Celebrations: Kat glows as 'Mama Claus' with Vicky Kaushal and Isabelle; PICS",
+        "url": "https://www.pinkvilla.com/cinema/inside-vicky-kaushal-and-katrina-kaifs-christmas-celebration-with-actress-sister-isabelle-kaif-and-friends-pics-1407148",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "FARES",
+      "clue": "Steep ones left Chennai's cool new local trains short of takers",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Chennai-Arakkonam AC EMU trial run ends, lukewarm response prompts corridor rejig plan",
+        "url": "https://www.dtnext.in/news/chennai/chennai-arakkonam-ac-emu-trial-run-ends-lukewarm-response-prompts-corridor-rejig-plan",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SHREYANKA"
+        },
+        {
+          "word": "2D",
+          "guess": "SHAFALI"
+        },
+        {
+          "word": "1D",
+          "guess": "CHESS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "KATRINA"
+        },
+        {
+          "word": "4D",
+          "guess": "NECKLACE"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "7A",
+          "guess": "KATRINA"
+        },
+        {
+          "word": "2D",
+          "guess": "SHAFALI"
+        },
+        {
+          "word": "4D",
+          "guess": "NECKLACE"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "SHREYANKA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "FARES"
+        },
+        {
+          "word": "7A",
+          "guess": "KATRINA"
+        },
+        {
+          "word": "6A",
+          "guess": "SHREYANKA"
+        },
+        {
+          "word": "5D",
+          "guess": "SEATS"
+        },
+        {
+          "word": "2D",
+          "guess": "SHAFALI"
+        },
+        {
+          "word": "4D",
+          "guess": "NECKLACE"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#####K###",
+    "#G##ROOT#",
+    "#R###F###",
+    "COWS#F###",
+    "#K#O#E##O",
+    "##SLEEPER",
+    "###A####A",
+    "#GOND###M",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "KOFFEE",
+      "clue": "Karan's K-spelt show where Alia shelved her ninth visit before Love & War",
+      "topic": "entertainment",
+      "source": {
+        "title": "Why Alia Bhatt Won't Appear On Koffee With Karan 9",
+        "url": "https://m.rediff.com/movies/report/why-alia-bhatt-wont-appear-on-koffee-with-karan-9/20261230.htm",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "GROK",
+      "clue": "Musk's chatbot that crammed on Claude's homework until Anthropic complained",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Anthropic finds out SpaceX was using Claude to train Grok: A complaint to SpaceX leaders, access cut at Tesla too and Grok projects shut down",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-finds-out-spacex-was-using-claude-to-train-grok-a-complaint-to-spacex-leaders-access-cut-at-tesla-too-and-grok-projects-shut-down/articleshow/137178840.cms",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "ROOT",
+      "clue": "England captain who may bat one spot higher in the Newlands decider",
+      "topic": "sports",
+      "source": {
+        "title": "England Mull Joe Root's Promotion To No. 3 For Decisive Test",
+        "url": "https://m.rediff.com/cricket/report/england-mull-joe-roots-promotion-to-no-3-for-decisive-test/20261230.htm",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "COWS",
+      "clue": "Farm animals in Luca de Meo's regretted remark about Gucci's top spenders",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘We milked them like cows’: Kering CEO apologises after calling Gucci’s crazy",
+        "url": "https://economictimes.indiatimes.com/news/international/business/we-milked-them-like-cows-kering-ceo-apologises-after-calling-guccis-crazy-rich-customers-ill-in-leaked-remarks/articleshow/137175677.cms?from=mdr",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "SOLAN",
+      "clue": "Namhey Mittal's team, which piled up 457 for five against Hamirpur",
+      "topic": "sports",
+      "source": {
+        "title": "66 runs in a single over! Himachal Pradesh youngster pulls off astonishing feat in U14 tournament",
+        "url": "https://www.hindustantimes.com/cricket/66-runs-in-a-single-over-himachal-pradesh-youngster-pulls-off-astonishing-feat-in-u14-tournament-101798631124068.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "ORAM",
+      "clue": "Union minister Modi praised for bringing grassroots experience to the tribal debate",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Parliament discussion exposed lies’: PM Modi slams Opposition over ‘tribal’ debate",
+        "url": "https://www.newindianexpress.com/india/2026/Dec/30/parliament-discussion-exposed-lies-pm-modi-slams-opposition-over-tribal-debate",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "SLEEPER",
+      "clue": "Surprise success, as Irandu Vaanam proved by out-earning King with fewer shows",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tamil sleeper hit Irandu Vaanam outearns Bollywood star vehicle King at the box office despite having fewer shows",
+        "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/tamil-vishnu-vishal-mamitha-baiju-irandu-vaanam-outearns-shah-rukh-khan-suhana-king-box-office-despite-fewer-shows-101798636942465.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "GOND",
+      "clue": "Tribe of Rashmika Mandanna's young heroine in Mysaa, due January 1",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shraddha Kapoor's Eetha Paves The Way for Rashmika Mandanna's Mysaa",
+        "url": "https://m.rediff.com/movies/report/shraddha-kapoors-eetha-paves-the-way-for-rashmika-mandannas-mysaa/20261230.htm",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "2D",
+          "guess": "GROK"
+        },
+        {
+          "word": "7A",
+          "guess": "SLEEPER"
+        },
+        {
+          "word": "5D",
+          "guess": "SOLAN"
+        },
+        {
+          "word": "4A",
+          "guess": "COWS"
+        },
+        {
+          "word": "1D",
+          "guess": "KOFFEE"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "GOND"
+        },
+        {
+          "word": "1D",
+          "guess": "KOFFEE"
+        },
+        {
+          "word": "2D",
+          "guess": "GROK"
+        },
+        {
+          "word": "7A",
+          "guess": "SLEEPER"
+        },
+        {
+          "word": "4A",
+          "guess": "COWS"
+        },
+        {
+          "word": "3A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "5D",
+          "guess": "SOLAN"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "COWS"
+        },
+        {
+          "word": "6D",
+          "guess": "ORAM"
+        },
+        {
+          "word": "2D",
+          "guess": "GROK"
+        },
+        {
+          "word": "1D",
+          "guess": "KOFFEE"
+        },
+        {
+          "word": "3A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "7A",
+          "guess": "SLEEPER"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

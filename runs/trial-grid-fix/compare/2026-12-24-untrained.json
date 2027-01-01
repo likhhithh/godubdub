@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-untrained-2026-12-24",
+  "news_date": "2026-12-24",
+  "grid": [
+    "##G#RAEES",
+    "##A#U####",
+    "RAMANUJAN",
+    "##B#T##G#",
+    "KOHLI##A#",
+    "##I#M##R#",
+    "MARVEL#K#",
+    "#######A#",
+    "##ARREARS"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "GAMBHIR",
+      "clue": "Head coach who, Ashok Malhotra says, cannot keep 1.4 billion happy",
+      "topic": "sports",
+      "source": {
+        "title": "'Gambhir Can't Please 1.4 Billion People'",
+        "url": "https://www.rediff.com/cricket/report/gambhir-cant-please-14-billion-people/20261224.htm",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "RAEES",
+      "clue": "Shah Rukh film whose director calls Naseeruddin apology demand ridiculous",
+      "topic": "entertainment",
+      "source": {
+        "title": "Throw him out, he should be fine: Raees director on Naseeruddin Shah-Dhurandhar row",
+        "url": "https://www.indiatoday.in/movies/celebrities/story/throw-him-out-he-should-be-fine-raees-director-on-naseeruddin-shah-dhurandhar-row-3067888-2026-12-24",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "RUNTIME",
+      "clue": "What Siddharth Anand is trimming after viewers felt King dragged",
+      "topic": "entertainment",
+      "source": {
+        "title": "MEGA EXCLUSIVE: Siddharth Anand gears up for a “New King Experience; decides to edit Shah Rukh Khan starrer by 15 minutes",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/mega-exclusive-siddharth-anand-gears-up-for-a-new-king-experience-decides-to-edit-shah-rukh-khan-starrer-by-15-minutes/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "RAMANUJAN",
+      "clue": "Maths wizard who inspired a boy from a sweet shop",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tejesh Vaish: From Making Samosas To Leading An AI Team",
+        "url": "https://m.rediff.com/getahead/report/tejesh-vaish-from-making-samosas-to-leading-an-ai-team/20261224.htm",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "AGARKAR",
+      "clue": "Ex-chief selector who called replacing captain Suryakumar his toughest decision",
+      "topic": "sports",
+      "source": {
+        "title": "In first TV appearance since quitting selector's role, Agarkar reveals toughest call",
+        "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sl-ajit-agarkar-vaibhav-sooryavanshi-india-selection-commentary-return-3068342-2026-12-24",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "KOHLI",
+      "clue": "His 'superpower', says an Aussie, is piling up runs without risk",
+      "topic": "sports",
+      "source": {
+        "title": "Former Australia all-rounder Shane Watson stunned by Virat Kohli's 'superpower': Never seen anything like it before",
+        "url": "https://www.hindustantimes.com/cricket/former-australia-all-rounder-shane-watson-stunned-by-virat-kohlis-superpower-never-seen-anything-like-it-before-101798088776191.html",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "MARVEL",
+      "clue": "Studio whose superhero epic felt a royal squeeze at the box office",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday box office collection day 8: Marvel film sees huge dip owing to King release, crosses ₹430 crore mark in India",
+        "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-8-marvel-film-sees-huge-dip-owing-to-king-release-crosses-430-crore-mark-in-india-101798131039554.html",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "ARREARS",
+      "clue": "Back pay that could sweeten the 8th Pay Commission package",
+      "topic": "current_affairs",
+      "source": {
+        "title": "8th Pay Commission fitment factor analysis: Axis Bank estimates ₹3.8 lakh crore payout; Motilal Oswal sees ₹2.4L Cr cost",
+        "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-fitment-factor-analysis-axis-bank-estimates-3-8-lakh-crore-payout-motilal-oswal-sees-2-4l-cr-cost-11798087935859.html",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "1D",
+          "guess": "GAMBHIR"
+        },
+        {
+          "word": "4D",
+          "guess": "AGARKAR"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": "RAEES"
+        },
+        {
+          "word": "6A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "RAEES"
+        },
+        {
+          "word": "2D",
+          "guess": "RUNTIME"
+        },
+        {
+          "word": "5A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "4D",
+          "guess": "AGARKAR"
+        },
+        {
+          "word": "1D",
+          "guess": "GAMBHIR"
+        },
+        {
+          "word": "6A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "RAMANUJAN"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "ARREARS"
+        },
+        {
+          "word": "6A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "1D",
+          "guess": "GAMBHIR"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "4D",
+          "guess": "AGARKAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

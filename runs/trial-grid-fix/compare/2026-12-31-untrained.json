@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-untrained-2026-12-31",
+  "news_date": "2026-12-31",
+  "grid": [
+    "#########",
+    "A#ARCHER#",
+    "V######A#",
+    "E###E##M#",
+    "N###IZZAT",
+    "G###C##Y#",
+    "E###HINA#",
+    "RUPEE##N#",
+    "S###RAZA#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "AVENGERS",
+      "clue": "Marvel team whose Doomsday ruled December's ticket counters",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday and King Lead December's 1500+ Crore Gross Box Office Haul as Eetha and Irandu Vaanam Strike Gold",
+        "url": "https://www.sacnilk.com/news/avengers-doomsday-and-king-lead-decembers-1500-crore-gross-box-office-haul-as-eetha-and-irandu-vaanam-strike-gold",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "ARCHER",
+      "clue": "England quick whom teenager Sooryavanshi launched over fine leg",
+      "topic": "sports",
+      "source": {
+        "title": "'Unbelievable courage': Parthiv Patel lauds Vaibhav Sooryavanshi's fearless approach",
+        "url": "https://www.rediff.com/cricket/report/unbelievable-courage-parthiv-patel-lauds-vaibhav-sooryavanshis-fearless-approach/20261231.htm",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "RAMAYANA",
+      "clue": "Epic that pipped Dhurandhar's sequel to the top by a whisker",
+      "topic": "entertainment",
+      "source": {
+        "title": "Top Highest Grossing Films in India in 2026: Ramayana Part One and Dhurandhar The Revenge lead a record breaking year",
+        "url": "https://www.pinkvilla.com/entertainment/box-office/top-highest-grossing-films-in-india-in-2026-ramayana-part-one-and-dhurandhar-the-revenge-lead-a-record-breaking-year-1407214",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "EICHER",
+      "clue": "Royal Enfield maker that earns a 'Buy' from Jefferies",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Will auto stocks accelerate in 2027 after a muted 2026? Here are Jefferies' top picks",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/will-auto-stocks-accelerate-in-2027-after-a-muted-2026-here-are-jefferies-top-picks/analyst-bets/slideshow/137189048.cms?from=mdr",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "IZZAT",
+      "clue": "Hindi for the respect Shami says senior cricketers are denied",
+      "topic": "sports",
+      "source": {
+        "title": "'Izzat Nahi Milti India Mein': Shami On Treatment Of Senior Cricketers",
+        "url": "https://www.rediff.com/cricket/report/izzat-nahi-milti-india-mein-shami-on-treatment-of-senior-cricketers/20261231.htm",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "HINA",
+      "clue": "TV star Khan who rejected talk of a 'Kashmiri curse'",
+      "topic": "entertainment",
+      "source": {
+        "title": "Hina Khan hits back at 'Kashmiri Curse' claim after Qazi Touqeer's Bigg Boss 20 defeat; Says her own people never supported her",
+        "url": "https://timesofindia.indiatimes.com/tv/news/hindi/hina-khan-hits-back-at-kashmiri-curse-claim-after-qazi-touqeers-bigg-boss-20-defeat-says-her-own-people-never-supported-her/articleshow/137204632.cms",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "RUPEE",
+      "clue": "Indian currency that fell against the dollar for a tenth straight session",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rs Logs Longest Losing Streak Since 2001",
+        "url": "https://m.rediff.com/news/commentary/2026/dec/31/rs-logs-longest-losing-streak-since-2001/a5e74d2d7453ba0a41e54d218c13f404",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "RAZA",
+      "clue": "Sikandar leading Zimbabwe into Sunday's opening ODI against India",
+      "topic": "sports",
+      "source": {
+        "title": "Zimbabwe sweat it out at Eden Gardens ahead of historic India ODI series",
+        "url": "https://www.rediff.com/cricket/report/ind-vs-zim-odis-zimbabwe-sweat-it-out-at-eden-gardens-ahead-of-historic-india-odi-series/20261231.htm",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "RAZA"
+        },
+        {
+          "word": "2A",
+          "guess": "ARCHER"
+        },
+        {
+          "word": "5A",
+          "guess": "IZZAT"
+        },
+        {
+          "word": "3D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "1D",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "6A",
+          "guess": "HINA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "EICHER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "HINA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "IZZAT"
+        },
+        {
+          "word": "3D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "1D",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "HINA"
+        },
+        {
+          "word": "1D",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "4D",
+          "guess": "EICHER"
+        },
+        {
+          "word": "7A",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "5A",
+          "guess": "IZZAT"
+        },
+        {
+          "word": "3D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "8A",
+          "guess": "RAZA"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

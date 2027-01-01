@@ -1,0 +1,90 @@
+[
+  {
+    "date": "2026-12-21",
+    "creator": "untrained",
+    "solved": {
+      "sports_fan": 8,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "on_target": 2,
+    "off_by": 2
+  },
+  {
+    "date": "2026-12-21",
+    "creator": "trained",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "on_target": 3,
+    "off_by": 0
+  },
+  {
+    "date": "2026-12-22",
+    "creator": "untrained",
+    "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 4
+    },
+    "on_target": 2,
+    "off_by": 1
+  },
+  {
+    "date": "2026-12-22",
+    "creator": "trained",
+    "solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 6
+    },
+    "on_target": 1,
+    "off_by": 2
+  },
+  {
+    "date": "2026-12-23",
+    "creator": "untrained",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 7
+    },
+    "on_target": 1,
+    "off_by": 2
+  },
+  {
+    "date": "2026-12-23",
+    "creator": "trained",
+    "solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 7
+    },
+    "on_target": 1,
+    "off_by": 2
+  },
+  {
+    "date": "2026-12-24",
+    "creator": "untrained",
+    "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "on_target": 3,
+    "off_by": 0
+  },
+  {
+    "date": "2026-12-24",
+    "creator": "trained",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "on_target": 3,
+    "off_by": 0
+  }
+]

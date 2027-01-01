@@ -32,8 +32,8 @@ Saved model replies are reused, so a repeated run is quick; `--fresh` ignores th
 | Learn from the plays | Statistics in code; Claude Sonnet writes clue lessons | `crossword/learn.py` |
 
 **Learning.** The creator starts with only a spread of topics. After each round it updates its estimate of how often a fan solves
-a word that was in their full reading, only in a headline, or in nothing they read. It then scores every possible word mix and
-uses the one most likely to put all three fans on 5 or 6. Separately, Claude reads the misses and rewrites up to six
+a word that was in their full reading, only in a headline, or in nothing they read. It then picks the word
+mix, and the grid, most likely to put all three fans on 5 or 6. Unread words are split by how many letters crossing words reveal. Separately, Claude reads the misses and rewrites up to six
 clue-writing lessons. Each version is saved as `runs/learn/strategy-N.json`.
 
 **Keeping the player honest.** Each fan's prompt holds only what that fan may read. The player never receives the answers: a referee
@@ -48,4 +48,13 @@ at 8,000 characters. With a paid GNews key the full text comes from GNews direct
 
 ## What is not in the repo
 
-Keys and article text. Puzzle files carry only headlines, links and dates.
+Keys and full article text. Puzzle files carry only headlines, links and dates, and traces hold the short lines fans quoted.
+
+## Results
+
+| Folder | What it is |
+|---|---|
+| `runs/learn` | The 5 rounds, with `improvement_log.md` and every strategy version |
+| `runs/final` | The final puzzles |
+| `runs/compare` | Untrained and trained creators on the same days |
+| `runs/trial-*` | Earlier full runs, kept for the record: short extracts, then before the grid fix, then before the scandal filter |

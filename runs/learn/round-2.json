@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-27",
+  "grid": [
+    "#########",
+    "NADELLA##",
+    "##O######",
+    "DRONE###L",
+    "##M##T##A",
+    "##SQUID#V",
+    "##D##L##A",
+    "GOA#JAPAN",
+    "##Y##K##I"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "NADELLA",
+      "clue": "Microsoft CEO who confessed wondering whether AI will leave people better off",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Microsoft CEO Satya Nadella has a confession about the AI boom; says: While often the scaling laws feel like they're handing us superpowers, I sometimes catch myself wondering whether...",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-ceo-satya-nadella-has-a-confession-about-the-ai-boom-says-while-often-the-scaling-laws-feel-like-theyre-handing-us-superpowers-i-sometimes-catch-myself-wondering-whether-/articleshow/137088168.cms",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "DOOMSDAY",
+      "clue": "Marvel's Avengers film that netted ₹14.05 crore in India on Day 11",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday Box Office Collection Day 11",
+        "url": "https://www.sacnilk.com/quicknews/Avengers_Doomsday_2026_Box_Office_Collection_Day_11",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "DRONE",
+      "clue": "Unmanned craft; Raphe mPhibr supplied over 300 logistics versions to the Army",
+      "topic": "current_affairs",
+      "source": {
+        "title": "A surprise 2026 unicorn could be the start of something much bigger",
+        "url": "https://economictimes.indiatimes.com/news/defence/a-surprise-2026-unicorn-could-be-the-start-of-something-much-bigger-india-defence-tech-sector-raphe-mphibr-unicorn-growth-2027/articleshow/137075585.cms?from=mdr",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "LAVANI",
+      "clue": "Besides Tamasha, folk art performed by Vithabai Narayangaonkar, Eetha's subject",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eetha Box Office Collection Day 24",
+        "url": "https://www.sacnilk.com/quicknews/Eetha_2026_Box_Office_Collection_Day_24",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "TILAK",
+      "clue": "Batter Varma, youngest Indian to 2,000 T20I runs, against Sri Lanka",
+      "topic": "sports",
+      "source": {
+        "title": "Tilak Varma Is Youngest Indian To Score 2000 T20I runs",
+        "url": "https://www.rediff.com/cricket/report/india-vs-sri-lanka-3rd-t20i-tilak-varma-is-youngest-indian-to-score-2000-t20i-runs/20261227.htm",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "SQUID",
+      "clue": "MrBeast's billion-view video recreated the Korean series '___ Game'",
+      "topic": "entertainment",
+      "source": {
+        "title": "MrBeast reveals YouTube earnings of $3.7 million after Squid Game video hits 1 billion views",
+        "url": "https://www.hindustantimes.com/trending/us/mrbeast-reveals-youtube-earnings-of-3-7-million-after-squid-game-video-hits-1-billion-views-101798365494006.html",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "GOA",
+      "clue": "Side that conceded 410 as Punjab's Uday Saharan smashed 18 sixes",
+      "topic": "sports",
+      "source": {
+        "title": "Uday Saharan 196 Runs, 18 Sixes, Vijay Hazare Trophy Record",
+        "url": "https://www.rediff.com/cricket/report/uday-saharan-196-runs-18-sixes-vijay-hazare-trophy-record/20261227.htm",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "JAPAN",
+      "clue": "SMFG's home country, as it eyes YES Bank control in ₹74,000-crore deal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Japan's SMFG set to acquire controlling stake in YES Bank in ₹74,000 crore deal, board meeting on December 30",
+        "url": "https://www.livemint.com/money/japans-smfg-set-to-acquire-controlling-stake-in-yes-bank-in-74-000-crore-deal-board-meeting-on-december-30-11798383376446.html",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "7A",
+          "guess": "GOA"
+        },
+        {
+          "word": "6A",
+          "guess": "SQUID"
+        },
+        {
+          "word": "5D",
+          "guess": "TILAK"
+        },
+        {
+          "word": "1A",
+          "guess": "NADELLA"
+        },
+        {
+          "word": "2D",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "2D",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "6A",
+          "guess": "SQUID"
+        },
+        {
+          "word": "1A",
+          "guess": "NADELLA"
+        },
+        {
+          "word": "4D",
+          "guess": "LAVANI"
+        },
+        {
+          "word": "5D",
+          "guess": "TILAK"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "1A",
+          "guess": "NADELLA"
+        },
+        {
+          "word": "3A",
+          "guess": "DRONE"
+        },
+        {
+          "word": "6A",
+          "guess": "SQUID"
+        },
+        {
+          "word": "5D",
+          "guess": "TILAK"
+        },
+        {
+          "word": "2D",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

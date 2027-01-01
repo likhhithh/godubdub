@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-27",
+  "grid": [
+    "R####I###",
+    "I#U##Y###",
+    "CONGRESS#",
+    "H#I##R#A#",
+    "A#C####R#",
+    "#DOOMSDAY",
+    "##R###U##",
+    "ZINC##N##",
+    "######E##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "RICHA",
+      "clue": "Ghosh who sealed India's Benoni win after Shafali's unbeaten 61",
+      "topic": "sports",
+      "source": {
+        "title": "SOuth Africa vs India, 1st T20I: Mandhana lauds Shafali Verma's 'mature innings'",
+        "url": "https://m.rediff.com/cricket/report/south-africa-vs-india-1st-womens-t20i-mandhana-lauds-shafali-vermas-mature-innings/20261227.htm",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "IYER",
+      "clue": "India captain whose 51 in Pune toppled a Babar Azam T20 record",
+      "topic": "sports",
+      "source": {
+        "title": "Shreyas Iyer Breaks Babar Azam's Record With 2026 T20 Run-Spree",
+        "url": "https://m.rediff.com/cricket/report/shreyas-iyer-breaks-babar-azams-record-with-2026-t20-run-spree/20261227.htm",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "UNICORN",
+      "clue": "What drone maker Raphe mPhibr became, a first for Indian defence-tech",
+      "topic": "current_affairs",
+      "source": {
+        "title": "A surprise 2026 unicorn could be the start of something much bigger",
+        "url": "https://economictimes.indiatimes.com/news/defence/a-surprise-2026-unicorn-could-be-the-start-of-something-much-bigger-india-defence-tech-sector-raphe-mphibr-unicorn-growth-2027/articleshow/137075585.cms?from=mdr",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "CONGRESS",
+      "clue": "Party weighing a UP Plan-B with Mukesh Sahani amid SP strains",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Congress explores Plan-B ahead of UP polls amid strains with SP: Sources",
+        "url": "https://www.newindianexpress.com/states/uttar-pradesh/2026/Dec/27/congress-explores-plan-b-ahead-of-up-polls-amid-strains-with-sp-sources",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "SARA",
+      "clue": "Actress Ali Khan who marked her first home with a Ganesh Puja",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sara Ali Khan buys her first home, performs Ganesh Puja; shares inside pictures featuring colourful chandeliers, a private pool and more",
+        "url": "https://www.moneycontrol.com/entertainment/sara-ali-khan-buys-her-first-home-performs-ganesh-puja-shares-inside-pictures-featuring-colourful-chandeliers-a-private-pool-and-more-article-14112049.html",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "DOOMSDAY",
+      "clue": "Marvel's Avengers chapter that earned ₹14.05 crore on its second Sunday",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday Box Office Collection Day 11",
+        "url": "https://www.sacnilk.com/quicknews/Avengers_Doomsday_2026_Box_Office_Collection_Day_11",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "DUNE",
+      "clue": "Its Part Three opened alongside Avengers in a much-awaited year-end clash",
+      "topic": "entertainment",
+      "source": {
+        "title": "THE YEAR OF THE BLOCKBUSTER",
+        "url": "https://timesofindia.indiatimes.com/toi-select/immersive-story/behind-the-scenes/2026-the-year-of-the-blockbuster/freeform/137064066/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "ZINC",
+      "clue": "Metal that defied 2026's sell-off as gold fell and silver crashed",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Gold falls 16%, silver drops 41% in 2026: What drove the sharp correction in metal prices and what investors should know",
+        "url": "https://www.livemint.com/money/personal-finance/gold-falls-16-silver-drops-41-in-2026-what-drove-the-sharp-correction-in-metal-prices-and-what-investors-should-know-11798390084235.html",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "IYER"
+        },
+        {
+          "word": "4A",
+          "guess": "CONGRESS"
+        },
+        {
+          "word": "1D",
+          "guess": "RICHA"
+        },
+        {
+          "word": "5D",
+          "guess": "SARA"
+        },
+        {
+          "word": "6A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "3D",
+          "guess": "UNICORN"
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "5D",
+          "guess": "SARA"
+        },
+        {
+          "word": "7D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "4A",
+          "guess": "CONGRESS"
+        },
+        {
+          "word": "2D",
+          "guess": "IYER"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "UNICORN"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "ZINC"
+        },
+        {
+          "word": "2D",
+          "guess": "IYER"
+        },
+        {
+          "word": "3D",
+          "guess": "UNICORN"
+        },
+        {
+          "word": "5D",
+          "guess": "SARA"
+        },
+        {
+          "word": "4A",
+          "guess": "CONGRESS"
+        },
+        {
+          "word": "6A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

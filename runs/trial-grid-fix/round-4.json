@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#####T##S",
+    "B#M#WAUGH",
+    "I#O##T##R",
+    "SUHANA##I",
+    "H#A#V###M",
+    "O#N#I###P",
+    "P#L#D####",
+    "##A#I####",
+    "JALSA####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "TATA",
+      "clue": "Family name of Trusts facing Charity Commissioner's January 15 deadline",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tata Trusts to meet on January 4; Charity Commissioner’s ultimatum likely to dominate discussions",
+        "url": "https://www.moneycontrol.com/news/business/companies/tata-trusts-to-meet-on-january-4-charity-commissioner-s-ultimatum-likely-to-dominate-discussions-14112855.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "SHRIMP",
+      "clue": "India's biggest marine export to America, sorted and frozen at Kochi's Febin",
+      "topic": "current_affairs",
+      "source": {
+        "title": "up for India’s exporters, but there’s a catch",
+        "url": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/india-exporters-india-eu-trade-deal-india-us-trade-agreement-india-canada-export-growth-factory-challenges/articleshow/137149061.cms?from=mdr",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "BISHOP",
+      "clue": "Piece Praggnanandhaa moved to d5 on move 51 to beat Carlsen",
+      "topic": "sports",
+      "source": {
+        "title": "World Blitz Chess Championship: R Praggnanandhaa hands Magnus Carlsen another painful defeat",
+        "url": "https://m.rediff.com/sports/report/praggnanandhaa-beats-carlsen-erigaisi-in-world-blitz-hunt/20261229.htm",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "MOHANLAL",
+      "clue": "Superstar leading Athimanoharam, Tharun Moorthy's Christmas box office entertainer",
+      "topic": "entertainment",
+      "source": {
+        "title": "Athimanoharam Box Office Collection Day 6",
+        "url": "https://www.sacnilk.com/quicknews/Athimanoharam_2026_Box_Office_Collection_Day_6",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "WAUGH",
+      "clue": "Former Australia captain who feels the 2001 Chennai thriller is overlooked",
+      "topic": "sports",
+      "source": {
+        "title": "'Almost forgotten': Waugh revives India's 2001 glory",
+        "url": "https://m.rediff.com/cricket/report/almost-forgotten-waugh-revives-indias-2001-glory-bgt-india-australia/20261229.htm",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "SUHANA",
+      "clue": "Shah Rukh's daughter, who plays his mentee in King",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Movie Review: Shah Rukh Khan And Suhana Khan's Action Drama Is Entertaining But Flawed",
+        "url": "https://m.rediff.com/movies/column/king-movie-review-shah-rukh-khan-and-suhana-khans-action-drama-is-entertaining-but-flawed/20261229.htm",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "NVIDIA",
+      "clue": "Jensen Huang's chipmaker, facing rivalry from big customers like Google",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nvidia faces growing customer pushback as Google, AMD gain ground",
+        "url": "https://economictimes.indiatimes.com/news/international/business/nvidia-faces-growing-customer-pushback-as-google-amd-gain-ground/articleshow/137147465.cms?from=mdr",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "JALSA",
+      "clue": "Bachchan bungalow at the centre of a sister-in-law's property claim",
+      "topic": "entertainment",
+      "source": {
+        "title": "SCOOP: Amitabh Bachchan offers Rs. 200 crores to Ramola Bachchan to settle Jalsa property dispute; sister-in-law reportedly turns down the offer",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-amitabh-bachchan-offers-rs-200-crores-to-ramola-bachchan-to-settle-jalsa-property-dispute-sister-in-law-reportedly-turns-down-the-offer/",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TATA"
+        },
+        {
+          "word": "5A",
+          "guess": "WAUGH"
+        },
+        {
+          "word": "3D",
+          "guess": "BISHOP"
+        },
+        {
+          "word": "8A",
+          "guess": "JALSA"
+        },
+        {
+          "word": "6A",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "7D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "JALSA"
+        },
+        {
+          "word": "5A",
+          "guess": "WAUGH"
+        },
+        {
+          "word": "4D",
+          "guess": "MOHANLAL"
+        },
+        {
+          "word": "6A",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "1D",
+          "guess": "TATA"
+        },
+        {
+          "word": "7D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SHRIMP"
+        },
+        {
+          "word": "5A",
+          "guess": "WAUGH"
+        },
+        {
+          "word": "8A",
+          "guess": "JALSA"
+        },
+        {
+          "word": "7D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "1D",
+          "guess": "TATA"
+        },
+        {
+          "word": "6A",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

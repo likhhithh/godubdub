@@ -1,0 +1,249 @@
+{
+  "notes": {
+    "candidates": 28,
+    "off_plan": 0,
+    "access": {
+      "sports_fan": {
+        "1A": "own",
+        "1D": "headline",
+        "2D": "unseen",
+        "3A": "headline",
+        "4D": "headline",
+        "5D": "own",
+        "6A": "unseen",
+        "7A": "headline"
+      },
+      "entertainment_fan": {
+        "1A": "own",
+        "1D": "headline",
+        "2D": "unseen",
+        "3A": "own",
+        "4D": "headline",
+        "5D": "own",
+        "6A": "own",
+        "7A": "own"
+      },
+      "current_affairs_fan": {
+        "1A": "headline",
+        "1D": "own",
+        "2D": "own",
+        "3A": "headline",
+        "4D": "own",
+        "5D": "own",
+        "6A": "unseen",
+        "7A": "headline"
+      }
+    },
+    "visibility": {
+      "1A": "headline",
+      "1D": "headline",
+      "2D": "body",
+      "3A": "headline",
+      "4D": "headline",
+      "5D": "body",
+      "6A": "body",
+      "7A": "headline"
+    },
+    "full_text": true
+  },
+  "trace": {
+    "sports_fan": [
+      {
+        "word": "5D",
+        "letters_seen": "____",
+        "wanted_to_say": "HOPE",
+        "evidence": "His best performance included the tour to India, where he scored 278 runs in three innings at an average of 139.00 with two centuries.",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1A",
+        "letters_seen": "_______",
+        "wanted_to_say": "COURAGE",
+        "evidence": "unbelievable courage",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1D",
+        "letters_seen": "C____",
+        "wanted_to_say": "CAPEX",
+        "evidence": "capex gathers pace",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4D",
+        "letters_seen": "______",
+        "wanted_to_say": "TARIFF",
+        "evidence": "Fresh tariff cuts under India-UK trade deal from January 1: Johnnie Walker, Glenfiddich, Rolls-Royce and Charlotte Tilbury could get cheaper",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7A",
+        "letters_seen": "__F_E_",
+        "wanted_to_say": "KOFFEE",
+        "evidence": "renews nepotism attack over 2017 Koffee episode",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "_______",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "3A",
+        "letters_seen": "E_T__",
+        "wanted_to_say": "EETHA",
+        "evidence": "Eetha and Irandu Vaanam Strike Gold",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6A",
+        "letters_seen": "_I_O____",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "3A",
+        "letters_seen": "_____",
+        "wanted_to_say": "EETHA",
+        "evidence": "Shraddha Kapoor's Eetha has emerged as one of December's most remarkable performers",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6A",
+        "letters_seen": "________",
+        "wanted_to_say": "MISOGYNY",
+        "evidence": "It is ingrained, rampant misogyny that stops people",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7A",
+        "letters_seen": "______",
+        "wanted_to_say": "KOFFEE",
+        "evidence": "Koffee With Karan",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1D",
+        "letters_seen": "___E_",
+        "wanted_to_say": "CAPEX",
+        "evidence": "capex gathers pace",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4D",
+        "letters_seen": "T__I_F",
+        "wanted_to_say": "TARIFF",
+        "evidence": "Fresh tariff cuts under India-UK trade deal from January 1: Johnnie Walker, Glenfiddich, Rolls-Royce and Charlotte Tilbury could get cheaper",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1A",
+        "letters_seen": "C______",
+        "wanted_to_say": "COURAGE",
+        "evidence": "'Unbelievable courage': Parthiv Patel lauds Vaibhav Sooryavanshi's fearless approach",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "____N__",
+        "wanted_to_say": "SAVINGS",
+        "evidence": "Here are details of small savings scheme",
+        "allowed_because": "read",
+        "right": false
+      },
+      {
+        "word": "5D",
+        "letters_seen": "_O_E",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "1D",
+        "letters_seen": "_____",
+        "wanted_to_say": "CAPEX",
+        "evidence": "The Centre's capital expenditure stood at Rs 7.5 lakh crore during April-November",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1A",
+        "letters_seen": "C______",
+        "wanted_to_say": "COURAGE",
+        "evidence": "'Unbelievable courage': Parthiv Patel lauds Vaibhav Sooryavanshi's fearless approach",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "_______",
+        "wanted_to_say": "SUKANYA",
+        "evidence": "Sukanya Samriddhi Yojana (SSY) provide 8.2 percent per annum",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4D",
+        "letters_seen": "______",
+        "wanted_to_say": "TARIFF",
+        "evidence": "Fresh tariff cuts under India-UK trade deal from January 1",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "3A",
+        "letters_seen": "E_T__",
+        "wanted_to_say": "EETHA",
+        "evidence": "Avengers: Doomsday and King Lead December's 1500+ Crore Gross Box Office Haul as Eetha and Irandu Vaanam Strike Gold",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7A",
+        "letters_seen": "__F___",
+        "wanted_to_say": "KOFFEE",
+        "evidence": "Karan Johar gives three hints about who will be his final guests on Koffee with Karan.",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6A",
+        "letters_seen": "_I____N_",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "5D",
+        "letters_seen": "___E",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-untrained-2026-12-22",
+  "news_date": "2026-12-22",
+  "grid": [
+    "L##MURPHY",
+    "A#####R##",
+    "PANT##I##",
+    "L##R##Y##",
+    "A#DANGAL#",
+    "N##F##N#A",
+    "D##F##K#X",
+    "#SAIYAARA",
+    "###C####R"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "LAPLAND",
+      "clue": "Snowy Finnish region where Ranveer Allahbadia proposed to Juhi Bhatt",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ranveer Allahbadia gets engaged to Juhi Bhatt in dreamy Finland proposal; shares first pictures",
+        "url": "https://timesofindia.indiatimes.com/relationships/ranveer-allahbadia-gets-engaged-to-juhi-bhatt-in-dreamy-finland-proposal-shares-first-pictures/articleshow/136958615.cms",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "MURPHY",
+      "clue": "Spinner Todd, called up by Australia for the Boxing Day Test",
+      "topic": "sports",
+      "source": {
+        "title": "AUS Vs NZ: Nathan Lyon's Test Career Over? Australia Turn To Todd Murphy For Boxing Day Test",
+        "url": "https://www.rediff.com/cricket/report/aus-vs-nz-nathan-lyons-test-career-over-australia-turn-to-todd-murphy-for-boxing-day-test/20261222.htm",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "PRIYANKA",
+      "clue": "Gandhi who smiled beside Akhilesh after \"positive\" seat-sharing talks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SP-Congress deal sealed? Priyanka beside him, Akhilesh flaunts UP candidates' list",
+        "url": "https://www.indiatoday.in/elections/assembly/story/akhilesh-yadav-flaunts-file-of-names-with-priyanka-gandhi-by-his-side-as-sp-congress-reach-seat-sharing-deal-3066478-2026-12-22",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "PANT",
+      "clue": "His ₹27 crore IPL price was top until Pathirana came along",
+      "topic": "sports",
+      "source": {
+        "title": "IPL vs PSL: Everything you need to know about their financial growth, player salaries, prize money and cricketing records",
+        "url": "https://www.hindustantimes.com/cricket/ipl-vs-psl-everything-you-need-to-know-about-their-financial-growth-player-salaries-prize-money-and-cricketing-records-101797914738792.html",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "TRAFFIC",
+      "clue": "A temporary ___ jam can't justify NSA detention, Allahabad HC observed",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Peaceful Protest Not Ground For NSA Detention: Allahabad HC",
+        "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-peaceful-protest-traffic-disruption-nsa-detention-563613",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "DANGAL",
+      "clue": "Aamir Khan wrestling hit whose India haul Avengers: Doomsday has pinned",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday box office collection day 6: Marvel film beats Dangal lifetime at ₹399 crore, eyes Salaar's record",
+        "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-6-marvel-film-beats-dangal-lifetime-at-396-crore-shows-further-dip-on-tuesday-101797946418968.html",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "answer": "AXAR",
+      "clue": "His career-best 4/26 tangled Sri Lanka in the Rajkot T20I",
+      "topic": "sports",
+      "source": {
+        "title": "'That was the game-changing moment': Iyer on India's win against Sri Lanka",
+        "url": "https://m.rediff.com/cricket/report/that-was-the-game-changing-moment-iyer-on-indias-win-against-sri-lanka/20261222.htm",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "SAIYAARA",
+      "clue": "Musical romance that made Ahaan and Aneet a pair to watch",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ahaan Panday and Aneet Padda Reunite for Mohit Suri’s Next; YRF Announces Christmas 2027 Release Date",
+        "url": "https://dpiff.in/news/ahaan-panday-aneet-padda-mohit-suri-next-film-christmas-2027/",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "PANT"
+        },
+        {
+          "word": "2A",
+          "guess": "MURPHY"
+        },
+        {
+          "word": "7D",
+          "guess": "AXAR"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "DANGAL"
+        },
+        {
+          "word": "3D",
+          "guess": "PRIYANKA"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "SAIYAARA"
+        },
+        {
+          "word": "1D",
+          "guess": "LAPLAND"
+        },
+        {
+          "word": "6A",
+          "guess": "DANGAL"
+        },
+        {
+          "word": "2A",
+          "guess": "MURPHY"
+        },
+        {
+          "word": "3D",
+          "guess": "PRIYANKA"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "DANGAL"
+        },
+        {
+          "word": "2A",
+          "guess": "MURPHY"
+        },
+        {
+          "word": "3D",
+          "guess": "PRIYANKA"
+        },
+        {
+          "word": "5D",
+          "guess": "TRAFFIC"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

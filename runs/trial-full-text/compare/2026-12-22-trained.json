@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-trained-2026-12-22",
+  "news_date": "2026-12-22",
+  "grid": [
+    "SHARVARI#",
+    "I#K######",
+    "N#H##F#A#",
+    "G#I##I#N#",
+    "L#LYON#K#",
+    "E#E##L#U#",
+    "T#SALAAR#",
+    "##H##N###",
+    "###MADRAS"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "SHARVARI",
+      "clue": "Ahaan's co-star in Ali Abbas Zafar's romantic action drama due March 2027",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ahaan Panday and Aneet Padda Reunite for Mohit Suri’s Next; YRF Announces Christmas 2027 Release Date",
+        "url": "https://dpiff.in/news/ahaan-panday-aneet-padda-mohit-suri-next-film-christmas-2027/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "SINGLET",
+      "clue": "Flag-bearing garment that made Bhavana Motwani feel the weight of responsibility",
+      "topic": "sports",
+      "source": {
+        "title": "Google techie Bhavana Motwani is also a powerlifting champion with an IIT Roorkee background",
+        "url": "https://www.hindustantimes.com/trending/google-techie-bhavana-motwani-the-iit-roorkee-graduate-who-lifts-her-way-to-powerlifting-gold-101797913729460.html",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "AKHILESH",
+      "clue": "SP leader whose envelope kept Congress's UP seat tally a secret",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SP-Congress deal sealed? Priyanka beside him, Akhilesh flaunts UP candidates' list",
+        "url": "https://www.indiatoday.in/elections/assembly/story/akhilesh-yadav-flaunts-file-of-names-with-priyanka-gandhi-by-his-side-as-sp-congress-reach-seat-sharing-deal-3066478-2026-12-22",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "FINLAND",
+      "clue": "Country whose Lapland snow framed Ranveer Allahbadia's proposal to Juhi Bhatt",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ranveer Allahbadia gets engaged to Juhi Bhatt in dreamy Finland proposal; shares first pictures",
+        "url": "https://timesofindia.indiatimes.com/relationships/ranveer-allahbadia-gets-engaged-to-juhi-bhatt-in-dreamy-finland-proposal-shares-first-pictures/articleshow/136958615.cms",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "ANKUR",
+      "clue": "Name meaning 'sprout' for HAL's turboprop replacing IAF's Swiss Pilatus trainers",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Ankur' joins IAF: How HTT-40 will train India's next generation of fighter pilots",
+        "url": "https://timesofindia.indiatimes.com/defence/news/ankur-joins-iaf-how-htt-40-will-train-indias-next-generation-of-fighter-pilots/articleshow/136941193.cms",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "LYON",
+      "clue": "Australian off-spinner overlooked for Melbourne's Boxing Day Test, perhaps for good",
+      "topic": "sports",
+      "source": {
+        "title": "AUS Vs NZ: Nathan Lyon's Test Career Over? Australia Turn To Todd Murphy For Boxing Day Test",
+        "url": "https://www.rediff.com/cricket/report/aus-vs-nz-nathan-lyons-test-career-over-australia-turn-to-todd-murphy-for-boxing-day-test/20261222.htm",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "SALAAR",
+      "clue": "Prabhas hit whose Rs 406.45 crore haul Avengers: Doomsday is chasing",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday box office collection day 6: Marvel film beats Dangal lifetime at ₹399 crore, eyes Salaar's record",
+        "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-6-marvel-film-beats-dangal-lifetime-at-396-crore-shows-further-dip-on-tuesday-101797946418968.html",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "MADRAS",
+      "clue": "High Court that found no data behind 10 Christian quota entries",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Madras High Court Quashes Backward Class Reservation For Several Christian Communities, Protects Existing Employments",
+        "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-backward-class-community-reservation-christian-quashed-563742",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "FINLAND"
+        },
+        {
+          "word": "5A",
+          "guess": "LYON"
+        },
+        {
+          "word": "6A",
+          "guess": "SALAAR"
+        },
+        {
+          "word": "2D",
+          "guess": "AKHILESH"
+        },
+        {
+          "word": "4D",
+          "guess": "ANKUR"
+        },
+        {
+          "word": "1D",
+          "guess": "SINGLET"
+        },
+        {
+          "word": "7A",
+          "guess": "MADRAS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SHARVARI"
+        },
+        {
+          "word": "5A",
+          "guess": "LYON"
+        },
+        {
+          "word": "6A",
+          "guess": "SALAAR"
+        },
+        {
+          "word": "3D",
+          "guess": "FINLAND"
+        },
+        {
+          "word": "7A",
+          "guess": "MADRAS"
+        },
+        {
+          "word": "2D",
+          "guess": "AKHILESH"
+        },
+        {
+          "word": "4D",
+          "guess": "ANKUR"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "ANKUR"
+        },
+        {
+          "word": "6A",
+          "guess": "SALAAR"
+        },
+        {
+          "word": "5A",
+          "guess": "LYON"
+        },
+        {
+          "word": "3D",
+          "guess": "FINLAND"
+        },
+        {
+          "word": "2D",
+          "guess": "AKHILESH"
+        },
+        {
+          "word": "7A",
+          "guess": "MADRAS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

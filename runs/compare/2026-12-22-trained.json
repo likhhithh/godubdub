@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-trained-2026-12-22",
+  "news_date": "2026-12-22",
+  "grid": [
+    "D########",
+    "AXAR####Z",
+    "N#######O",
+    "GOLD####M",
+    "A#Y#####B",
+    "L#O###F#I",
+    "#ENVELOPE",
+    "######O##",
+    "FINLAND##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "DANGAL",
+      "clue": "Aamir Khan film whose lifetime India total Avengers: Doomsday has beaten",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday box office collection day 6: Marvel film beats Dangal lifetime at ₹399 crore, eyes Salaar's record",
+        "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-6-marvel-film-beats-dangal-lifetime-at-396-crore-shows-further-dip-on-tuesday-101797946418968.html",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "AXAR",
+      "clue": "Player of the Match whose 4/26 stalled Sri Lanka in Rajkot",
+      "topic": "sports",
+      "source": {
+        "title": "'That was the game-changing moment': Iyer on India's win against Sri Lanka",
+        "url": "https://m.rediff.com/cricket/report/that-was-the-game-changing-moment-iyer-on-indias-win-against-sri-lanka/20261222.htm",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "ZOMBIE",
+      "clue": "Kind of outbreak Kathir and Amirtha face in Love Bite's Kadiyur village",
+      "topic": "entertainment",
+      "source": {
+        "title": "Love Bite Box Office Collection Day 5",
+        "url": "https://www.sacnilk.com/quicknews/Love_Bite_2026_Box_Office_Collection_Day_5",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "GOLD",
+      "clue": "Pledged metal whose borrowers Sitharaman wants given more time before auctions",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Muthoot Finance, Manappuram, others fall up to 4.5% as FM asks lender to give gold loan borrowers time before auctions",
+        "url": "https://www.moneycontrol.com/news/business/markets/muthoot-finance-manappuram-others-fall-up-to-4-5-as-fm-asks-lenders-to-give-gold-loan-borrowers-time-before-auctions-14109160.html",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "LYON",
+      "clue": "Off-spinner Nathan, overlooked as Australia summon Todd Murphy for Boxing Day Test",
+      "topic": "sports",
+      "source": {
+        "title": "AUS Vs NZ: Nathan Lyon's Test Career Over? Australia Turn To Todd Murphy For Boxing Day Test",
+        "url": "https://www.rediff.com/cricket/report/aus-vs-nz-nathan-lyons-test-career-over-australia-turn-to-todd-murphy-for-boxing-day-test/20261222.htm",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "FOOD",
+      "clue": "Crisis over this has Lakshadweep protesting and Rahul Gandhi attacking PM Modi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Lakshadweep protests over food crisis Rahul Gandhi attacks PM Modi",
+        "url": "https://www.indiatoday.in/india/story/lakshadweep-food-crisis-cargo-ships-protests-violence-rahul-gandhi-pm-modi-3066434-2026-12-22",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "ENVELOPE",
+      "clue": "With Priyanka beside him, Akhilesh flaunted this, saying everything was inside",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SP-Congress deal sealed? Priyanka beside him, Akhilesh flaunts UP candidates' list",
+        "url": "https://www.indiatoday.in/elections/assembly/story/akhilesh-yadav-flaunts-file-of-names-with-priyanka-gandhi-by-his-side-as-sp-congress-reach-seat-sharing-deal-3066478-2026-12-22",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "FINLAND",
+      "clue": "Snowy country where Ranveer Allahbadia popped the question to Juhi Bhatt",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ranveer Allahbadia gets engaged to Juhi Bhatt in dreamy Finland proposal; shares first pictures",
+        "url": "https://timesofindia.indiatimes.com/relationships/ranveer-allahbadia-gets-engaged-to-juhi-bhatt-in-dreamy-finland-proposal-shares-first-pictures/articleshow/136958615.cms",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "AXAR"
+        },
+        {
+          "word": "8A",
+          "guess": "FINLAND"
+        },
+        {
+          "word": "4A",
+          "guess": "GOLD"
+        },
+        {
+          "word": "5D",
+          "guess": "LYON"
+        },
+        {
+          "word": "1D",
+          "guess": "DANGAL"
+        },
+        {
+          "word": "6D",
+          "guess": "FOOD"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "FINLAND"
+        },
+        {
+          "word": "1D",
+          "guess": "DANGAL"
+        },
+        {
+          "word": "3D",
+          "guess": "ZOMBIE"
+        },
+        {
+          "word": "4A",
+          "guess": "GOLD"
+        },
+        {
+          "word": "5D",
+          "guess": "LYON"
+        },
+        {
+          "word": "6D",
+          "guess": "FOOD"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ENVELOPE"
+        },
+        {
+          "word": "8A",
+          "guess": "FINLAND"
+        },
+        {
+          "word": "6D",
+          "guess": "FOOD"
+        },
+        {
+          "word": "1D",
+          "guess": "DANGAL"
+        },
+        {
+          "word": "4A",
+          "guess": "GOLD"
+        },
+        {
+          "word": "5D",
+          "guess": "LYON"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

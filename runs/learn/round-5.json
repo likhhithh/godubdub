@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-30",
+  "grid": [
+    "DOOMSDAY#",
+    "####O####",
+    "#CARLSEN#",
+    "####A####",
+    "TOKENS#M#",
+    "##I####Y#",
+    "#ARTEMIS#",
+    "##I####A#",
+    "##K#RAZA#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "DOOMSDAY",
+      "clue": "Marvel's Avengers film that netted ₹5.60 crore in India on Day 14",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday Box Office Collection Day 14",
+        "url": "https://www.sacnilk.com/quicknews/Avengers_Doomsday_2026_Box_Office_Collection_Day_14",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "SOLAN",
+      "clue": "Namhey Mittal's team, which plundered 66 off a single Hamirpur over",
+      "topic": "sports",
+      "source": {
+        "title": "66 runs in a single over! Himachal Pradesh youngster pulls off astonishing feat in U14 tournament",
+        "url": "https://www.hindustantimes.com/cricket/66-runs-in-a-single-over-himachal-pradesh-youngster-pulls-off-astonishing-feat-in-u14-tournament-101798631124068.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "CARLSEN",
+      "clue": "Norwegian who beat Ediz Gurel in Istanbul for a tenth blitz crown",
+      "topic": "sports",
+      "source": {
+        "title": "Carlsen Wins 10th World Blitz Title, Indian GMs Miss Semifinals",
+        "url": "https://www.rediff.com/sports/report/carlsen-wins-10th-world-blitz-title-indian-gms-miss-knockouts/20261230.htm",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "TOKENS",
+      "clue": "Text units AI firms charge by; SpaceX sought half a trillion from Claude",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Anthropic finds out SpaceX was using Claude to train Grok: A complaint to SpaceX leaders, access cut at Tesla too and Grok projects shut down",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-finds-out-spacex-was-using-claude-to-train-grok-a-complaint-to-spacex-leaders-access-cut-at-tesla-too-and-grok-projects-shut-down/articleshow/137178840.cms",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "KIRIK",
+      "clue": "___ Party, whose tenth-anniversary post by Rishab Shetty left Rashmika untagged",
+      "topic": "entertainment",
+      "source": {
+        "title": "Internet reacts after Rishab Shetty skips tagging Rakshit's ex-fiancé Rashmika Mandanna in post on Kirik Party completing 10 years of release",
+        "url": "https://www.hindustantimes.com/entertainment/others/internet-reacts-after-rishab-shetty-skips-tagging-rakshit-shetty-ex-fiance-rashmika-mandanna-in-post-on-kirik-party-101798641098835.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "MYSAA",
+      "clue": "Rashmika Mandanna's gritty action drama likely to benefit from Eetha's success",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shraddha Kapoor's Eetha Paves The Way for Rashmika Mandanna's Mysaa",
+        "url": "https://m.rediff.com/movies/report/shraddha-kapoors-eetha-paves-the-way-for-rashmika-mandannas-mysaa/20261230.htm",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "ARTEMIS",
+      "clue": "Nasa's ___ II took astronauts farther from Earth than anyone before",
+      "topic": "current_affairs",
+      "source": {
+        "title": "From AI agents that slipped past safeguards and machines tackling century-old mathematical puzzles to a $6.3 billion crypto heist and Apple's first foldable iPhone: 10 technology stories that made 202",
+        "url": "https://timesofindia.indiatimes.com/technology/aiq/from-ai-agents-that-slipped-past-safeguards-and-machines-tackling-century-old-mathematical-puzzles-to-a-6-3-billion-crypto-heist-and-apples-first-foldable-iphone-10-technology-stories-that-made-2026-a-year-of-extraordinary-breakthroughs-and-uncomfortable-questions/articleshow/137149660.cms",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "RAZA",
+      "clue": "Zimbabwe captain Sikandar, excited to tour India after nearly 25 years",
+      "topic": "sports",
+      "source": {
+        "title": "First Tour In 25 Years: Why India Tour Is Crucial For Zimbabwe",
+        "url": "https://m.rediff.com/cricket/report/first-tour-in-25-years-why-india-tour-is-crucial-for-zimbabwe/20261230.htm",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "CARLSEN"
+        },
+        {
+          "word": "8A",
+          "guess": "RAZA"
+        },
+        {
+          "word": "2D",
+          "guess": "SOLAN"
+        },
+        {
+          "word": "5D",
+          "guess": "KIRIK"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "6D",
+          "guess": "MYSAA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "CARLSEN"
+        },
+        {
+          "word": "1A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "5D",
+          "guess": "KIRIK"
+        },
+        {
+          "word": "6D",
+          "guess": "MYSAA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "CARLSEN"
+        },
+        {
+          "word": "4A",
+          "guess": "TOKENS"
+        },
+        {
+          "word": "7A",
+          "guess": "ARTEMIS"
+        },
+        {
+          "word": "5D",
+          "guess": "KIRIK"
+        },
+        {
+          "word": "1A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "6D",
+          "guess": "MYSAA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "SOLAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

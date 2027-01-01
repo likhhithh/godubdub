@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-trained-2026-12-23",
+  "news_date": "2026-12-23",
+  "grid": [
+    "##D#A####",
+    "##O#R####",
+    "##P#R####",
+    "MAIDENS#S",
+    "A#N#A###A",
+    "R#GURUKUL",
+    "S###S#I#M",
+    "H#####N#A",
+    "###JARGON"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "DOPING",
+      "clue": "Athletes' drug cheating, targeted by a Winter Session Bill in Rajya Sabha",
+      "topic": "current_affairs",
+      "source": {
+        "title": "HIGHLIGHTS | Winter Session Day 3: RS clears Anti-Doping Bill; LS functions smoothly, debates GST bills",
+        "url": "https://www.newindianexpress.com/live/2026/Dec/23/parliament-winter-session-day-3-live",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "ARREARS",
+      "clue": "8th Pay Commission back pay that may arrive in a 40:60 split",
+      "topic": "current_affairs",
+      "source": {
+        "title": "8th Pay Commission salary hike: Employees may get arrears in two parts, but not on allowances, says Axis Bank report",
+        "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-salary-hike-employees-may-get-arrears-in-two-parts-but-not-on-allowances-says-axis-bank-report-11798002229817.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "MAIDENS",
+      "clue": "Sajana bowled a record nine of these scoreless overs in Cuttack",
+      "topic": "sports",
+      "source": {
+        "title": "9 maidens, a hat-trick and a World Record to savour: Kerala all-rounder Sajana's dream day out",
+        "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/23/9-maidens-a-hat-trick-and-a-world-record-to-savour-kerala-all-rounder-sajanas-dream-day-out",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "MARSH",
+      "clue": "Australian who swapped IPL for PSL, wanting more time with family",
+      "topic": "sports",
+      "source": {
+        "title": "Steve Smith Stays With Multan Sultans For 2027 PSL Season",
+        "url": "https://m.rediff.com/cricket/report/multan-sultans-secure-steve-smith-amidst-psl-ipl-player-battle/20261223.htm",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "SALMAN",
+      "clue": "Actor whose Galwan-set film drew a contempt notice over a liquor song",
+      "topic": "entertainment",
+      "source": {
+        "title": "Contempt Notice For Salman's Maatrubhumi",
+        "url": "https://m.rediff.com/news/commentary/2026/dec/23/contempt-notice-for-salmans-maatrubhumi/3b7f07f3a80f8dc38bd0247fb33b88b2",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "GURUKUL",
+      "clue": "Old-style school in the name of Qazi Touqeer's 2005 singing show",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Voting on religious grounds?’ BJP vs Omar Abdullah over singer Qazi Touqeer's Bigg Boss 20 loss",
+        "url": "https://www.hindustantimes.com/india-news/voting-on-religious-grounds-bjp-vs-omar-abdullah-over-singer-qazi-touqeers-bigg-boss-loss-101797998371886.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "KING",
+      "clue": "Shah Rukh's Christmas offering, booked into about 5,500 screens",
+      "topic": "entertainment",
+      "source": {
+        "title": "EXCLUSIVE: Shah Rukh Khan’s King to take India by storm with 18,000+ shows across 5,500 screens",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-shah-rukh-khans-king-to-take-india-by-storm-with-18000-shows-across-5500-screens/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "JARGON",
+      "clue": "What Anthropic's agents invent, besides bureaucracy, when they rarely hear from humans",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Researcher says Anthropic has a ‘shadow company’ of code-writing AI agents 10x larger than its staff: ‘As you might imagine, this is …’",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/researcher-says-anthropic-has-a-shadow-company-of-code-writing-ai-agents-10x-larger-than-its-staff-as-you-might-imagine-this-is-/articleshow/136992506.cms",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "MARSH"
+        },
+        {
+          "word": "3A",
+          "guess": "MAIDENS"
+        },
+        {
+          "word": "6D",
+          "guess": "KING"
+        },
+        {
+          "word": "1D",
+          "guess": "DOPING"
+        },
+        {
+          "word": "2D",
+          "guess": "ARREARS"
+        },
+        {
+          "word": "4D",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "5A",
+          "guess": "GURUKUL"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MAIDENS"
+        },
+        {
+          "word": "6D",
+          "guess": "KING"
+        },
+        {
+          "word": "1D",
+          "guess": "DOPING"
+        },
+        {
+          "word": "4D",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "5A",
+          "guess": "GURUKUL"
+        },
+        {
+          "word": "2D",
+          "guess": "ARREARS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MAIDENS"
+        },
+        {
+          "word": "1D",
+          "guess": "DOPING"
+        },
+        {
+          "word": "6D",
+          "guess": "KING"
+        },
+        {
+          "word": "7A",
+          "guess": "JARGON"
+        },
+        {
+          "word": "2D",
+          "guess": "ARREARS"
+        },
+        {
+          "word": "4D",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "5A",
+          "guess": "GURUKUL"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

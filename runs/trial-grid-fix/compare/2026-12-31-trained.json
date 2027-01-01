@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-trained-2026-12-31",
+  "news_date": "2026-12-31",
+  "grid": [
+    "SENSEX##B",
+    "###H##S#R",
+    "##KANGANA",
+    "###M##M#H",
+    "###I##S#M",
+    "##T###O#O",
+    "##ALLEN#S",
+    "##T######",
+    "#JAILER##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "SENSEX",
+      "clue": "BSE benchmark that slid 300 points from its high on 2026's finale",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sensex falls 300 pts from day's high, Nifty near 25,050: 5 key factors behind markets turning red",
+        "url": "https://www.moneycontrol.com/news/business/markets/sensex-falls-300-pts-from-day-s-high-nifty-near-25-050-3-key-factors-behind-markets-turning-red-14114238.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "SHAMI",
+      "clue": "Cricketer whose estranged wife wants to contest an election against him",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Mohammed Shami's estranged wife seeks to contest election against him in UP: ‘Wherever you go, my shadow will follow’",
+        "url": "https://www.hindustantimes.com/india-news/mohammed-shami-estranged-wife-hasin-jahan-seeks-to-contest-up-election-against-him-rld-congress-amroha-district-latest-news-101798679983270.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "BRAHMOS",
+      "clue": "Supersonic cruise missile reflecting India's big 2026 bet on defence exports",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The year in things: 10 objects that tell the story of India in 2026",
+        "url": "https://economictimes.indiatimes.com/news/india/the-year-in-things-10-objects-that-tell-the-story-of-india-in-2026/articleshow/137190184.cms?from=mdr",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "SAMSON",
+      "clue": "He smashed 89 in the T20 World Cup final, yet was later dropped",
+      "topic": "sports",
+      "source": {
+        "title": "From Vaibhav Sooryavanshi's debut to Suryakumar Yadav's T20I exit: India's 7 biggest selection calls of 2026",
+        "url": "https://www.hindustantimes.com/cricket/from-vaibhav-sooryavanshis-debut-to-suryakumar-yadavs-t20i-exit-indias-7-biggest-selection-calls-of-2026-101798625829392.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "KANGANA",
+      "clue": "Actor-politician who calls Karan Johar a 'sore loser'",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kangana calls KJo a sore loser, renews nepotism attack over 2017 Koffee episode",
+        "url": "https://www.indiatoday.in/movies/celebrities/story/kangana-ranaut-karan-johar-koffee-with-karan-2017-nepotism-row-3072369-2026-12-31",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "answer": "TATA",
+      "clue": "These Trusts are questioning how far the RBI's writ runs",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tata Trusts questions RBI’s jurisdiction over charitable trusts in response to draft NBFC norms",
+        "url": "https://www.moneycontrol.com/news/business/companies/tata-trusts-questions-rbis-jurisdiction-over-charitable-trusts-in-response-to-draft-nbfc-norms-14114743.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "ALLEN",
+      "clue": "Filmmaker who calls claim he married his daughter a 'brainless smear'",
+      "topic": "entertainment",
+      "source": {
+        "title": "Woody Allen dismisses claim he married his daughter",
+        "url": "https://m.rediff.com/news/commentary/2026/dec/31/woody-allen-dismisses-claim-he-married-his-daughter/7eb28ed2ef45c8829f7d7c895ee9695a",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "JAILER",
+      "clue": "Rajinikanth's '___ 2', now the biggest Tamil film of all time",
+      "topic": "entertainment",
+      "source": {
+        "title": "Top Highest Grossing Films in India in 2026: Ramayana Part One and Dhurandhar The Revenge lead a record breaking year",
+        "url": "https://www.pinkvilla.com/entertainment/box-office/top-highest-grossing-films-in-india-in-2026-ramayana-part-one-and-dhurandhar-the-revenge-lead-a-record-breaking-year-1407214",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "4D",
+          "guess": "SAMSON"
+        },
+        {
+          "word": "1A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "5A",
+          "guess": "KANGANA"
+        },
+        {
+          "word": "7A",
+          "guess": "ALLEN"
+        },
+        {
+          "word": "6D",
+          "guess": "TATA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "5A",
+          "guess": "KANGANA"
+        },
+        {
+          "word": "1A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "7A",
+          "guess": "ALLEN"
+        },
+        {
+          "word": "8A",
+          "guess": "JAILER"
+        },
+        {
+          "word": "6D",
+          "guess": "TATA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "2D",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "3D",
+          "guess": "BRAHMOS"
+        },
+        {
+          "word": "5A",
+          "guess": "KANGANA"
+        },
+        {
+          "word": "6D",
+          "guess": "TATA"
+        },
+        {
+          "word": "7A",
+          "guess": "ALLEN"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

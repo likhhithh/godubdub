@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-31",
+  "grid": [
+    "COURAGE##",
+    "A########",
+    "P######S#",
+    "EETHA##U#",
+    "X#A####K#",
+    "##R#H##A#",
+    "#MISOGYNY",
+    "##F#P##Y#",
+    "KOFFEE#A#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "COURAGE",
+      "clue": "Fearless quality Parthiv Patel saw as Sooryavanshi, 15, hit Archer for six",
+      "topic": "sports",
+      "source": {
+        "title": "'Unbelievable courage': Parthiv Patel lauds Vaibhav Sooryavanshi's fearless approach",
+        "url": "https://www.rediff.com/cricket/report/unbelievable-courage-parthiv-patel-lauds-vaibhav-sooryavanshis-fearless-approach/20261231.htm",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "CAPEX",
+      "clue": "Centre's asset-building spend, briefly: Rs 7.5 lakh crore by November",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Centre's fiscal deficit hits 63.2% of FY27 target in November; capex gathers pace",
+        "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/news/business/economy/centre-s-fiscal-deficit-hits-63-2-of-fy27-target-in-november-capex-gathers-pace-14114729.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "SUKANYA",
+      "clue": "First word of the scheme matching senior citizens' 8.2% interest rate",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Interest rate for PPF, SCSS, KVP and NSC for January to March 2027 quarter: Here are details of small savings scheme",
+        "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/news/business/personal-finance/interest-rate-for-ppf-scss-kvp-and-nsc-for-january-to-march-2027-quarter-here-are-details-of-small-savings-scheme-14114556.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "EETHA",
+      "clue": "Shraddha Kapoor film that passed Rs 171 crore despite Avengers and King",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday and King Lead December's 1500+ Crore Gross Box Office Haul as Eetha and Irandu Vaanam Strike Gold",
+        "url": "https://www.sacnilk.com/news/avengers-doomsday-and-king-lead-decembers-1500-crore-gross-box-office-haul-as-eetha-and-irandu-vaanam-strike-gold",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "TARIFF",
+      "clue": "Import levy on Scotch, falling from 75% to 71.1% under UK pact",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Fresh tariff cuts under India-UK trade deal from January 1: Johnnie Walker, Glenfiddich, Rolls-Royce and Charlotte Tilbury could get cheaper",
+        "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/news/business/fresh-tariff-cuts-under-india-uk-trade-deal-from-january-1-johnnie-walker-glenfiddich-rolls-royce-and-charlotte-tilbury-could-get-cheaper-14114282.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "HOPE",
+      "clue": "Captain who piled up 278 runs in three innings in India",
+      "topic": "sports",
+      "source": {
+        "title": "Gill, Rohit, Kohli: A look back at ODI cricket's biggest stars of 2026",
+        "url": "https://m.rediff.com/cricket/report/gill-rohit-kohli-a-look-back-at-odi-crickets-biggest-stars-of-2026/20261231.htm",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "MISOGYNY",
+      "clue": "Hina Khan's 'ingrained, rampant' charge after Qazi Touqeer's Bigg Boss defeat",
+      "topic": "entertainment",
+      "source": {
+        "title": "Hina Khan hits back at 'Kashmiri Curse' claim after Qazi Touqeer's Bigg Boss 20 defeat; Says her own people never supported her",
+        "url": "https://timesofindia.indiatimes.com/tv/news/hindi/hina-khan-hits-back-at-kashmiri-curse-claim-after-qazi-touqeers-bigg-boss-20-defeat-says-her-own-people-never-supported-her/articleshow/137204632.cms",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "KOFFEE",
+      "clue": "Karan Johar's oddly spelt brew, saving three surprise guests for last",
+      "topic": "entertainment",
+      "source": {
+        "title": "Karan Johar gives three hints about who will be his final guests on Koffee with Karan. Can you decode them?",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/karan-johar-teases-three-surprise-guests-for-koffee-with-karan-season-9-finale-shah-rukh-khan-return-101798686889219.html",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "HOPE"
+        },
+        {
+          "word": "1A",
+          "guess": "COURAGE"
+        },
+        {
+          "word": "1D",
+          "guess": "CAPEX"
+        },
+        {
+          "word": "4D",
+          "guess": "TARIFF"
+        },
+        {
+          "word": "7A",
+          "guess": "KOFFEE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "6A",
+          "guess": "MISOGYNY"
+        },
+        {
+          "word": "7A",
+          "guess": "KOFFEE"
+        },
+        {
+          "word": "1D",
+          "guess": "CAPEX"
+        },
+        {
+          "word": "4D",
+          "guess": "TARIFF"
+        },
+        {
+          "word": "1A",
+          "guess": "COURAGE"
+        },
+        {
+          "word": "2D",
+          "guess": "SAVINGS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CAPEX"
+        },
+        {
+          "word": "1A",
+          "guess": "COURAGE"
+        },
+        {
+          "word": "2D",
+          "guess": "SUKANYA"
+        },
+        {
+          "word": "4D",
+          "guess": "TARIFF"
+        },
+        {
+          "word": "3A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "7A",
+          "guess": "KOFFEE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

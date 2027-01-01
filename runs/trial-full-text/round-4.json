@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-29",
+  "grid": [
+    "###G#####",
+    "BISHOP###",
+    "O##E#####",
+    "DUKE#####",
+    "H###J####",
+    "ASTRA####",
+    "N###LODHI",
+    "A###S####",
+    "#CUDA####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "GHEE",
+      "clue": "Gowardhan freebie that upstaged a Haiwaan promotion on a quiz show",
+      "topic": "entertainment",
+      "source": {
+        "title": "10 Things Bollywood Taught Us in 2026",
+        "url": "https://www.rediff.com/movies/special/10-things-bollywood-taught-us-in-2026-major-controversies-surprises-and-movie-highlights/20261229.htm",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "BISHOP",
+      "clue": "Piece moved to d5 on move 51 to seal an Istanbul upset",
+      "topic": "sports",
+      "source": {
+        "title": "World Blitz Chess Championship: R Praggnanandhaa hands Magnus Carlsen another painful defeat",
+        "url": "https://m.rediff.com/sports/report/praggnanandhaa-beats-carlsen-erigaisi-in-world-blitz-hunt/20261229.htm",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "BODHANA",
+      "clue": "England player who beat Assaubayeva with the black pieces in 58 moves",
+      "topic": "sports",
+      "source": {
+        "title": "World Blitz: 11-year-old Indian-origin star Bodhana stuns Humpy, rises to second place",
+        "url": "https://www.indiatoday.in/sports/other-sports/story/world-blitz-championship-2026-bodhana-sivanandan-beats-humpy-koneru-report-3071283-2026-12-29",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "DUKE",
+      "clue": "Bike now Rs 1,263 dearer, with its tank enlarged to 13.5 litres",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Updated KTM 160 Duke launched at Rs 1.93 lakh",
+        "url": "https://www.autocarindia.com/bike-news/updated-ktm-160-duke-launched-at-rs-193-lakh-441704",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "JALSA",
+      "clue": "Address valued at Rs 120 crores in a 2024 Rajya Sabha affidavit",
+      "topic": "entertainment",
+      "source": {
+        "title": "SCOOP: Amitabh Bachchan offers Rs. 200 crores to Ramola Bachchan to settle Jalsa property dispute; sister-in-law reportedly turns down the offer",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-amitabh-bachchan-offers-rs-200-crores-to-ramola-bachchan-to-settle-jalsa-property-dispute-sister-in-law-reportedly-turns-down-the-offer/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "ASTRA",
+      "clue": "AI model that reassembled four shredded documents in about 20 minutes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Delhi man uses ChatGPT Astra to recreate torn Metro ticket, QR code actually works",
+        "url": "https://www.indiatoday.in/technology/news/story/delhi-man-uses-chatgpt-astra-to-recreate-torn-metro-ticket-qr-code-actually-works-3070923-2026-12-29",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "LODHI",
+      "clue": "Road whose rain gauge led Delhi with 2 mm after cloud seeding",
+      "topic": "current_affairs",
+      "source": {
+        "title": "12 sorties, 22 flares, 97 minutes: Inside details of how Delhi conducted cloud seeding",
+        "url": "https://www.indiatoday.in/science/story/12-sorties-in-97-minutes-how-delhi-created-artificial-rain-with-cloud-seeding-3070587-2026-12-29",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "CUDA",
+      "clue": "Software platform helping tie AI developers to Nvidia's chips",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nvidia faces growing customer pushback as Google, AMD gain ground",
+        "url": "https://economictimes.indiatimes.com/news/international/business/nvidia-faces-growing-customer-pushback-as-google-amd-gain-ground/articleshow/137147465.cms?from=mdr",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "BISHOP"
+        },
+        {
+          "word": "2D",
+          "guess": "BODHANA"
+        },
+        {
+          "word": "3A",
+          "guess": "DUKE"
+        },
+        {
+          "word": "5A",
+          "guess": "ASTRA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "JALSA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GHEE"
+        },
+        {
+          "word": "4D",
+          "guess": "JALSA"
+        },
+        {
+          "word": "3A",
+          "guess": "DUKE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "ASTRA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "DUKE"
+        },
+        {
+          "word": "7A",
+          "guess": "CUDA"
+        },
+        {
+          "word": "6A",
+          "guess": "LODHI"
+        },
+        {
+          "word": "5A",
+          "guess": "ASTRA"
+        },
+        {
+          "word": "4D",
+          "guess": "JALSA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "BIKE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

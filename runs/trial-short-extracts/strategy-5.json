@@ -1,0 +1,32 @@
+{
+  "version": 5,
+  "plan": {
+    "entertainment/headline": 2,
+    "current_affairs/headline": 2,
+    "sports/body": 2,
+    "entertainment/body": 1,
+    "current_affairs/body": 1
+  },
+  "evidence": {
+    "own": {
+      "solved": 41,
+      "tried": 42
+    },
+    "headline": {
+      "solved": 40,
+      "tried": 41
+    },
+    "unseen": {
+      "solved": 5,
+      "tried": 36
+    }
+  },
+  "lessons": [
+    "When the answer appears in a headline, build the clue around that headline's recognisable subject and event so fans from other topics can connect the two, and count it as a likely solve for them.",
+    "When the answer appears only in an article body, anchor the clue to a specific detail from that article that its own-topic fan can confirm but that does not identify the answer to someone who never read it.",
+    "For body-only answers, check that an outsider cannot settle on the answer from general knowledge or common sense, avoiding familiar hooks and situations with only one obvious completion, especially for ordinary words.",
+    "Do not rely on general knowledge to rescue a fan who is short, because a guess their reading does not support may be left blank.",
+    "Before finalising, count for each fan the answers from the clued article on their own topic, other-topic headline answers and any leaks, not counting a word that merely appears in their article when the clue points to a different story, and",
+    "If a fan's count still falls outside 5 to 6 after tightening or opening up clues, report it to the word-mix owner."
+  ]
+}

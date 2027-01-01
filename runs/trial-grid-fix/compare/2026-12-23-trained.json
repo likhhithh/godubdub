@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-trained-2026-12-23",
+  "news_date": "2026-12-23",
+  "grid": [
+    "K#HASINA#",
+    "A###A##X#",
+    "RIJIJU#A#",
+    "A###A##R#",
+    "N###N#V##",
+    "#SUHANA##",
+    "######N##",
+    "######G##",
+    "##NARMADA"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "KARAN",
+      "clue": "Talk-show host ready to haul CarryMinati back before a judge",
+      "topic": "entertainment",
+      "source": {
+        "title": "Karan Johar says he will take CarryMinati to court again if he attempts similar defamatory content: Problem with people making that kind of fun of me",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/karan-johar-says-he-will-take-carryminati-to-court-again-if-he-attempts-similar-defamatory-content-shares-there-is-a-problem-with-that-kind-of-joke-101798040082574.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "HASINA",
+      "clue": "Former Dhaka leader planning a Saturday homecoming by land",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bangladesh ex-PM Sheikh Hasina plans to return home by land on Saturday, her aide says",
+        "url": "https://www.newindianexpress.com/world/2026/Dec/23/bangladesh-ex-pm-sheikh-hasina-plans-to-return-home-by-land-on-saturday-her-aide-says",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "SAJANA",
+      "clue": "Kerala all-rounder who bowled nine overs without conceding a run",
+      "topic": "sports",
+      "source": {
+        "title": "9 maidens, a hat-trick and a World Record to savour: Kerala all-rounder Sajana's dream day out",
+        "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/23/9-maidens-a-hat-trick-and-a-world-record-to-savour-kerala-all-rounder-sajanas-dream-day-out",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "AXAR",
+      "clue": "Player of the Match with career-best T20I figures against Sri Lanka",
+      "topic": "sports",
+      "source": {
+        "title": "Abhishek, Sooryavanshi: India's new T20 opening storm!",
+        "url": "https://www.rediff.com/cricket/report/abhishek-sooryavanshi-indias-new-t20-opening-storm/20261223.htm",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "RIJIJU",
+      "clue": "Parliamentary Affairs Minister who ruled out 'bulldozing' Rajya Sabha proceedings",
+      "topic": "current_affairs",
+      "source": {
+        "title": "HIGHLIGHTS | Winter Session Day 3: RS clears Anti-Doping Bill; LS functions smoothly, debates GST bills",
+        "url": "https://www.newindianexpress.com/live/2026/Dec/23/parliament-winter-session-day-3-live",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "VANGA",
+      "clue": "Director whose 'Oscar-worthy' dig followed Naseeruddin Shah's Dhurandhar remark",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sandeep Reddy Vanga's 'Oscar-worthy' dig after Naseeruddin Shah's Dhurandhar remark",
+        "url": "https://www.indiatoday.in/movies/celebrities/story/sandeep-reddy-vanga-reacts-naseeruddin-shah-dhurandhar-rejection-remark-3067236-2026-12-23",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "SUHANA",
+      "clue": "Newcomer making her theatrical debut in Siddharth Anand's King",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan's King beats lifetime collection of Salman Khan's Maatrubhumi with just advance booking, mints ₹60 crore before release",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/shah-rukh-khan-king-advance-booking-beats-salman-khan-maatrubhumi-box-office-mints-60-crore-before-release-siddharth-anand-suhana-khan-101798003567837.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "NARMADA",
+      "clue": "River whose water is finally reaching the Vindhya region after 45 years",
+      "topic": "current_affairs",
+      "source": {
+        "title": "flow tunnel brings Narmada water to Vindhya region, bringing life to nearly 2 lakh hectares of land",
+        "url": "https://economictimes.indiatimes.com/news/economy/infrastructure/50-year-wait-ends-indias-longest-gravity-flow-tunnel-brings-narmada-water-to-vindhya-region-bringing-life-to-nearly-2-lakh-hectares-of-land/articleshow/136969559.cms?from=mdr",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "HASINA"
+        },
+        {
+          "word": "4D",
+          "guess": "AXAR"
+        },
+        {
+          "word": "3D",
+          "guess": "SAJANA"
+        },
+        {
+          "word": "6D",
+          "guess": "VANGA"
+        },
+        {
+          "word": "8A",
+          "guess": "NARMADA"
+        },
+        {
+          "word": "1D",
+          "guess": "KARAN"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "6D",
+          "guess": "VANGA"
+        },
+        {
+          "word": "2A",
+          "guess": "HASINA"
+        },
+        {
+          "word": "3D",
+          "guess": "SAJANA"
+        },
+        {
+          "word": "1D",
+          "guess": "KARAN"
+        },
+        {
+          "word": "8A",
+          "guess": "NARMADA"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "HASINA"
+        },
+        {
+          "word": "8A",
+          "guess": "NARMADA"
+        },
+        {
+          "word": "5A",
+          "guess": "RIJIJU"
+        },
+        {
+          "word": "3D",
+          "guess": "SAJANA"
+        },
+        {
+          "word": "6D",
+          "guess": "VANGA"
+        },
+        {
+          "word": "1D",
+          "guess": "KARAN"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

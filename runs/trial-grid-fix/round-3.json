@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#########",
+    "#ROCKSTAR",
+    "B###I####",
+    "HASINA###",
+    "O#A#G####",
+    "G#Y###U##",
+    "L#A#CODEX",
+    "E#L###A##",
+    "#KISHAN##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "ROCKSTAR",
+      "clue": "GTA 6 maker that US emergency doctors have written to",
+      "topic": "entertainment",
+      "source": {
+        "title": "US emergency doctors have a request for GTA 6 maker Rockstar Games: Make hospitals ‘no-violence zones’, just like you have kept out schools and …",
+        "url": "https://timesofindia.indiatimes.com/technology/gaming/us-emergency-doctors-have-a-request-for-gta-6-maker-rockstar-games-make-hospitals-no-violence-zones-just-like-you-have-kept-out-schools-and-/articleshow/137117574.cms",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "KING",
+      "clue": "Shah Rukh Khan's action thriller that has joined the Rs 200 crore club",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box Office Collection Day 5",
+        "url": "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_5",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "BHOGLE",
+      "clue": "Commentator Harsha, who rates back-to-back champions RCB the team to beat",
+      "topic": "sports",
+      "source": {
+        "title": "IPL: Why RCB Are Overwhelming Favourites For A Three-Peat",
+        "url": "https://m.rediff.com/cricket/report/ipl-why-rcb-are-overwhelming-favourites-for-a-three-peat/20261228.htm",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "HASINA",
+      "clue": "Ousted Bangladesh PM, in aqua-blue saree, vowing at Petrapole to return",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India to stamp Hasina's passport for travel, prison van awaits in Bangladesh",
+        "url": "https://www.indiatoday.in/world/story/sheikh-hasina-return-india-passport-stamp-bangladesh-border-terminal-blocked-3069873-2026-12-28",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "SAYALI",
+      "clue": "Kamble who won Indian Idol Legends Return with Ashish Kulkarni",
+      "topic": "entertainment",
+      "source": {
+        "title": "And The Winners Of Indian Idol Legends Return Are...",
+        "url": "https://www.rediff.com/news/commentary/2026/dec/28/and-the-winners-of-indian-idol-legends-return-are.../aa3a24c63016baa3797b441db52a76b4",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "UDAN",
+      "clue": "Centre's regional connectivity scheme, with 18 airports lacking scheduled services",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UDAN scheme: 18 airports lack scheduled flights after Rs 708 crore expenditure",
+        "url": "https://www.indiatoday.in/india/story/udan-scheme-18-airports-no-scheduled-flights-rs-708-crore-spent-3070432-2026-12-28",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "CODEX",
+      "clue": "OpenAI coding tool that now runs with Microsoft's containers switched on",
+      "topic": "current_affairs",
+      "source": {
+        "title": "A year after Windows head Pavan Davuluri faced ‘hate’ for calling Windows an ‘Agentic OS’, he admits AI Agents are a ‘problem’ on Windows, so Microsoft is putting them inside containers with rules the",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/a-year-after-windows-head-pavan-davuluri-faced-hate-for-calling-windows-an-agentic-os-he-admits-ai-agents-are-a-problem-on-windows-so-microsoft-is-putting-them-inside-containers-with-rules-they-cannot-change/articleshow/137098167.cms",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "KISHAN",
+      "clue": "India wicketkeeper who made 2026 his own with 1,358 T20I runs",
+      "topic": "sports",
+      "source": {
+        "title": "Bossing T20Is: Ishan Kishan reflects on record-breaking year after series sweep",
+        "url": "https://m.rediff.com/cricket/report/bossing-t20is-ishan-kishan-reflects-on-record-breaking-year-after-series-sweep-over-sri-lanka/20261228.htm",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "6D",
+          "guess": "UDAN"
+        },
+        {
+          "word": "3D",
+          "guess": "BHOGLE"
+        },
+        {
+          "word": "1A",
+          "guess": "ROCKSTAR"
+        },
+        {
+          "word": "4A",
+          "guess": "HASINA"
+        },
+        {
+          "word": "2D",
+          "guess": "KING"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ROCKSTAR"
+        },
+        {
+          "word": "2D",
+          "guess": "KING"
+        },
+        {
+          "word": "8A",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "5D",
+          "guess": "SAYALI"
+        },
+        {
+          "word": "4A",
+          "guess": "HASINA"
+        },
+        {
+          "word": "6D",
+          "guess": "UDAN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "4A",
+          "guess": "HASINA"
+        },
+        {
+          "word": "1A",
+          "guess": "ROCKSTAR"
+        },
+        {
+          "word": "7A",
+          "guess": "CODEX"
+        },
+        {
+          "word": "6D",
+          "guess": "UDAN"
+        },
+        {
+          "word": "2D",
+          "guess": "KING"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

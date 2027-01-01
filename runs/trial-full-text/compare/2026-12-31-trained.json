@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-trained-2026-12-31",
+  "news_date": "2026-12-31",
+  "grid": [
+    "B#KHARGE#",
+    "R######D#",
+    "A##SENSEX",
+    "H###E##N#",
+    "MONSTER##",
+    "O###H##I#",
+    "S#PRALAY#",
+    "#######E#",
+    "#######R#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "BRAHMOS",
+      "clue": "Coastal defender the Philippines may reorder, with nearly 60 missiles",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The year in things: 10 objects that tell the story of India in 2026",
+        "url": "https://economictimes.indiatimes.com/news/india/the-year-in-things-10-objects-that-tell-the-story-of-india-in-2026/articleshow/137190184.cms?from=mdr",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "KHARGE",
+      "clue": "Karnataka minister telling police crooners to sing without their uniforms",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Discipline in BJP states, anti-Hindu in Karnataka? Priyank Kharge on cop's suspension",
+        "url": "https://www.indiatoday.in/india/karnataka/story/karnataka-constable-suspension-priyank-kharge-rejects-bjp-anti-hindu-charge-ptag-3072665-2026-12-31",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "EDEN",
+      "clue": "Kolkata 'Gardens' staging Rohit's 300th ODI, its first since 2023",
+      "topic": "sports",
+      "source": {
+        "title": "IND vs ZIM 1st ODI: Rohit Sharma Set For Landmark 300th ODI At Eden Gardens",
+        "url": "https://m.rediff.com/cricket/report/ind-vs-zim-1st-odi-rohit-sharma-set-for-landmark-300th-odi-at-eden-gardens/20261231.htm",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "SENSEX",
+      "clue": "Index that climbed nearly 300 points, then gave it all up on Thursday",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sensex falls 300 pts from day's high, Nifty near 25,050: 5 key factors behind markets turning red",
+        "url": "https://www.moneycontrol.com/news/business/markets/sensex-falls-300-pts-from-day-s-high-nifty-near-25-050-3-key-factors-behind-markets-turning-red-14114238.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "EETHA",
+      "clue": "Shraddha Kapoor's December success, passing Rs 171 crore in 27 days",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday and King Lead December's 1500+ Crore Gross Box Office Haul as Eetha and Irandu Vaanam Strike Gold",
+        "url": "https://www.sacnilk.com/news/avengers-doomsday-and-king-lead-decembers-1500-crore-gross-box-office-haul-as-eetha-and-irandu-vaanam-strike-gold",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "MONSTER",
+      "clue": "Salman's May 2027 release, 'crafted, not prompted', insist its makers",
+      "topic": "entertainment",
+      "source": {
+        "title": "Makers of Salman Khan's Monster drop BTS clip of first glimpse to set the record straight on AI claims: ‘We never take our audience for granted’",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/makers-of-salman-khan-monster-drop-bts-clip-of-first-glimpse-to-set-the-record-straight-on-ai-claims-we-never-take-our-audience-for-granted-101798730465023.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "answer": "IYER",
+      "clue": "Skipper whose side lost 2-0 in Ireland before sweeping Zimbabwe 3-0",
+      "topic": "sports",
+      "source": {
+        "title": "From Vaibhav Sooryavanshi's debut to Suryakumar Yadav's T20I exit: India's 7 biggest selection calls of 2026",
+        "url": "https://www.hindustantimes.com/cricket/from-vaibhav-sooryavanshis-debut-to-suryakumar-yadavs-t20i-exit-indias-7-biggest-selection-calls-of-2026-101798625829392.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "PRALAY",
+      "clue": "Ranveer's zombie adventure with Birla Studios, eyeing December 2027",
+      "topic": "entertainment",
+      "source": {
+        "title": "EXCLUSIVE: After Dhurandhar, Ranveer Singh and Aditya Dhar reunite for another big-screen spectacle; film to go on floors in July 2027",
+        "url": "https://www.pinkvilla.com/entertainment/exclusives/exclusive-after-dhurandhar-ranveer-singh-and-aditya-dhar-reunite-for-another-big-screen-spectacle-film-to-go-on-floors-in-july-2027-1407224",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "EDEN"
+        },
+        {
+          "word": "7D",
+          "guess": "IYER"
+        },
+        {
+          "word": "4A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "6A",
+          "guess": "MONSTER"
+        },
+        {
+          "word": "5D",
+          "guess": "EETHA"
+        },
+        {
+          "word": "2A",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "PRALAY"
+        },
+        {
+          "word": "3D",
+          "guess": "EDEN"
+        },
+        {
+          "word": "5D",
+          "guess": "EETHA"
+        },
+        {
+          "word": "4A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BRAHMOS"
+        },
+        {
+          "word": "2A",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "4A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "3D",
+          "guess": "EDEN"
+        },
+        {
+          "word": "6A",
+          "guess": "MONSTER"
+        },
+        {
+          "word": "5D",
+          "guess": "EETHA"
+        },
+        {
+          "word": "7D",
+          "guess": "GILL"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

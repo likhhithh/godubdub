@@ -1,0 +1,250 @@
+{
+  "notes": {
+    "candidates": 29,
+    "off_plan": 0,
+    "predicted_chance_all_on_target": 0.41,
+    "access": {
+      "sports_fan": {
+        "1A": "headline",
+        "2D": "headline",
+        "3A": "unread, open",
+        "4D": "unread, open",
+        "5D": "own",
+        "6A": "headline",
+        "7A": "own",
+        "8A": "headline"
+      },
+      "entertainment_fan": {
+        "1A": "headline",
+        "2D": "own",
+        "3A": "unread, open",
+        "4D": "own",
+        "5D": "headline",
+        "6A": "own",
+        "7A": "unread, open",
+        "8A": "headline"
+      },
+      "current_affairs_fan": {
+        "1A": "own",
+        "2D": "headline",
+        "3A": "own",
+        "4D": "unread, open",
+        "5D": "headline",
+        "6A": "headline",
+        "7A": "unread, open",
+        "8A": "own"
+      }
+    },
+    "visibility": {
+      "1A": "headline",
+      "2D": "headline",
+      "3A": "body",
+      "4D": "body",
+      "5D": "headline",
+      "6A": "headline",
+      "7A": "body",
+      "8A": "headline"
+    },
+    "full_text": true
+  },
+  "trace": {
+    "sports_fan": [
+      {
+        "word": "8A",
+        "letters_seen": "_____",
+        "wanted_to_say": "JAPAN",
+        "evidence": "Japan's SMFG set to acquire controlling stake in YES Bank in ₹74,000 crore deal",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7A",
+        "letters_seen": "___",
+        "wanted_to_say": "GOA",
+        "evidence": "vs Goa: 133 all out in 28.4 overs",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6A",
+        "letters_seen": "_____",
+        "wanted_to_say": "SQUID",
+        "evidence": "after Squid Game video hits 1 billion views",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5D",
+        "letters_seen": "_I_A_",
+        "wanted_to_say": "TILAK",
+        "evidence": "India batter Tilak Varma etched his name in the record books",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1A",
+        "letters_seen": "_______",
+        "wanted_to_say": "NADELLA",
+        "evidence": "Microsoft CEO Satya Nadella has a confession about the AI boom",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "D___S_A_",
+        "wanted_to_say": "DOOMSDAY",
+        "evidence": "Avengers: Doomsday Box Office Collection Day 11",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4D",
+        "letters_seen": "____N_",
+        "wanted_to_say": "LAVANI",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "3A",
+        "letters_seen": "__O__",
+        "wanted_to_say": "DRONE",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "8A",
+        "letters_seen": "_____",
+        "wanted_to_say": "JAPAN",
+        "evidence": "Japan's SMFG set to acquire controlling stake in YES Bank",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "________",
+        "wanted_to_say": "DOOMSDAY",
+        "evidence": "On Day 11, Avengers: Doomsday collected a net of ₹14.05 Cr across 6,136 shows",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6A",
+        "letters_seen": "S____",
+        "wanted_to_say": "SQUID",
+        "evidence": "Released in 2021, the video recreated challenges from the popular South Korean Netflix series Squid Game",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1A",
+        "letters_seen": "__D____",
+        "wanted_to_say": "NADELLA",
+        "evidence": "Microsoft CEO Satya Nadella has a confession about the AI boom",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4D",
+        "letters_seen": "____N_",
+        "wanted_to_say": "LAVANI",
+        "evidence": "a renowned Marathi Tamasha and Lavani performer",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5D",
+        "letters_seen": "_I_A_",
+        "wanted_to_say": "TILAK",
+        "evidence": "Tilak Varma Is Youngest Indian To Score 2000 T20I runs",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "3A",
+        "letters_seen": "__O__",
+        "wanted_to_say": "DRONE",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "7A",
+        "letters_seen": "__A",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "8A",
+        "letters_seen": "_____",
+        "wanted_to_say": "JAPAN",
+        "evidence": "Japan's Sumitomo Mitsui Financial Group (SMFG) is preparing to take majority control of YES Bank",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1A",
+        "letters_seen": "_______",
+        "wanted_to_say": "NADELLA",
+        "evidence": "Microsoft CEO Satya Nadella has admitted that he sometimes wonders if artificial intelligence (AI) will leave people better off at all.",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "3A",
+        "letters_seen": "_____",
+        "wanted_to_say": "DRONE",
+        "evidence": "It has also supplied more than 300 logistics drones to the Army for operations in difficult terrain.",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6A",
+        "letters_seen": "_____",
+        "wanted_to_say": "SQUID",
+        "evidence": "MrBeast reveals YouTube earnings of $3.7 million after Squid Game video hits 1 billion views",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5D",
+        "letters_seen": "_I_A_",
+        "wanted_to_say": "TILAK",
+        "evidence": "Tilak Varma Is Youngest Indian To Score 2000 T20I runs",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "D_O_S___",
+        "wanted_to_say": "DOOMSDAY",
+        "evidence": "Avengers: Doomsday Box Office Collection Day 11",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4D",
+        "letters_seen": "____N_",
+        "wanted_to_say": "LAVANI",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "7A",
+        "letters_seen": "__A",
+        "wanted_to_say": "GOA",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ]
+  }
+}

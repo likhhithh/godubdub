@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-29",
+  "grid": [
+    "##N#S###R",
+    "##V#U###A",
+    "##I#H###V",
+    "BODHANA#A",
+    "##I#N###N",
+    "#RAMAYANA",
+    "###U#####",
+    "###SHRIMP",
+    "MONK#####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "NVIDIA",
+      "clue": "Jensen Huang's chipmaker, facing customer pushback as Google and AMD gain ground",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nvidia faces growing customer pushback as Google, AMD gain ground",
+        "url": "https://economictimes.indiatimes.com/news/international/business/nvidia-faces-growing-customer-pushback-as-google-amd-gain-ground/articleshow/137147465.cms?from=mdr",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "SUHANA",
+      "clue": "Shah Rukh's 'King' mentee, showing noticeable improvement over her debut",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Movie Review: Shah Rukh Khan And Suhana Khan's Action Drama Is Entertaining But Flawed",
+        "url": "https://m.rediff.com/movies/column/king-movie-review-shah-rukh-khan-and-suhana-khans-action-drama-is-entertaining-but-flawed/20261229.htm",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "RAVANA",
+      "clue": "Ashutosh Rana's 'Hamare Ram' role when VIP refreshments halted the Raipur show",
+      "topic": "entertainment",
+      "source": {
+        "title": "Actor Ashutosh Rana halts 'Hamare Ram' show in Raipur over VIP hospitality row",
+        "url": "https://www.newindianexpress.com/india/2026/Dec/29/actor-ashutosh-rana-halts-hamare-ram-show-in-raipur-over-vip-hospitality-row",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "BODHANA",
+      "clue": "Eleven-year-old who stunned Humpy at the World Blitz in Istanbul",
+      "topic": "sports",
+      "source": {
+        "title": "World Blitz: 11-year-old Indian-origin star Bodhana stuns Humpy, rises to second place",
+        "url": "https://www.indiatoday.in/sports/other-sports/story/world-blitz-championship-2026-bodhana-sivanandan-beats-humpy-koneru-report-3071283-2026-12-29",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "RAMAYANA",
+      "clue": "Nitesh Tiwari's epic, ruling Bollywood's 2026 worldwide box office chart",
+      "topic": "entertainment",
+      "source": {
+        "title": "Top 10 Highest-Grossing Bollywood Films of 2026 at Worldwide Box Office: Ramayana rules with Rs. 1907 crore, King heads for Rs. 500 crore plus final",
+        "url": "https://www.pinkvilla.com/entertainment/box-office/top-10-highest-grossing-bollywood-films-of-2026-at-worldwide-box-office-ramayana-rules-with-rs-1907-crore-king-heads-for-rs-500-crore-final-1407193",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "MUSK",
+      "clue": "SpaceX boss called, alongside Altman, to a US Congress AI hearing",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Elon Musk, Sam Altman among 5 tech titans summoned for US Congress hearing on AI regulation",
+        "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/world/elon-musk-sam-altman-among-5-tech-titans-summoned-for-us-congress-hearing-on-ai-regulation-article-14113323.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "SHRIMP",
+      "clue": "Indian seafood export to America caught in Trump's tariff trouble",
+      "topic": "current_affairs",
+      "source": {
+        "title": "up for India’s exporters, but there’s a catch",
+        "url": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/india-exporters-india-eu-trade-deal-india-us-trade-agreement-india-canada-export-growth-factory-challenges/articleshow/137149061.cms?from=mdr",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "MONK",
+      "clue": "Harsha Bhogle says the calmer Virat Kohli is now like a ___",
+      "topic": "sports",
+      "source": {
+        "title": "Anushka is the best thing to happen to Virat, Dravid once told me: Harsha Bhogle",
+        "url": "https://www.indiatoday.in/sports/cricket/story/rahul-dravid-anushka-sharma-virat-kohli-relation-harsha-bhogle-3070529-2026-12-29",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "MONK"
+        },
+        {
+          "word": "1D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "4A",
+          "guess": "BODHANA"
+        },
+        {
+          "word": "6D",
+          "guess": "MUSK"
+        },
+        {
+          "word": "5A",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "1D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "3D",
+          "guess": "RAVANA"
+        },
+        {
+          "word": "4A",
+          "guess": "BODHANA"
+        },
+        {
+          "word": "6D",
+          "guess": "MUSK"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "MUSK"
+        },
+        {
+          "word": "5A",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "4A",
+          "guess": "BODHANA"
+        },
+        {
+          "word": "1D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "7A",
+          "guess": "SHRIMP"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-27",
+  "grid": [
+    "S#K####C#",
+    "CLAUS##H#",
+    "R#N#H##I#",
+    "EETHA##L#",
+    "A###F##L#",
+    "MARGAZHI#",
+    "E###L####",
+    "R#UNICORN",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "SCREAMER",
+      "clue": "Glenn Phillips' one-handed stunner to dismiss Steve Smith, in cricket slang",
+      "topic": "sports",
+      "source": {
+        "title": "Ricky Ponting Refuses To Speak, Australia Great's Reaction To Glenn Phillips' Catch Is Viral",
+        "url": "https://sports.ndtv.com/cricket/ricky-ponting-refuses-to-speak-australia-greats-reaction-to-glenn-phillips-catch-is-viral-12517062",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "KANT",
+      "clue": "CJI Surya ___, urged by Congress to curb judges' public remarks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Congress writes to CJI, flags Madras HC judge’s remarks on reservation",
+        "url": "https://www.thehindu.com/news/national/congress-writes-to-cji-flags-madras-hc-judges-remarks-on-reservation/article71862608.ece",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "CHILLI",
+      "clue": "Fiery sauce ingredient behind a Mumbai mother-daughters venture PM Modi spotlighted",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi draws spotlight on Mumbai mother and her two daughters for taking on foreign chilli sauces with Indian varieties. Meet Chilzo's founders",
+        "url": "https://economictimes.indiatimes.com/lifestyle/human-interest/pm-modi-draws-spotlight-on-mumbai-mother-and-her-two-daughters-for-taking-on-foreign-chilli-sauces-with-indian-varieties-meet-chilzos-founders/articleshow/137086750.cms?from=mdr",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "CLAUS",
+      "clue": "'Mama ___': Katrina Kaif's festive title at Christmas with Vicky Kaushal",
+      "topic": "entertainment",
+      "source": {
+        "title": "Inside 'Mama Claus' Katrina Kaif's Christmas Celebrations With Husband Vicky Kaushal",
+        "url": "https://www.ndtv.com/entertainment/inside-mama-claus-katrina-kaifs-christmas-celebrations-with-husband-vicky-kaushal-12516979",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "SHAFALI",
+      "clue": "Her unbeaten 61 against South Africa had skipper Mandhana applauding",
+      "topic": "sports",
+      "source": {
+        "title": "SOuth Africa vs India, 1st T20I: Mandhana lauds Shafali Verma's 'mature innings'",
+        "url": "https://m.rediff.com/cricket/report/south-africa-vs-india-1st-womens-t20i-mandhana-lauds-shafali-vermas-mature-innings/20261227.htm",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "EETHA",
+      "clue": "Shraddha Kapoor film that netted Rs 3.10 crore on Day 24",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eetha Box Office Collection Day 24",
+        "url": "https://www.sacnilk.com/quicknews/Eetha_2026_Box_Office_Collection_Day_24",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "MARGAZHI",
+      "clue": "Chennai sabha season to which Makkalisai offers an anti-caste response",
+      "topic": "entertainment",
+      "source": {
+        "title": "Not just a music show, but a political event’, says Pa Ranjith as Makkalisai 2026 concludes with record turnout",
+        "url": "https://www.dtnext.in/news/chennai/not-just-a-music-show-but-a-political-event-says-pa-ranjith-as-makkalisai-2026-concludes-with-record-turnout",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "UNICORN",
+      "clue": "Mythical-sounding status Raphe mPhibr achieved, a first for Indian defence tech",
+      "topic": "current_affairs",
+      "source": {
+        "title": "A surprise 2026 unicorn could be the start of something much bigger",
+        "url": "https://economictimes.indiatimes.com/news/defence/a-surprise-2026-unicorn-could-be-the-start-of-something-much-bigger-india-defence-tech-sector-raphe-mphibr-unicorn-growth-2027/articleshow/137075585.cms?from=mdr",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SCREAMER"
+        },
+        {
+          "word": "3D",
+          "guess": "CHILLI"
+        },
+        {
+          "word": "4A",
+          "guess": "CLAUS"
+        },
+        {
+          "word": "8A",
+          "guess": "UNICORN"
+        },
+        {
+          "word": "5D",
+          "guess": "SHAFALI"
+        },
+        {
+          "word": "6A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "2D",
+          "guess": "KANT"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "CLAUS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "8A",
+          "guess": "UNICORN"
+        },
+        {
+          "word": "7A",
+          "guess": "MARGAZHI"
+        },
+        {
+          "word": "5D",
+          "guess": "SHAFALI"
+        },
+        {
+          "word": "2D",
+          "guess": "KANT"
+        },
+        {
+          "word": "3D",
+          "guess": "CHILLI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "KANT"
+        },
+        {
+          "word": "3D",
+          "guess": "CHILLI"
+        },
+        {
+          "word": "8A",
+          "guess": "UNICORN"
+        },
+        {
+          "word": "4A",
+          "guess": "CLAUS"
+        },
+        {
+          "word": "5D",
+          "guess": "SHAFALI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

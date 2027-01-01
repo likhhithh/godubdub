@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#HIGHWAY#",
+    "###O#####",
+    "###V#T###",
+    "#RAILWAYS",
+    "#A#N#I##U",
+    "#M#DINNER",
+    "#P#A#K##A",
+    "#U###L##T",
+    "#R#GHEE##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "HIGHWAY",
+      "clue": "Where Kabini fans stopped Kohli's car on an airport run",
+      "topic": "sports",
+      "source": {
+        "title": "Kapil Dev Reminds Virat Kohli Of His 'Responsibility', Clears Stance On Kabini Incident",
+        "url": "https://sports.ndtv.com/cricket/virat-kohlis-responsibility-to-inform-government-but-players-need-breathing-space-kapil-dev-12520904",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "GOVINDA",
+      "clue": "Confirmed Alliance 2 star whom Dino Morea and Mandira Bedi may join",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dino Morea, Mandira Bedi and Natasha Bharadwaj likely to join Govinda in Alliance Season 2: Report",
+        "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/entertainment/dino-morea-mandira-bedi-and-natasha-bharadwaj-likely-to-join-govinda-in-alliance-season-2-report-article-14113311.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "TWINKLE",
+      "clue": "Wife Akshay Kumar hailed as his 'Jackpot' as she turned 53",
+      "topic": "entertainment",
+      "source": {
+        "title": "On Twinkle Khanna's 53rd Birthday, Husband Akshay Kumar Calls Her His 'Jackpot'",
+        "url": "https://www.ndtv.com/entertainment/on-twinkle-khannas-53rd-birthday-husband-akshay-kumar-calls-her-his-jackpot-12524851",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "RAILWAYS",
+      "clue": "Subject of Lok Sabha's amendment Bill that stirred privatisation fears",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Lok Sabha passes Railways (Amendment) Bill amid Opposition fears over privatisation, misuse of NIA",
+        "url": "https://www.newindianexpress.com/india/2026/Dec/29/lok-sabha-passes-railways-amendment-bill-amid-opposition-fears-over-privatisation-misuse-of-nia",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "RAMPUR",
+      "clue": "Where Hasin Jahan arrived on Monday with election plans",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Mohammad Shami's estranged wife Hasin Jahan meets Begum Noorbano, seeks INDIA Bloc ticket",
+        "url": "https://www.moneycontrol.com/news/india/will-defeat-him-from-his-own-turf-mohammad-shami-s-estranged-wife-hasin-jahan-meets-begum-noorbano-seeks-india-bloc-ticket-14112919.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "SURAT",
+      "clue": "Home of diamond baron Savji Dholakia, whose nephews gifted staff BMWs",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Surat diamond baron Savji Dholakia's nephews gift staff BMWs, gold coins",
+        "url": "https://www.indiatoday.in/cities/other-cities/story/hk-designs-gifts-bmws-cars-to-employees-on-silver-jubilee-savji-dholakia-3071205-2026-12-29",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "DINNER",
+      "clue": "What the Pathans had gone out for before their paparazzi scare",
+      "topic": "sports",
+      "source": {
+        "title": "\"Had A Heart Attack\": Irfan Pathan Schools Paparazzi After Scary Incident Involving His Son",
+        "url": "https://sports.ndtv.com/cricket/had-a-heart-attack-irfan-pathan-schools-paparazzi-after-scary-incident-involving-his-son-12524112",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "GHEE",
+      "clue": "Saif Ali Khan's viral memes of 2026 centred on this",
+      "topic": "entertainment",
+      "source": {
+        "title": "10 Things Bollywood Taught Us in 2026",
+        "url": "https://www.rediff.com/movies/special/10-things-bollywood-taught-us-in-2026-major-controversies-surprises-and-movie-highlights/20261229.htm",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "HIGHWAY"
+        },
+        {
+          "word": "2D",
+          "guess": "GOVINDA"
+        },
+        {
+          "word": "3D",
+          "guess": "TWINKLE"
+        },
+        {
+          "word": "4A",
+          "guess": "RAILWAYS"
+        },
+        {
+          "word": "5D",
+          "guess": "SURAT"
+        },
+        {
+          "word": "6A",
+          "guess": "DINNER"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "TWINKLE"
+        },
+        {
+          "word": "7A",
+          "guess": "GHEE"
+        },
+        {
+          "word": "2D",
+          "guess": "GOVINDA"
+        },
+        {
+          "word": "4A",
+          "guess": "RAILWAYS"
+        },
+        {
+          "word": "5D",
+          "guess": "SURAT"
+        },
+        {
+          "word": "6A",
+          "guess": "DINNER"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "RAMPUR"
+        },
+        {
+          "word": "5D",
+          "guess": "SURAT"
+        },
+        {
+          "word": "4A",
+          "guess": "RAILWAYS"
+        },
+        {
+          "word": "3D",
+          "guess": "TWINKLE"
+        },
+        {
+          "word": "2D",
+          "guess": "GOVINDA"
+        },
+        {
+          "word": "6A",
+          "guess": "DINNER"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

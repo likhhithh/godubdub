@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-untrained-2026-12-23",
+  "news_date": "2026-12-23",
+  "grid": [
+    "###BEARS#",
+    "V#####O##",
+    "A###S#Y#F",
+    "N#SHAFALI",
+    "G###J#L#N",
+    "ARREARS#L",
+    "####N###A",
+    "#JAWAN##N",
+    "########D"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "BEARS",
+      "clue": "Pessimistic traders who may return if Nifty breaks Tuesday's low",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trade Setup for December 24: Top 15 things to know before the opening bell",
+        "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/news/business/markets/trade-setup-for-december-24-top-15-things-to-know-before-the-opening-bell-2-14110426.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "ROYALS",
+      "clue": "Rajasthan side now under Aditya Mittal's ownership",
+      "topic": "sports",
+      "source": {
+        "title": "Aditya Mittal completes Rajasthan Royals acquisition",
+        "url": "https://www.crictracker.com/cricket-news/aditya-mittal-led-westview-sports-completes-acquisition-of-rajasthan-royals-7654/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "VANGA",
+      "clue": "Director who mocked pre-emptive refusals as 'Oscar-worthy theatrics'",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sandeep Reddy Vanga's 'Oscar-worthy' dig after Naseeruddin Shah's Dhurandhar remark",
+        "url": "https://www.indiatoday.in/movies/celebrities/story/sandeep-reddy-vanga-reacts-naseeruddin-shah-dhurandhar-rejection-remark-3067236-2026-12-23",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "SAJANA",
+      "clue": "Kerala star who bowled nine overs without conceding a run",
+      "topic": "sports",
+      "source": {
+        "title": "9 maidens, a hat-trick and a World Record to savour: Kerala all-rounder Sajana's dream day out",
+        "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/23/9-maidens-a-hat-trick-and-a-world-record-to-savour-kerala-all-rounder-sajanas-dream-day-out",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "FINLAND",
+      "clue": "Where the northern lights set the mood for Ranveer Allahbadia's proposal",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ranveer Allahbadia proposes to Juhi Bhatt under northern lights in Finland; 6 dreamy destinations perfect for a romantic proposal",
+        "url": "https://www.moneycontrol.com/lifestyle/ranveer-allahbadia-proposes-to-juhi-bhatt-under-northern-lights-in-finland-6-dreamy-destinations-perfect-for-a-romantic-proposal-article-14109968.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "SHAFALI",
+      "clue": "She beat Gill as youngest Indian with hundreds in all three formats",
+      "topic": "sports",
+      "source": {
+        "title": "Shafali Verma breaks Shubman Gill's record, becomes India's youngest all-format centurion",
+        "url": "https://www.indiatoday.in/sports/cricket/story/shafali-verma-youngest-indian-centurion-south-africa-shubman-gill-3067182-2026-12-23",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "ARREARS",
+      "clue": "Back pay that government staff may receive in two instalments",
+      "topic": "current_affairs",
+      "source": {
+        "title": "8th Pay Commission salary hike: Employees may get arrears in two parts, but not on allowances, says Axis Bank report",
+        "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-salary-hike-employees-may-get-arrears-in-two-parts-but-not-on-allowances-says-axis-bank-report-11798002229817.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "JAWAN",
+      "clue": "Shah Rukh hit whose ₹40 crore opening-day advance doubles King's",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan's King beats lifetime collection of Salman Khan's Maatrubhumi with just advance booking, mints ₹60 crore before release",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/shah-rukh-khan-king-advance-booking-beats-salman-khan-maatrubhumi-box-office-mints-60-crore-before-release-siddharth-anand-suhana-khan-101798003567837.html",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SHAFALI"
+        },
+        {
+          "word": "2D",
+          "guess": "ROYALS"
+        },
+        {
+          "word": "5D",
+          "guess": "FINLAND"
+        },
+        {
+          "word": "7A",
+          "guess": "ARREARS"
+        },
+        {
+          "word": "4D",
+          "guess": "SAJANA"
+        },
+        {
+          "word": "3D",
+          "guess": "VANGA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "VANGA"
+        },
+        {
+          "word": "8A",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "6A",
+          "guess": "SHAFALI"
+        },
+        {
+          "word": "2D",
+          "guess": "ROYALS"
+        },
+        {
+          "word": "5D",
+          "guess": "FINLAND"
+        },
+        {
+          "word": "7A",
+          "guess": "ARREARS"
+        },
+        {
+          "word": "4D",
+          "guess": "SAJANA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BEARS"
+        },
+        {
+          "word": "2D",
+          "guess": "ROYALS"
+        },
+        {
+          "word": "5D",
+          "guess": "FINLAND"
+        },
+        {
+          "word": "6A",
+          "guess": "SHAFALI"
+        },
+        {
+          "word": "4D",
+          "guess": "SAJANA"
+        },
+        {
+          "word": "7A",
+          "guess": "ARREARS"
+        },
+        {
+          "word": "3D",
+          "guess": "VANGA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

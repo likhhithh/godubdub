@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#########",
+    "##MAMITHA",
+    "####E####",
+    "C###E#K#B",
+    "H###SMITH",
+    "I###H#N#O",
+    "PAKYONG#G",
+    "########L",
+    "#STALLONE"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "MAMITHA",
+      "clue": "Actress Baiju, full of surprises, starring opposite Vishnu Vishal in Irandu Vaanam",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mamitha Baiju Is Full Of Surprises",
+        "url": "https://www.rediff.com/getahead/report/irandu-vaanams-mamitha-baiju-is-full-of-surprises/20261228.htm",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "MEESHO",
+      "clue": "Firm where 65% of engineering pods have one engineer directing AI agents",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Two-Thirds of Meesho’s Engineering Pods Now Run on AI Agents",
+        "url": "https://analyticsindiamag.com/ai-news/meesho-sees-171-engineering-productivity-jump-65-of-engineering-pods-shift-to-ai-agents",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "CHIP",
+      "clue": "AI component whose China curbs sent Nvidia and Micron shares lower",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US stocks fall as chip companies slump with China curbs in focus",
+        "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/news/business/markets/us-stocks-fall-as-chip-companies-slump-with-china-curbs-in-focus-14112685.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "KING",
+      "clue": "Shah Rukh Khan thriller that netted Rs 15.35 crore on Day 5",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box Office Collection Day 5",
+        "url": "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_5",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "BHOGLE",
+      "clue": "Commentator Harsha, who rates RCB overwhelming favourites for an IPL three-peat",
+      "topic": "sports",
+      "source": {
+        "title": "IPL: Why RCB Are Overwhelming Favourites For A Three-Peat",
+        "url": "https://m.rediff.com/cricket/report/ipl-why-rcb-are-overwhelming-favourites-for-a-three-peat/20261228.htm",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "SMITH",
+      "clue": "Steve, who may bid Test cricket goodbye after the Sydney match",
+      "topic": "sports",
+      "source": {
+        "title": "Steve Smith Could Retire After Sydney Test: Report",
+        "url": "https://m.rediff.com/cricket/report/aus-vz-nz-3rd-test-steve-smith-could-retire-after-sydney-test-report/20261228.htm",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "PAKYONG",
+      "clue": "Sikkim airport on the UDAN list of those without scheduled flights",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UDAN scheme: 18 airports lack scheduled flights after Rs 708 crore expenditure",
+        "url": "https://www.indiatoday.in/india/story/udan-scheme-18-airports-no-scheduled-flights-rs-708-crore-spent-3070432-2026-12-28",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "STALLONE",
+      "clue": "Sylvester, whom Kamal Haasan recalls seeing when he was hungry for fitness",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kamal Haasan reveals how he stays fit at 72 without going to gym: Dancing from age 12 to practising karate and Silambam",
+        "url": "https://www.hindustantimes.com/lifestyle/health/kamal-haasan-reveals-how-he-stays-fit-at-72-without-going-to-gym-dancing-from-age-12-to-practising-karate-and-silambam-101798433425061.html",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MAMITHA"
+        },
+        {
+          "word": "2D",
+          "guess": "MEESHO"
+        },
+        {
+          "word": "5D",
+          "guess": "BHOGLE"
+        },
+        {
+          "word": "6A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "3D",
+          "guess": "CHIP"
+        },
+        {
+          "word": "4D",
+          "guess": "KING"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MAMITHA"
+        },
+        {
+          "word": "4D",
+          "guess": "KING"
+        },
+        {
+          "word": "8A",
+          "guess": "STALLONE"
+        },
+        {
+          "word": "2D",
+          "guess": "MEESHO"
+        },
+        {
+          "word": "6A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "CHANCE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MAMITHA"
+        },
+        {
+          "word": "2D",
+          "guess": "MEESHO"
+        },
+        {
+          "word": "3D",
+          "guess": "CHIP"
+        },
+        {
+          "word": "6A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "7A",
+          "guess": "PAKYONG"
+        },
+        {
+          "word": "4D",
+          "guess": "KING"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

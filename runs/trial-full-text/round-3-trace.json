@@ -1,0 +1,249 @@
+{
+  "notes": {
+    "candidates": 33,
+    "off_plan": 0,
+    "access": {
+      "sports_fan": {
+        "1A": "own",
+        "2D": "headline",
+        "3D": "own",
+        "4D": "headline",
+        "5A": "headline",
+        "6A": "unseen",
+        "7A": "own",
+        "8A": "unseen"
+      },
+      "entertainment_fan": {
+        "1A": "unseen",
+        "2D": "own",
+        "3D": "own",
+        "4D": "headline",
+        "5A": "headline",
+        "6A": "own",
+        "7A": "own",
+        "8A": "unseen"
+      },
+      "current_affairs_fan": {
+        "1A": "unseen",
+        "2D": "headline",
+        "3D": "headline",
+        "4D": "own",
+        "5A": "own",
+        "6A": "unseen",
+        "7A": "headline",
+        "8A": "own"
+      }
+    },
+    "visibility": {
+      "1A": "body",
+      "2D": "headline",
+      "3D": "headline",
+      "4D": "headline",
+      "5A": "headline",
+      "6A": "body",
+      "7A": "headline",
+      "8A": "body"
+    },
+    "full_text": true
+  },
+  "trace": {
+    "sports_fan": [
+      {
+        "word": "1A",
+        "letters_seen": "_____",
+        "wanted_to_say": "BROOK",
+        "evidence": "Harry Brook (England, captain)",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "3D",
+        "letters_seen": "K_____",
+        "wanted_to_say": "KISHAN",
+        "evidence": "Kishans 1,358 runs in 2026, surpassed Pakistans Mohammad Rizwan",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4D",
+        "letters_seen": "________",
+        "wanted_to_say": "KOLATHUR",
+        "evidence": "Supreme Court Stays Madras High Court Order For Removal Of 245 Houses In Chennai's Kolathur",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "R_______",
+        "wanted_to_say": "RAMAYANA",
+        "evidence": "Ramayana overtakes Dhurandhar 2",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5A",
+        "letters_seen": "M__S_O",
+        "wanted_to_say": "MEESHO",
+        "evidence": "Two-Thirds of Meesho’s Engineering Pods Now Run on AI Agents",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6A",
+        "letters_seen": "_A_A",
+        "wanted_to_say": "LARA",
+        "evidence": "Upcoming games of 2027: Release dates and platforms for Fable, God of War Laufey, Tomb Raider and more",
+        "allowed_because": "crossing letters",
+        "right": true
+      },
+      {
+        "word": "7A",
+        "letters_seen": "__N_",
+        "wanted_to_say": "KING",
+        "evidence": "King Box Office Collection Day 5",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "8A",
+        "letters_seen": "____R_",
+        "wanted_to_say": "MEMORY",
+        "evidence": "ET TechPulse Roundtable 2026: As smartphone prices rise and demand slows, what lies ahead for India's consumer tech market in 2027?",
+        "allowed_because": null,
+        "right": false
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "7A",
+        "letters_seen": "____",
+        "wanted_to_say": "KING",
+        "evidence": "Shah Rukh Khan's King has entered the Rs 200 crore Hindi net club",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6A",
+        "letters_seen": "____",
+        "wanted_to_say": "LARA",
+        "evidence": "Lara is back in the adventure that made her famous in 1996.",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "______N_",
+        "wanted_to_say": "RAMAYANA",
+        "evidence": "Ramayana overtakes Dhurandhar 2",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4D",
+        "letters_seen": "___A____",
+        "wanted_to_say": "KOLATHUR",
+        "evidence": "Supreme Court Stays Madras High Court Order For Removal Of 245 Houses In Chennai's Kolathur",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5A",
+        "letters_seen": "M____O",
+        "wanted_to_say": "MEESHO",
+        "evidence": "Two-Thirds of Meesho’s Engineering Pods Now Run on AI Agents",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "3D",
+        "letters_seen": "__S_A_",
+        "wanted_to_say": "KISHAN",
+        "evidence": "Bossing T20Is: Ishan Kishan reflects on record-breaking year after series sweep",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1A",
+        "letters_seen": "_R__K",
+        "wanted_to_say": "BROOK",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "8A",
+        "letters_seen": "____R_",
+        "wanted_to_say": "MEMORY",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "2D",
+        "letters_seen": "________",
+        "wanted_to_say": "RAMAYANA",
+        "evidence": "Ramayana overtakes Dhurandhar 2",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5A",
+        "letters_seen": "M_____",
+        "wanted_to_say": "MEESHO",
+        "evidence": "Meesho said 65% of its engineering pods now operate with a single engineer directing AI agents.",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "8A",
+        "letters_seen": "______",
+        "wanted_to_say": "MEMORY",
+        "evidence": "Rising memory and component costs",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4D",
+        "letters_seen": "_O_____R",
+        "wanted_to_say": "KOLATHUR",
+        "evidence": "Removal Of 245 Houses In Chennai's Kolathur",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "3D",
+        "letters_seen": "__S___",
+        "wanted_to_say": "KISHAN",
+        "evidence": "Bossing T20Is: Ishan Kishan reflects on record-breaking year after series sweep",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6A",
+        "letters_seen": "_A_A",
+        "wanted_to_say": "LARA",
+        "evidence": "",
+        "allowed_because": "crossing letters",
+        "right": true
+      },
+      {
+        "word": "1A",
+        "letters_seen": "_R__K",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "7A",
+        "letters_seen": "__N_",
+        "wanted_to_say": "KING",
+        "evidence": "King Box Office Collection Day 5",
+        "allowed_because": "read",
+        "right": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,303 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-26",
+    "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "on_target": 3,
+    "gave_up": {
+      "sports_fan": true,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "player": "318a102fb6cf",
+    "full_text": true,
+    "change": {
+      "diagnosis": "All three fans landed in the 5–6 target, solving every headline answer but leaving unread body-only answers blank, even when they had guessed the word. The one own-topic miss was a correct guess on a body answer that the fan's reading did not back, and the plays don't show why.",
+      "solve_rates": {
+        "own": [
+          0.5,
+          0.8
+        ],
+        "headline": [
+          0.5,
+          0.92
+        ],
+        "unread, open": [
+          0.5,
+          0.12
+        ],
+        "unread, crossed": [
+          0.5,
+          0.5
+        ]
+      },
+      "plan_before": {
+        "sports/any": 3,
+        "entertainment/any": 3,
+        "current_affairs/any": 2
+      },
+      "plan_after": {
+        "sports/headline": 1,
+        "entertainment/headline": 2,
+        "current_affairs/headline": 2,
+        "sports/body": 1,
+        "entertainment/body": 1,
+        "current_affairs/body": 1
+      },
+      "expected_chance_all_on_target": 0.41,
+      "lessons_added": [
+        "For a body-only answer, build the clue on a fact the article states plainly, so a full reader can confirm the word, not just guess it.",
+        "Check that every descriptive phrase in the clue matches what the article says about the answer itself, without stretching or embellishing it.",
+        "For a headline answer, add a story detail that points to that headline, so readers who saw only the headline can recognise the answer.",
+        "Do not count on a guessable clue to get outsiders home, because solvers may leave unconfirmed guesses blank.",
+        "Name the person, event or setting from the story, so the solver knows which article backs the answer."
+      ],
+      "lessons_dropped": []
+    }
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-27",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "on_target": 3,
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "player": "318a102fb6cf",
+    "full_text": true,
+    "change": {
+      "diagnosis": "Every fan scored 6/8, within target, solving all their own-topic and headline answers. Their only misses were unread body-only answers: guesses they couldn't back from their reading were left blank, and one fan offered no guess for one of them.",
+      "solve_rates": {
+        "own": [
+          0.8,
+          0.89
+        ],
+        "headline": [
+          0.92,
+          0.95
+        ],
+        "unread, open": [
+          0.12,
+          0.07
+        ],
+        "unread, crossed": [
+          0.5,
+          0.5
+        ]
+      },
+      "plan_before": {
+        "sports/headline": 1,
+        "entertainment/headline": 2,
+        "current_affairs/headline": 2,
+        "sports/body": 1,
+        "entertainment/body": 1,
+        "current_affairs/body": 1
+      },
+      "plan_after": {
+        "sports/headline": 1,
+        "entertainment/headline": 2,
+        "current_affairs/headline": 2,
+        "sports/body": 1,
+        "entertainment/body": 1,
+        "current_affairs/body": 1
+      },
+      "expected_chance_all_on_target": 0.62,
+      "lessons_added": [
+        "Do not rely on general knowledge or clever hints to make an unread body-only answer solvable, because solvers may leave unconfirmed guesses blank."
+      ],
+      "lessons_dropped": [
+        "Do not count on a guessable clue to get outsiders home, because solvers may leave unconfirmed guesses blank."
+      ]
+    }
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-28",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "on_target": 3,
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "player": "318a102fb6cf",
+    "full_text": true,
+    "change": {
+      "diagnosis": "All three fans landed in the target range (6, 5 and 6 of 8), with most misses on body-only answers from unread articles, left blank or guessed wrong. The one headline miss was the entertainment fan offering a related technical term for a common-noun answer and not finding it backed by their reading.",
+      "solve_rates": {
+        "own": [
+          0.89,
+          0.93
+        ],
+        "headline": [
+          0.95,
+          0.94
+        ],
+        "unread, open": [
+          0.07,
+          0.05
+        ],
+        "unread, crossed": [
+          0.5,
+          0.5
+        ]
+      },
+      "plan_before": {
+        "sports/headline": 1,
+        "entertainment/headline": 2,
+        "current_affairs/headline": 2,
+        "sports/body": 1,
+        "entertainment/body": 1,
+        "current_affairs/body": 1
+      },
+      "plan_after": {
+        "sports/headline": 1,
+        "entertainment/headline": 2,
+        "current_affairs/headline": 2,
+        "sports/body": 1,
+        "entertainment/body": 1,
+        "current_affairs/body": 1
+      },
+      "expected_chance_all_on_target": 0.69,
+      "lessons_added": [
+        "For a body-only answer, build the clue on a fact the article states plainly, so a full reader can confirm the word.",
+        "When a headline answer is a common noun, echo the headline's context so readers can confirm that exact word over related terms."
+      ],
+      "lessons_dropped": [
+        "For a body-only answer, build the clue on a fact the article states plainly, so a full reader can confirm the word, not just guess it."
+      ]
+    }
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-29",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "on_target": 3,
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "player": "318a102fb6cf",
+    "full_text": true,
+    "change": {
+      "diagnosis": "All three fans solved 6 of 8, getting every answer in their own article or a headline, which meets the target. Each missed only the two unread body-only answers, sometimes leaving a guess blank because their reading did not back it, so the current lessons hold.",
+      "solve_rates": {
+        "own": [
+          0.93,
+          0.94
+        ],
+        "headline": [
+          0.94,
+          0.95
+        ],
+        "unread, open": [
+          0.05,
+          0.04
+        ],
+        "unread, crossed": [
+          0.5,
+          0.5
+        ]
+      },
+      "plan_before": {
+        "sports/headline": 1,
+        "entertainment/headline": 2,
+        "current_affairs/headline": 2,
+        "sports/body": 1,
+        "entertainment/body": 1,
+        "current_affairs/body": 1
+      },
+      "plan_after": {
+        "sports/headline": 1,
+        "entertainment/headline": 2,
+        "current_affairs/headline": 2,
+        "sports/body": 1,
+        "entertainment/body": 1,
+        "current_affairs/body": 1
+      },
+      "expected_chance_all_on_target": 0.76,
+      "lessons_added": [],
+      "lessons_dropped": []
+    }
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-30",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 7
+    },
+    "on_target": 1,
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": true,
+      "current_affairs_fan": false
+    },
+    "player": "318a102fb6cf",
+    "full_text": true,
+    "change": {
+      "diagnosis": "Every headline answer was solved by all three fans, while every miss was a body-only answer from an article that fan had not read, left blank for lack of support. The one unread body-only answer solved had crossing letters, so the entertainment fan finished at 4, the sports fan at 6 and the current affairs fan at 7.",
+      "solve_rates": {
+        "own": [
+          0.94,
+          0.95
+        ],
+        "headline": [
+          0.95,
+          0.96
+        ],
+        "unread, open": [
+          0.04,
+          0.03
+        ],
+        "unread, crossed": [
+          0.5,
+          0.5
+        ]
+      },
+      "plan_before": {
+        "sports/headline": 1,
+        "entertainment/headline": 2,
+        "current_affairs/headline": 2,
+        "sports/body": 1,
+        "entertainment/body": 1,
+        "current_affairs/body": 1
+      },
+      "plan_after": {
+        "sports/headline": 1,
+        "entertainment/headline": 2,
+        "current_affairs/headline": 2,
+        "sports/body": 1,
+        "entertainment/body": 1,
+        "current_affairs/body": 1
+      },
+      "expected_chance_all_on_target": 0.7,
+      "lessons_added": [
+        "Do not count on general knowledge or clever hints alone for an unread body-only answer, because solvers may leave unconfirmed guesses blank."
+      ],
+      "lessons_dropped": [
+        "Do not rely on general knowledge or clever hints to make an unread body-only answer solvable, because solvers may leave unconfirmed guesses blank."
+      ]
+    }
+  }
+]

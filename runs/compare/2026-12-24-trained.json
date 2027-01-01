@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-trained-2026-12-24",
+  "news_date": "2026-12-24",
+  "grid": [
+    "#####J#D#",
+    "##LAVANI#",
+    "K####L#C#",
+    "ORACLE#T#",
+    "D#N##B#A#",
+    "A#A##I#T#",
+    "KING#SNOW",
+    "##D####R#",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "JALEBIS",
+      "clue": "Sweets Tejesh Vaish served with samosas at his father's Lucknow shop",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tejesh Vaish: From Making Samosas To Leading An AI Team",
+        "url": "https://m.rediff.com/getahead/report/tejesh-vaish-from-making-samosas-to-leading-an-ai-team/20261224.htm",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "DICTATOR",
+      "clue": "What Ashok Malhotra called captain Gavaskar while defending Gautam Gambhir",
+      "topic": "sports",
+      "source": {
+        "title": "'Gambhir Can't Please 1.4 Billion People'",
+        "url": "https://www.rediff.com/cricket/report/gambhir-cant-please-14-billion-people/20261224.htm",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "LAVANI",
+      "clue": "Art form of the artiste who inspired Shraddha Kapoor's role in Eetha",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kangana Ranaut cheers for Shraddha Kapoor for her performance in Eetha, says the actor has developed so much ‘character and depth’ with time",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/kangana-ranaut-cheers-for-shraddha-kapoor-for-her-performance-in-eetha-says-the-actor-has-developed-so-much-character-and-depth-with-time-101798122971743.html",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "KODAK",
+      "clue": "Photography veteran reviving 500-year microfilm as cyberattack fears lift its shares",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Xerox shares rise 127%, Kodak gains 43%: Investors bet on paper and film as companies look to protect digital records from AI cyberattacks; Kodak brings back microfilm designed to last 500 years",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/xerox-shares-rise-127-kodak-gains-43-investors-bet-on-paper-and-film-as-companies-look-to-protect-digital-records-from-ai-cyberattacks-kodak-brings-back-microfilm-designed-to-last-500-years/articleshow/137004473.cms?from=mdr",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "ORACLE",
+      "clue": "Larry Ellison's firm, where over 41,000 jobs may reportedly be at risk",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Oracle likely to cut 41,000 jobs amid massive AI infrastructure spending",
+        "url": "https://www.moneycontrol.com/news/business/oracle-likely-to-cut-41-000-jobs-amid-massive-ai-infrastructure-spending-14110767.html",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "ANAND",
+      "clue": "Siddharth who skipped his own screening to trim Shah Rukh's new film",
+      "topic": "entertainment",
+      "source": {
+        "title": "MEGA EXCLUSIVE: Siddharth Anand gears up for a “New King Experience; decides to edit Shah Rukh Khan starrer by 15 minutes",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/mega-exclusive-siddharth-anand-gears-up-for-a-new-king-experience-decides-to-edit-shah-rukh-khan-starrer-by-15-minutes/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "KING",
+      "clue": "Shah Rukh Khan's action entertainer whose cliffhanger ending promises a sequel",
+      "topic": "entertainment",
+      "source": {
+        "title": "BREAKING: Shah Rukh Khan’s King ends with the promise of a sequel",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-shah-rukh-khans-king-ends-with-the-promise-of-a-sequel/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "SNOW",
+      "clue": "Shubman Gill lay shirtless in it for 'nature's ice-bath'",
+      "topic": "sports",
+      "source": {
+        "title": "Shubman Gill Takes A Snow Bath!",
+        "url": "https://www.rediff.com/cricket/report/shubman-gill-takes-a-snow-bath/20261224.htm",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "KING"
+        },
+        {
+          "word": "4D",
+          "guess": "KODAK"
+        },
+        {
+          "word": "5A",
+          "guess": "ORACLE"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "DICTATOR"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "SNOW"
+        },
+        {
+          "word": "7A",
+          "guess": "KING"
+        },
+        {
+          "word": "6D",
+          "guess": "ANAND"
+        },
+        {
+          "word": "5A",
+          "guess": "ORACLE"
+        },
+        {
+          "word": "3A",
+          "guess": "LAVANI"
+        },
+        {
+          "word": "4D",
+          "guess": "KODAK"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "SNOW"
+        },
+        {
+          "word": "1D",
+          "guess": "JALEBIS"
+        },
+        {
+          "word": "5A",
+          "guess": "ORACLE"
+        },
+        {
+          "word": "7A",
+          "guess": "KING"
+        },
+        {
+          "word": "4D",
+          "guess": "KODAK"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-trained-2026-12-24",
+  "news_date": "2026-12-24",
+  "grid": [
+    "#########",
+    "#R#######",
+    "DUCK##A##",
+    "#N#AUDREY",
+    "#T#N##R##",
+    "KING##E##",
+    "#M#A#CASH",
+    "#E#N##R##",
+    "##SAMOSAS"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "RUNTIME",
+      "clue": "What Siddharth Anand is trimming by up to 17 minutes after complaints",
+      "topic": "entertainment",
+      "source": {
+        "title": "MEGA EXCLUSIVE: Siddharth Anand gears up for a “New King Experience; decides to edit Shah Rukh Khan starrer by 15 minutes",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/mega-exclusive-siddharth-anand-gears-up-for-a-new-king-experience-decides-to-edit-shah-rukh-khan-starrer-by-15-minutes/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "DUCK",
+      "clue": "Newlywed Rinku's scoreless souvenir from Uttar Pradesh's clash with Assam",
+      "topic": "sports",
+      "source": {
+        "title": "Vijay Hazare: Rinku's duck leaves UP in trouble",
+        "url": "https://m.rediff.com/cricket/report/vijay-hazare-rinkus-duck-leaves-up-in-trouble/20261224.htm",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "KANGANA",
+      "clue": "Actor-filmmaker who told Eetha star Shraddha Kapoor, 'Your time is here'",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kangana Ranaut cheers for Shraddha Kapoor for her performance in Eetha, says the actor has developed so much ‘character and depth’ with time",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/kangana-ranaut-cheers-for-shraddha-kapoor-for-her-performance-in-eetha-says-the-actor-has-developed-so-much-character-and-depth-with-time-101798122971743.html",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "ARREARS",
+      "clue": "Axis Bank puts these 8th Pay Commission back dues at Rs 1.7 lakh crore",
+      "topic": "current_affairs",
+      "source": {
+        "title": "8th Pay Commission fitment factor analysis: Axis Bank estimates ₹3.8 lakh crore payout; Motilal Oswal sees ₹2.4L Cr cost",
+        "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-fitment-factor-analysis-axis-bank-estimates-3-8-lakh-crore-payout-motilal-oswal-sees-2-4l-cr-cost-11798087935859.html",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "AUDREY",
+      "clue": "Second child whose arrival helped nudge Mitchell Marsh from IPL to PSL",
+      "topic": "sports",
+      "source": {
+        "title": "'An Amazing Opportunity For My Family And Me': Mitchell Marsh Breaks Silence On Why He Chose PSL Over IPL",
+        "url": "https://www.rediff.com/cricket/report/an-amazing-opportunity-for-my-family-and-me-mitchell-marsh-breaks-silence-on-why-he-chose-psl-over-ipl/20261224.htm",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "KING",
+      "clue": "Shah Rukh Khan's latest, whose cliffhanger finale promises more to come",
+      "topic": "entertainment",
+      "source": {
+        "title": "BREAKING: Shah Rukh Khan’s King ends with the promise of a sequel",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-shah-rukh-khans-king-ends-with-the-promise-of-a-sequel/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "CASH",
+      "clue": "UPI boom or not, Rs 43.46 lakh crore of it is circulating",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India's cash economy grows despite digital payments boom",
+        "url": "https://economictimes.indiatimes.com/news/india/indias-cash-economy-grows-despite-digital-payments-boom/articleshow/137004097.cms?from=mdr",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "SAMOSAS",
+      "clue": "Savoury snacks Tejesh Vaish made at Dad's shop before leading AI engineers",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tejesh Vaish: From Making Samosas To Leading An AI Team",
+        "url": "https://m.rediff.com/getahead/report/tejesh-vaish-from-making-samosas-to-leading-an-ai-team/20261224.htm",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "DUCK"
+        },
+        {
+          "word": "7A",
+          "guess": "CASH"
+        },
+        {
+          "word": "5A",
+          "guess": "AUDREY"
+        },
+        {
+          "word": "8A",
+          "guess": "SAMOSAS"
+        },
+        {
+          "word": "6A",
+          "guess": "KING"
+        },
+        {
+          "word": "3D",
+          "guess": "KANGANA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "KING"
+        },
+        {
+          "word": "1D",
+          "guess": "EDITING"
+        },
+        {
+          "word": "3D",
+          "guess": "KANGANA"
+        },
+        {
+          "word": "7A",
+          "guess": "CASH"
+        },
+        {
+          "word": "2A",
+          "guess": "DUCK"
+        },
+        {
+          "word": "8A",
+          "guess": "SAMOSAS"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "SAMOSAS"
+        },
+        {
+          "word": "6A",
+          "guess": "KING"
+        },
+        {
+          "word": "7A",
+          "guess": "CASH"
+        },
+        {
+          "word": "4D",
+          "guess": "ARREARS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": "DUCK"
+        },
+        {
+          "word": "3D",
+          "guess": "KANGANA"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-26",
+  "grid": [
+    "##RIGHTS#",
+    "#######H#",
+    "#######R#",
+    "##HADLEE#",
+    "#P#S#A#Y#",
+    "#A#SABHA#",
+    "#N#A#E#N#",
+    "#TAMIL#K#",
+    "#######A#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "RIGHTS",
+      "clue": "Women's ___: Genelia Deshmukh reaffirms her support after feminism backlash",
+      "topic": "entertainment",
+      "source": {
+        "title": "Genelia Deshmukh feminism remarks: Actor backs equal rights, rejects male-bashing",
+        "url": "https://www.indiatoday.in/movies/celebrities/story/genelia-deshmukh-clarifies-feminism-remarks-backs-equal-rights-3069193-2026-12-26",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "SHREYANKA",
+      "clue": "Patil who plundered 31 runs from a single over",
+      "topic": "sports",
+      "source": {
+        "title": "Shreyanka Patil sets World record in women's List A cricket",
+        "url": "https://m.rediff.com/cricket/report/shreyanka-patil-sets-world-record-in-womens-list-a-cricket/20261226.htm",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "HADLEE",
+      "clue": "New Zealand great whose 100-Test-wicket speed record Jamieson equalled",
+      "topic": "sports",
+      "source": {
+        "title": "Kyle Jamieson joint-fastest New Zealander to 100 Test wickets",
+        "url": "https://m.rediff.com/cricket/report/kyle-jamieson-100-test-wickets-record-equals-richard-hadlee-new-zealand-cricket-milestone-nz-vs-australia/20261226.htm",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "ASSAM",
+      "clue": "Tea-rich state where Shah Rukh Khan's King is also outperforming",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Early Box Office Trends: Shah Rukh Khan starrer sees some stability in business on Saturday",
+        "url": "https://www.pinkvilla.com/entertainment/box-office/king-early-box-office-trends-shah-rukh-khan-starrer-sees-some-stability-in-business-on-saturday-1407152",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "LABEL",
+      "clue": "'AI content' ___ that can puzzle Instagram creators on their posts",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Instagram Head Explains Why Posts Get AI Labels Even Without Using AI",
+        "url": "https://www.ndtv.com/offbeat/instagram-ceo-explains-why-posts-get-ai-labels-even-without-using-ai-12515982",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "PANT",
+      "clue": "Keeper-batter heading back to the Capitals after a trade",
+      "topic": "sports",
+      "source": {
+        "title": "'Bhaiya Wapas Le Lo Mujhe': Parth Jindal Reveals How Rishabh Pant Returned To Delhi Capitals",
+        "url": "https://www.news18.com/cricket/bhaiya-wapis-le-lo-mujhe-parth-jindal-reveals-how-rishabh-pant-returned-to-delhi-capitals-ws-l-10483679.html",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "SABHA",
+      "clue": "Lok ___, whose official record lists nine Opposition MPs backing a bill",
+      "topic": "current_affairs",
+      "source": {
+        "title": "It's official: Pappu Yadav, Misa Bharti, 7 Opposition MPs backed Delimitation Bill",
+        "url": "https://www.indiatoday.in/india/story/pappu-yadav-misa-bharti-womens-reservation-delimitation-bill-nine-opposition-mps-voted-in-favour-lok-sabha-record-3069245-2026-12-26",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "TAMIL",
+      "clue": "Language that delivered the lion's share of Irandu Vaanam's Day 2 earnings",
+      "topic": "entertainment",
+      "source": {
+        "title": "Irandu Vaanam Box Office Collection Day 2",
+        "url": "https://www.sacnilk.com/quicknews/Irandu_Vaanam_2026_Box_Office_Collection_Day_2",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SHREYANKA"
+        },
+        {
+          "word": "3A",
+          "guess": "HADLEE"
+        },
+        {
+          "word": "6D",
+          "guess": "PANT"
+        },
+        {
+          "word": "1A",
+          "guess": "RIGHTS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SHREYANKA"
+        },
+        {
+          "word": "1A",
+          "guess": "RIGHTS"
+        },
+        {
+          "word": "8A",
+          "guess": "TAMIL"
+        },
+        {
+          "word": "4D",
+          "guess": "ASSAM"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "PANT"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "PANT"
+        },
+        {
+          "word": "7A",
+          "guess": "SABHA"
+        },
+        {
+          "word": "5D",
+          "guess": "LABEL"
+        },
+        {
+          "word": "2D",
+          "guess": "SHREYANKA"
+        },
+        {
+          "word": "1A",
+          "guess": "RIGHTS"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

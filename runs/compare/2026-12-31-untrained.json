@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "compare-untrained-2026-12-31",
+  "news_date": "2026-12-31",
+  "grid": [
+    "#K#######",
+    "SAMSON###",
+    "#N#######",
+    "#G##H#C#B",
+    "#A#EICHER",
+    "#N##T#A#O",
+    "HANUMAN#O",
+    "####A#N#K",
+    "JUMANJI##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "KANGANA",
+      "clue": "Star who insists she was a Koffee guest, not hired help",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kangana calls KJo a sore loser, renews nepotism attack over 2017 Koffee episode",
+        "url": "https://www.indiatoday.in/movies/celebrities/story/kangana-ranaut-karan-johar-koffee-with-karan-2017-nepotism-row-3072369-2026-12-31",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "SAMSON",
+      "clue": "Wicketkeeper-batter named Player of the Tournament at the 2026 T20 World Cup",
+      "topic": "sports",
+      "source": {
+        "title": "From Vaibhav Sooryavanshi's debut to Suryakumar Yadav's T20I exit: India's 7 biggest selection calls of 2026",
+        "url": "https://www.hindustantimes.com/cricket/from-vaibhav-sooryavanshis-debut-to-suryakumar-yadavs-t20i-exit-indias-7-biggest-selection-calls-of-2026-101798625829392.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "HITMAN",
+      "clue": "Nickname of the star who answered doubters with 138 at Lord's",
+      "topic": "sports",
+      "source": {
+        "title": "Gill, Rohit, Kohli: A look back at ODI cricket's biggest stars of 2026",
+        "url": "https://m.rediff.com/cricket/report/gill-rohit-kohli-a-look-back-at-odi-crickets-biggest-stars-of-2026/20261231.htm",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "CHANNI",
+      "clue": "Former Punjab CM likely to be Congress's pick in Chamkaur Sahib",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AAP replaces Garhi with Jatinder Singh in Chamkaur Sahib amid buzz of SAD",
+        "url": "https://www.tribuneindia.com/news/punjab/aap-replaces-garhi-with-jatinder-singh-in-chamkaur-sahib-amid-buzz-of-sad-switch/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "BROOK",
+      "clue": "England batter whose 783 T20I runs stood out in 2026",
+      "topic": "sports",
+      "source": {
+        "title": "Abhishek, Ishan, Bumrah: India's T20I heroes of 2026",
+        "url": "https://m.rediff.com/cricket/report/abhishek-ishan-bumrah-indias-t20i-heroes-of-2026/20261231.htm",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "EICHER",
+      "clue": "Royal Enfield maker that earns a 'Buy' from Jefferies",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Will auto stocks accelerate in 2027 after a muted 2026? Here are Jefferies' top picks",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/will-auto-stocks-accelerate-in-2027-after-a-muted-2026-here-are-jefferies-top-picks/analyst-bets/slideshow/137189048.cms?from=mdr",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "HANUMAN",
+      "clue": "___ Ansh, devotional film crowned an All Time Blockbuster of 2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bollywood Box Office Verdicts & Classifications 2026: Dhurandhar: The Revenge and Hanuman Ansh emerge as All Time Blockbusters",
+        "url": "https://www.bollywoodhungama.com/news/box-office-special-features/bollywood-box-office-verdicts-classifications-2026-dhurandhar-the-revenge-and-hanuman-ansh-emerge-as-all-time-blockbusters/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "JUMANJI",
+      "clue": "Franchise whose 'Open World' chapter earned ₹7.15 crore net on Day 1",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jumanji: Open World Box Office Collection Day 1",
+        "url": "https://www.sacnilk.com/quicknews/Jumanji_Open_World_2026_Box_Office_Collection_Day_1",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "SAMSON"
+        },
+        {
+          "word": "3D",
+          "guess": "HITMAN"
+        },
+        {
+          "word": "5D",
+          "guess": "BROOK"
+        },
+        {
+          "word": "7A",
+          "guess": "HANUMAN"
+        },
+        {
+          "word": "1D",
+          "guess": "KANGANA"
+        },
+        {
+          "word": "8A",
+          "guess": "JUMANJI"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "JUMANJI"
+        },
+        {
+          "word": "7A",
+          "guess": "HANUMAN"
+        },
+        {
+          "word": "1D",
+          "guess": "KANGANA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "HANUMAN"
+        },
+        {
+          "word": "4D",
+          "guess": "CHANNI"
+        },
+        {
+          "word": "6A",
+          "guess": "EICHER"
+        },
+        {
+          "word": "8A",
+          "guess": "JUMANJI"
+        },
+        {
+          "word": "3D",
+          "guess": "HITMAN"
+        },
+        {
+          "word": "1D",
+          "guess": "KANGANA"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

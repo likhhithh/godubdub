@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-untrained-2026-12-21",
+  "news_date": "2026-12-21",
+  "grid": [
+    "#ASHWIN##",
+    "##T####F#",
+    "#KING##A#",
+    "##P##N#H#",
+    "##E#BABAR",
+    "##N##R#D#",
+    "##DANISH#",
+    "#####N###",
+    "##ANEET##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "ASHWIN",
+      "clue": "Ex-spinner who predicts Virat will stop just short of a century of centuries",
+      "topic": "sports",
+      "source": {
+        "title": "Virat Kohli will ‘finish between 97 and 99’ tons: Ravichandran Ashwin says 100-century milestone looks tough",
+        "url": "https://www.hindustantimes.com/cricket/virat-kohli-will-get-really-close-to-100-international-centuries-ravichandran-ashwin-says-former-india-captain-will-finish-between-97-and-99-tons-101797823173019.html",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "STIPEND",
+      "clue": "JNU money a Keralam MLA offers to return if plagiarism is proved",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Keralam MLA offers to surrender JNU PhD, return 5-year stipend if plagiarism proved",
+        "url": "https://www.indiatoday.in/education-today/news/story/kerala-mla-mathew-kuzhalnadan-offers-to-surrender-jnu-phd-if-plagiarism-proved-in-thesis-3065723-2026-12-21",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "FAHADH",
+      "clue": "Actor showing an unseen fierce side as Rajamanickam in 'Asareeri'",
+      "topic": "entertainment",
+      "source": {
+        "title": "Fahadh Faasil impresses with intense transformation for 'Asareeri'; First song sets tone for unseen FaFa",
+        "url": "https://www.onmanorama.com/entertainment/music/2026/12/21/asareeri-release-date-fahadh-faasil-prem-kumar-action-thriller-song.html",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "KING",
+      "clue": "Shah Rukh film getting Gaiety-Galaxy fans out of bed before sunrise",
+      "topic": "entertainment",
+      "source": {
+        "title": "BREAKING: Shah Rukh Khan’s King creates HISTORY at Gaiety-Galaxy; to have its earliest show in the WORLD at 5:30 am; bookings open to general public",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-shah-rukh-khans-king-creates-history-at-gaiety-galaxy-to-have-its-earliest-show-in-the-world-at-530-am-bookings-open-to-general-public/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "NARINE",
+      "clue": "Knight Riders miser who gave away just eight in four overs",
+      "topic": "sports",
+      "source": {
+        "title": "Shah Rukh Khan Celebrates Abu Dhabi Knight Riders ILT20 Title Triumph",
+        "url": "https://www.rediff.com/cricket/report/shah-rukh-khan-celebrates-abu-dhabi-knight-riders-ilt20-title-triumph/20261221.htm",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "BABAR",
+      "clue": "Hafeez says this batter easily outshines the PSL's pricey imports",
+      "topic": "sports",
+      "source": {
+        "title": "Mohammad Hafeez slams PSL owners for splurging big money on overseas stars: ‘Under rating our own players and product’",
+        "url": "https://www.hindustantimes.com/cricket/mohammad-hafeez-slams-psl-owners-for-splurging-big-money-on-overseas-stars-under-rating-our-own-players-and-product-101797817488333.html",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "DANISH",
+      "clue": "Nationality of Carlsberg, whose Indian arm drew heavy demand for its IPO",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Carlsberg India IPO subscribed over 4.5x so far on Day 3; NII, retail investors lead demand",
+        "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/news/business/ipo/carlsberg-india-ipo-subscription-status-day-2-december-21-should-you-apply-or-avoid-carlsberg-ipo-14108226.html",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "ANEET",
+      "clue": "She reunites with her Saiyaara co-star for a Christmas 2027 release",
+      "topic": "entertainment",
+      "source": {
+        "title": "BREAKING: YRF announces Christmas 2027 release for Mohit Suri’s next with Ahaan Panday and Aneet Padda",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-yrf-announces-christmas-2027-release-for-mohit-suris-next-with-ahaan-panday-and-aneet-padda/",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ASHWIN"
+        },
+        {
+          "word": "4A",
+          "guess": "KING"
+        },
+        {
+          "word": "8A",
+          "guess": "ANEET"
+        },
+        {
+          "word": "6A",
+          "guess": "BABAR"
+        },
+        {
+          "word": "2D",
+          "guess": "STIPEND"
+        },
+        {
+          "word": "5D",
+          "guess": "NARINE"
+        },
+        {
+          "word": "3D",
+          "guess": "FAHADH"
+        },
+        {
+          "word": "7A",
+          "guess": "DANISH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "KING"
+        },
+        {
+          "word": "8A",
+          "guess": "ANEET"
+        },
+        {
+          "word": "2D",
+          "guess": "STIPEND"
+        },
+        {
+          "word": "1A",
+          "guess": "ASHWIN"
+        },
+        {
+          "word": "3D",
+          "guess": "FAHADH"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "ANEET"
+        },
+        {
+          "word": "4A",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": "STIPEND"
+        },
+        {
+          "word": "7A",
+          "guess": "DANISH"
+        },
+        {
+          "word": "1A",
+          "guess": "ASHWIN"
+        },
+        {
+          "word": "3D",
+          "guess": "FAHADH"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

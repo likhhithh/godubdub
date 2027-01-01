@@ -1,0 +1,249 @@
+{
+  "notes": {
+    "candidates": 31,
+    "off_plan": 0,
+    "access": {
+      "sports_fan": {
+        "1D": "headline",
+        "2D": "headline",
+        "3A": "own",
+        "4A": "headline",
+        "5D": "own",
+        "6D": "unseen",
+        "7A": "headline",
+        "8A": "unseen"
+      },
+      "entertainment_fan": {
+        "1D": "own",
+        "2D": "headline",
+        "3A": "headline",
+        "4A": "headline",
+        "5D": "unseen",
+        "6D": "unseen",
+        "7A": "own",
+        "8A": "own"
+      },
+      "current_affairs_fan": {
+        "1D": "headline",
+        "2D": "own",
+        "3A": "own",
+        "4A": "own",
+        "5D": "unseen",
+        "6D": "own",
+        "7A": "headline",
+        "8A": "unseen"
+      }
+    },
+    "visibility": {
+      "1D": "headline",
+      "2D": "headline",
+      "3A": "headline",
+      "4A": "headline",
+      "5D": "body",
+      "6D": "body",
+      "7A": "headline",
+      "8A": "body"
+    },
+    "full_text": true
+  },
+  "trace": {
+    "sports_fan": [
+      {
+        "word": "3A",
+        "letters_seen": "____",
+        "wanted_to_say": "ROOT",
+        "evidence": "England head coach Stephen Fleming has indicated that captain Joe Root could be promoted to the No. 3 position",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "____",
+        "wanted_to_say": "GROK",
+        "evidence": "Anthropic finds out SpaceX was using Claude to train Grok",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7A",
+        "letters_seen": "_______",
+        "wanted_to_say": "SLEEPER",
+        "evidence": "Tamil sleeper hit Irandu Vaanam outearns Bollywood star vehicle King",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5D",
+        "letters_seen": "__L__",
+        "wanted_to_say": "SOLAN",
+        "evidence": "helping Solan post a mammoth first-innings total of 457/5",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4A",
+        "letters_seen": "_O_S",
+        "wanted_to_say": "COWS",
+        "evidence": "'We milked them like cows': Kering CEO apologises after calling Gucci's crazy",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1D",
+        "letters_seen": "_O___E",
+        "wanted_to_say": "KOFFEE",
+        "evidence": "Why Alia Bhatt Won't Appear On Koffee With Karan 9",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "8A",
+        "letters_seen": "__N_",
+        "wanted_to_say": "GOND",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "6D",
+        "letters_seen": "_R__",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "8A",
+        "letters_seen": "____",
+        "wanted_to_say": "GOND",
+        "evidence": "a young woman from the Gond tribe",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1D",
+        "letters_seen": "______",
+        "wanted_to_say": "KOFFEE",
+        "evidence": "Why Alia Bhatt Won't Appear On Koffee With Karan 9",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "____",
+        "wanted_to_say": "GROK",
+        "evidence": "Anthropic finds out SpaceX was using Claude to train Grok",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7A",
+        "letters_seen": "___E___",
+        "wanted_to_say": "SLEEPER",
+        "evidence": "Tamil sleeper hit Irandu Vaanam",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4A",
+        "letters_seen": "_O__",
+        "wanted_to_say": "COWS",
+        "evidence": "'We milked them like cows': Kering CEO apologises after calling Gucci's crazy",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "3A",
+        "letters_seen": "_O__",
+        "wanted_to_say": "ROOT",
+        "evidence": "England Mull Joe Root's Promotion To No. 3 For Decisive Test",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5D",
+        "letters_seen": "S_L_N",
+        "wanted_to_say": "SOLAN",
+        "evidence": "",
+        "allowed_because": "crossing letters",
+        "right": true
+      },
+      {
+        "word": "6D",
+        "letters_seen": "_R__",
+        "wanted_to_say": "ORAM",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "4A",
+        "letters_seen": "____",
+        "wanted_to_say": "COWS",
+        "evidence": "You milk them like cows until they're exhausted",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6D",
+        "letters_seen": "____",
+        "wanted_to_say": "ORAM",
+        "evidence": "Modi also praised Union Tribal Affairs Minister Jual Oram for his speech in Parliament, highlighting his grassroots experience",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "__O_",
+        "wanted_to_say": "GROK",
+        "evidence": "SpaceX had been using Claude to improve Grok for more than a year",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1D",
+        "letters_seen": "______",
+        "wanted_to_say": "KOFFEE",
+        "evidence": "Why Alia Bhatt Won't Appear On Koffee With Karan 9",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "3A",
+        "letters_seen": "_O__",
+        "wanted_to_say": "ROOT",
+        "evidence": "England Mull Joe Root's Promotion to No. 3 For Decisive Test",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7A",
+        "letters_seen": "___E__R",
+        "wanted_to_say": "SLEEPER",
+        "evidence": "tamil sleeper hit Irandu Vaanam outearns Bollywood star vehicle King",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5D",
+        "letters_seen": "S_L__",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "8A",
+        "letters_seen": "____",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ]
+  }
+}

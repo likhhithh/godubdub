@@ -1,0 +1,24 @@
+[
+  {
+    "date": "2026-12-31",
+    "creator": "untrained",
+    "solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 7
+    },
+    "on_target": 0,
+    "off_by": 3
+  },
+  {
+    "date": "2026-12-31",
+    "creator": "trained",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 6
+    },
+    "on_target": 2,
+    "off_by": 1
+  }
+]

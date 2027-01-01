@@ -109,6 +109,10 @@ class News(unittest.TestCase):
         paid = '<script type="application/ld+json">{"isAccessibleForFree": "False"}</script>'
         self.assertTrue(fulltext.extract(paid)[1])
 
+    def test_scandal_is_filtered(self):
+        self.assertTrue(creator.UNKIND.search("Cricketer whose estranged wife wants to contest"))
+        self.assertFalse(creator.UNKIND.search("Foreign affairs minister visiting Kochi"))
+
     def test_clue_check(self):
         self.assertFalse(creator.clue_ok("SINGER", "A singer adds dates"))
         self.assertFalse(creator.clue_ok("ELECTION", "Voters electing a new house"))

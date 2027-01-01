@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-trained-2026-12-23",
+  "news_date": "2026-12-23",
+  "grid": [
+    "REDDIT###",
+    "E########",
+    "C#N#####S",
+    "OMAR##S#U",
+    "R#R###U#L",
+    "D#M###H#T",
+    "#MANDHANA",
+    "##D###N#N",
+    "##ARREARS"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "REDDIT",
+      "clue": "Anthropic's AI agents send more daily messages than this site gets comments",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Researcher says Anthropic has a ‘shadow company’ of code-writing AI agents 10x larger than its staff: ‘As you might imagine, this is …’",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/researcher-says-anthropic-has-a-shadow-company-of-code-writing-ai-agents-10x-larger-than-its-staff-as-you-might-imagine-this-is-/articleshow/136992506.cms",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "RECORD",
+      "clue": "Asian Instagram Live ___ ScoutOP reportedly broke, surpassing BTS's V and Jungkook",
+      "topic": "entertainment",
+      "source": {
+        "title": "ScoutOP reportedly breaks Asian Instagram Live record with 1.29 million concurrent viewers after Bigg Boss 20, surpasses BTS’ V and Jungkook",
+        "url": "https://www.moneycontrol.com/entertainment/scoutop-reportedly-breaks-asian-instagram-live-record-with-1-29-million-concurrent-viewers-after-bigg-boss-20-surpasses-bts-v-and-jungkook-article-14110449.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "NARMADA",
+      "clue": "River whose water the Sleemanabad Tunnel carries to Madhya Pradesh's Vindhya region",
+      "topic": "current_affairs",
+      "source": {
+        "title": "flow tunnel brings Narmada water to Vindhya region, bringing life to nearly 2 lakh hectares of land",
+        "url": "https://economictimes.indiatimes.com/news/economy/infrastructure/50-year-wait-ends-indias-longest-gravity-flow-tunnel-brings-narmada-water-to-vindhya-region-bringing-life-to-nearly-2-lakh-hectares-of-land/articleshow/136969559.cms?from=mdr",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "SULTANS",
+      "clue": "Multan side keeping Steve Smith for the 2027 PSL season",
+      "topic": "sports",
+      "source": {
+        "title": "Steve Smith Stays With Multan Sultans For 2027 PSL Season",
+        "url": "https://m.rediff.com/cricket/report/multan-sultans-secure-steve-smith-amidst-psl-ipl-player-battle/20261223.htm",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "OMAR",
+      "clue": "First name of J&K's chief minister, who urged votes for Qazi Touqeer",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Voting on religious grounds?’ BJP vs Omar Abdullah over singer Qazi Touqeer's Bigg Boss 20 loss",
+        "url": "https://www.hindustantimes.com/india-news/voting-on-religious-grounds-bjp-vs-omar-abdullah-over-singer-qazi-touqeers-bigg-boss-loss-101797998371886.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "SUHANA",
+      "clue": "Shah Rukh Khan's daughter, making her theatrical debut in King",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan's King beats lifetime collection of Salman Khan's Maatrubhumi with just advance booking, mints ₹60 crore before release",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/shah-rukh-khan-king-advance-booking-beats-salman-khan-maatrubhumi-box-office-mints-60-crore-before-release-siddharth-anand-suhana-khan-101798003567837.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "MANDHANA",
+      "clue": "Smriti, who shared a 255-run stand with Shafali in Bloemfontein",
+      "topic": "sports",
+      "source": {
+        "title": "Shafali Verma breaks Shubman Gill's record, becomes India's youngest all-format centurion",
+        "url": "https://www.indiatoday.in/sports/cricket/story/shafali-verma-youngest-indian-centurion-south-africa-shubman-gill-3067182-2026-12-23",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "ARREARS",
+      "clue": "Back pay that 8th Pay Commission beneficiaries may receive in two parts",
+      "topic": "current_affairs",
+      "source": {
+        "title": "8th Pay Commission salary hike: Employees may get arrears in two parts, but not on allowances, says Axis Bank report",
+        "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-salary-hike-employees-may-get-arrears-in-two-parts-but-not-on-allowances-says-axis-bank-report-11798002229817.html",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "MANDHANA"
+        },
+        {
+          "word": "2D",
+          "guess": "NARMADA"
+        },
+        {
+          "word": "4A",
+          "guess": "OMAR"
+        },
+        {
+          "word": "1D",
+          "guess": "RECORD"
+        },
+        {
+          "word": "3D",
+          "guess": "SULTANS"
+        },
+        {
+          "word": "7A",
+          "guess": "ARREARS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "OMAR"
+        },
+        {
+          "word": "1D",
+          "guess": "RECORD"
+        },
+        {
+          "word": "3D",
+          "guess": "SULTANS"
+        },
+        {
+          "word": "2D",
+          "guess": "NARMADA"
+        },
+        {
+          "word": "5D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "7A",
+          "guess": "ARREARS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ARREARS"
+        },
+        {
+          "word": "2D",
+          "guess": "NARMADA"
+        },
+        {
+          "word": "4A",
+          "guess": "OMAR"
+        },
+        {
+          "word": "1A",
+          "guess": "REDDIT"
+        },
+        {
+          "word": "1D",
+          "guess": "RECORD"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

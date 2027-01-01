@@ -1,0 +1,250 @@
+{
+  "notes": {
+    "candidates": 30,
+    "off_plan": 1,
+    "predicted_chance_all_on_target": 0.14,
+    "access": {
+      "sports_fan": {
+        "1A": "own",
+        "1D": "own",
+        "2D": "headline",
+        "3A": "unread, open",
+        "4A": "headline",
+        "5D": "headline",
+        "6A": "own",
+        "7A": "headline"
+      },
+      "entertainment_fan": {
+        "1A": "unread, open",
+        "1D": "headline",
+        "2D": "own",
+        "3A": "unread, open",
+        "4A": "own",
+        "5D": "headline",
+        "6A": "unread, open",
+        "7A": "headline"
+      },
+      "current_affairs_fan": {
+        "1A": "unread, open",
+        "1D": "headline",
+        "2D": "headline",
+        "3A": "own",
+        "4A": "headline",
+        "5D": "own",
+        "6A": "unread, open",
+        "7A": "own"
+      }
+    },
+    "visibility": {
+      "1A": "body",
+      "1D": "headline",
+      "2D": "headline",
+      "3A": "body",
+      "4A": "headline",
+      "5D": "headline",
+      "6A": "body",
+      "7A": "headline"
+    },
+    "full_text": true
+  },
+  "trace": {
+    "sports_fan": [
+      {
+        "word": "1A",
+        "letters_seen": "_____",
+        "wanted_to_say": "SOLAN",
+        "evidence": "Solan plundered an astonishing 66 runs from a single over",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7A",
+        "letters_seen": "_____",
+        "wanted_to_say": "GUCCI",
+        "evidence": "‘We milked them like cows’: Kering CEO apologises after calling Gucci’s crazy",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1D",
+        "letters_seen": "S____",
+        "wanted_to_say": "SHAMI",
+        "evidence": "Mohammed Shami hints at Gautam Gambhir's role in his India snub",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6A",
+        "letters_seen": "________",
+        "wanted_to_say": "PADIKKAL",
+        "evidence": "The left-hander accumulated 488 runs at 97.60 without playing a home Test.",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4A",
+        "letters_seen": "___",
+        "wanted_to_say": "GOA",
+        "evidence": "Allu Arjun parties with Tamannaah Bhatia, Rakul Preet Singh in Goa ahead of New Year",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "___G",
+        "wanted_to_say": "KING",
+        "evidence": "Shah Rukh Khan film crosses ₹200 crore but fails to show any growth midweek",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5D",
+        "letters_seen": "A_A_I",
+        "wanted_to_say": "ADANI",
+        "evidence": "Adani Group rejects Congress charge, calls 1.5-lakh-acre land allegation a misrepresentation of facts",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "3A",
+        "letters_seen": "A____I_",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "4A",
+        "letters_seen": "___",
+        "wanted_to_say": "GOA",
+        "evidence": "Allu Arjun parties with Tamannaah Bhatia, Rakul Preet Singh in Goa ahead of New Year",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7A",
+        "letters_seen": "_____",
+        "wanted_to_say": "GUCCI",
+        "evidence": "Kering CEO apologises after calling Gucci’s crazy",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "___G",
+        "wanted_to_say": "KING",
+        "evidence": "King box office collection day 7: Shah Rukh Khan film crosses ₹200 crore but fails to show any growth midweek",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1D",
+        "letters_seen": "_____",
+        "wanted_to_say": "SHAMI",
+        "evidence": "Mohammed Shami hints at Gautam Gambhir's role in his India snub",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5D",
+        "letters_seen": "A___I",
+        "wanted_to_say": "ADANI",
+        "evidence": "Adani Group rejects Congress charge, calls 1.5-lakh-acre land allegation a misrepresentation of facts",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1A",
+        "letters_seen": "S____",
+        "wanted_to_say": "",
+        "evidence": "66 runs in a single over! Himachal Pradesh youngster pulls off astonishing feat in U14 tournament",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "3A",
+        "letters_seen": "A____I_",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "6A",
+        "letters_seen": "______A_",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "4A",
+        "letters_seen": "___",
+        "wanted_to_say": "GOA",
+        "evidence": "Allu Arjun parties with Tamannaah Bhatia, Rakul Preet Singh in Goa ahead of New Year",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5D",
+        "letters_seen": "A____",
+        "wanted_to_say": "ADANI",
+        "evidence": "The Adani Group on Wednesday rejected the Congress party’s allegation",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "___G",
+        "wanted_to_say": "KING",
+        "evidence": "King box office collection day 7: Shah Rukh Khan film crosses ₹200 crore but fails to show any growth midweek",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "3A",
+        "letters_seen": "_____I_",
+        "wanted_to_say": "ARTEMIS",
+        "evidence": "Nasa's Artemis II mission carried four astronauts around the Moon.",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7A",
+        "letters_seen": "____I",
+        "wanted_to_say": "GUCCI",
+        "evidence": "milked its big-spending Gucci customers",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1D",
+        "letters_seen": "__A__",
+        "wanted_to_say": "SHAMI",
+        "evidence": "Mohammed Shami hints at Gautam Gambhir's role in his India snub",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1A",
+        "letters_seen": "S____",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "6A",
+        "letters_seen": "______A_",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-trained-2026-12-22",
+  "news_date": "2026-12-22",
+  "grid": [
+    "##S##S##Z",
+    "##ANKUR#O",
+    "##L##R##M",
+    "GEMINI##B",
+    "##A#####I",
+    "#ENVELOPE",
+    "#####Y###",
+    "MUTHOOT##",
+    "#####N###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "SALMAN",
+      "clue": "Bigg Boss 20 host, whose season broke JioHotstar records",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan hosted Bigg Boss 20 records 200 crores watch hours, becomes JioHotstar’s biggest entertainment show ever",
+        "url": "https://www.bollywoodhungama.com/news/features/salman-khan-hosted-bigg-boss-20-records-200-crores-watch-hours-becomes-jiohotstars-biggest-entertainment-show-ever/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "SURI",
+      "clue": "Director Mohit, reuniting Ahaan Panday and Aneet Padda for Christmas 2027",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ahaan Panday and Aneet Padda Reunite for Mohit Suri’s Next; YRF Announces Christmas 2027 Release Date",
+        "url": "https://dpiff.in/news/ahaan-panday-aneet-padda-mohit-suri-next-film-christmas-2027/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "ZOMBIE",
+      "clue": "Kind of outbreak Kathir and Amirtha battle in Kadiyur village",
+      "topic": "entertainment",
+      "source": {
+        "title": "Love Bite Box Office Collection Day 5",
+        "url": "https://www.sacnilk.com/quicknews/Love_Bite_2026_Box_Office_Collection_Day_5",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "ANKUR",
+      "clue": "Name under which the homegrown HTT-40 trainer joins the Air Force",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Ankur' joins IAF: How HTT-40 will train India's next generation of fighter pilots",
+        "url": "https://timesofindia.indiatimes.com/defence/news/ankur-joins-iaf-how-htt-40-will-train-indias-next-generation-of-fighter-pilots/articleshow/136941193.cms",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "GEMINI",
+      "clue": "AI that powerlifter Bhavana Motwani helped build after Google Assistant",
+      "topic": "sports",
+      "source": {
+        "title": "Google techie Bhavana Motwani is also a powerlifting champion with an IIT Roorkee background",
+        "url": "https://www.hindustantimes.com/trending/google-techie-bhavana-motwani-the-iit-roorkee-graduate-who-lifts-her-way-to-powerlifting-gold-101797913729460.html",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "ENVELOPE",
+      "clue": "Akhilesh flaunted it beside Priyanka, ostensibly holding the candidates' names",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SP-Congress deal sealed? Priyanka beside him, Akhilesh flaunts UP candidates' list",
+        "url": "https://www.indiatoday.in/elections/assembly/story/akhilesh-yadav-flaunts-file-of-names-with-priyanka-gandhi-by-his-side-as-sp-congress-reach-seat-sharing-deal-3066478-2026-12-22",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "LYON",
+      "clue": "Veteran off-spinner Nathan, overlooked as Australia summon Todd Murphy",
+      "topic": "sports",
+      "source": {
+        "title": "AUS Vs NZ: Nathan Lyon's Test Career Over? Australia Turn To Todd Murphy For Boxing Day Test",
+        "url": "https://www.rediff.com/cricket/report/aus-vs-nz-nathan-lyons-test-career-over-australia-turn-to-todd-murphy-for-boxing-day-test/20261222.htm",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "MUTHOOT",
+      "clue": "Gold lender at Rs 2,427.6 after Sitharaman urged patience on auctions",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Muthoot Finance, Manappuram, others fall up to 4.5% as FM asks lender to give gold loan borrowers time before auctions",
+        "url": "https://www.moneycontrol.com/news/business/markets/muthoot-finance-manappuram-others-fall-up-to-4-5-as-fm-asks-lenders-to-give-gold-loan-borrowers-time-before-auctions-14109160.html",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SURI"
+        },
+        {
+          "word": "7D",
+          "guess": "LYON"
+        },
+        {
+          "word": "4A",
+          "guess": "ANKUR"
+        },
+        {
+          "word": "1D",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "5A",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "8A",
+          "guess": "MUTHOOT"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SURI"
+        },
+        {
+          "word": "1D",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "4A",
+          "guess": "ANKUR"
+        },
+        {
+          "word": "3D",
+          "guess": "ZOMBIE"
+        },
+        {
+          "word": "8A",
+          "guess": "MUTHOOT"
+        },
+        {
+          "word": "7D",
+          "guess": "LYON"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "MUTHOOT"
+        },
+        {
+          "word": "7D",
+          "guess": "LYON"
+        },
+        {
+          "word": "6A",
+          "guess": "ENVELOPE"
+        },
+        {
+          "word": "4A",
+          "guess": "ANKUR"
+        },
+        {
+          "word": "1D",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "2D",
+          "guess": "SURI"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

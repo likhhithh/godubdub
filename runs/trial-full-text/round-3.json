@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#BROOK###",
+    "##A##I#K#",
+    "##MEESHO#",
+    "##A##H#L#",
+    "##Y#LARA#",
+    "##A##N#T#",
+    "KING###H#",
+    "##A####U#",
+    "###MEMORY"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "BROOK",
+      "clue": "England's Harry, picked to captain a 2026 men's T20I XI",
+      "topic": "sports",
+      "source": {
+        "title": "Men's T20I XI of 2026: Abhishek Sharma, Ishan Kishan, Jasprit Bumrah and Arshdeep Singh make the cut",
+        "url": "https://www.hindustantimes.com/cricket/mens-t20i-xi-of-2026-abhishek-sharma-ishan-kishan-jasprit-bumrah-and-arshdeep-make-the-cut-101798291616174.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "RAMAYANA",
+      "clue": "Ranbir Kapoor epic that knocked Dhurandhar 2 off its box-office throne",
+      "topic": "entertainment",
+      "source": {
+        "title": "Top 10 Highest-Grossing Bollywood Films of 2026 at Indian Box Office: Ramayana overtakes Dhurandhar 2, Hanuman Ansh emerges BIG surprise",
+        "url": "https://www.pinkvilla.com/entertainment/box-office/top-10-highest-grossing-bollywood-films-of-2026-at-indian-box-office-ramayana-overtakes-dhurandhar-2-hanuman-ansh-emerges-big-surprise-1407179",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "KISHAN",
+      "clue": "His 1,358 T20I runs in 2026 toppled Rizwan's mark",
+      "topic": "sports",
+      "source": {
+        "title": "Bossing T20Is: Ishan Kishan reflects on record-breaking year after series sweep",
+        "url": "https://m.rediff.com/cricket/report/bossing-t20is-ishan-kishan-reflects-on-record-breaking-year-after-series-sweep-over-sri-lanka/20261228.htm",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "KOLATHUR",
+      "clue": "Chennai locality where 245 houses won a Supreme Court reprieve",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Supreme Court Stays Madras High Court Order For Removal Of 245 Houses In Chennai's Kolathur",
+        "url": "https://www.livelaw.in/top-stories/supreme-court-stays-madras-high-court-order-for-removal-of-245-houses-in-chennais-kolathur-564199",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "MEESHO",
+      "clue": "Shopping firm where 65% of engineering pods have one engineer directing AI",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Two-Thirds of Meesho’s Engineering Pods Now Run on AI Agents",
+        "url": "https://analyticsindiamag.com/ai-news/meesho-sees-171-engineering-productivity-jump-65-of-engineering-pods-shift-to-ai-agents",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "LARA",
+      "clue": "Tomb Raider heroine revisiting her 1996 breakout adventure in 2027",
+      "topic": "entertainment",
+      "source": {
+        "title": "Upcoming games of 2027: Release dates and platforms for Fable, God of War Laufey, Tomb Raider and more",
+        "url": "https://timesofindia.indiatimes.com/technology/gaming/upcoming-games-of-2027-release-dates-and-platforms-for-fable-god-of-war-laufey-tomb-raider-and-more/articleshow/137116043.cms",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "KING",
+      "clue": "Shah Rukh Khan thriller that stormed into the Rs 200 crore Hindi club",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box Office Collection Day 5",
+        "url": "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_5",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "MEMORY",
+      "clue": "Phone component whose rising cost helped squeeze India's smartphone market in 2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "ET TechPulse Roundtable 2026: As smartphone prices rise and demand slows, what lies ahead for India's consumer tech market in 2027?",
+        "url": "https://economictimes.indiatimes.com/magazines/panache/et-techpulse-roundtable-2026-as-smartphone-prices-rise-and-demand-slows-what-lies-ahead-for-indias-consumer-tech-market-in-2027/articleshow/137114863.cms?from=mdr",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BROOK"
+        },
+        {
+          "word": "3D",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "4D",
+          "guess": "KOLATHUR"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "5A",
+          "guess": "MEESHO"
+        },
+        {
+          "word": "6A",
+          "guess": "LARA"
+        },
+        {
+          "word": "7A",
+          "guess": "KING"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "KING"
+        },
+        {
+          "word": "6A",
+          "guess": "LARA"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "4D",
+          "guess": "KOLATHUR"
+        },
+        {
+          "word": "5A",
+          "guess": "MEESHO"
+        },
+        {
+          "word": "3D",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "5A",
+          "guess": "MEESHO"
+        },
+        {
+          "word": "8A",
+          "guess": "MEMORY"
+        },
+        {
+          "word": "4D",
+          "guess": "KOLATHUR"
+        },
+        {
+          "word": "3D",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "6A",
+          "guess": "LARA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "KING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

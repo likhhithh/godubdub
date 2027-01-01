@@ -1,0 +1,249 @@
+{
+  "notes": {
+    "candidates": 29,
+    "off_plan": 0,
+    "access": {
+      "sports_fan": {
+        "1D": "unseen",
+        "2D": "own",
+        "3A": "headline",
+        "4D": "headline",
+        "5D": "headline",
+        "6A": "own",
+        "7A": "unseen",
+        "8A": "headline"
+      },
+      "entertainment_fan": {
+        "1D": "unseen",
+        "2D": "unseen",
+        "3A": "headline",
+        "4D": "headline",
+        "5D": "own",
+        "6A": "headline",
+        "7A": "own",
+        "8A": "own"
+      },
+      "current_affairs_fan": {
+        "1D": "own",
+        "2D": "unseen",
+        "3A": "own",
+        "4D": "own",
+        "5D": "headline",
+        "6A": "headline",
+        "7A": "unseen",
+        "8A": "headline"
+      }
+    },
+    "visibility": {
+      "1D": "body",
+      "2D": "body",
+      "3A": "headline",
+      "4D": "headline",
+      "5D": "headline",
+      "6A": "headline",
+      "7A": "body",
+      "8A": "headline"
+    },
+    "full_text": true
+  },
+  "trace": {
+    "sports_fan": [
+      {
+        "word": "2D",
+        "letters_seen": "_____",
+        "wanted_to_say": "RICHA",
+        "evidence": "Richa Ghosh sealed the victory with a six",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6A",
+        "letters_seen": "____",
+        "wanted_to_say": "IYER",
+        "evidence": "Shreyas Iyer surpassed Babar Azam to become the Asian captain with the most T20 runs in a calendar year",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "5D",
+        "letters_seen": "_____",
+        "wanted_to_say": "SQUID",
+        "evidence": "MrBeast reveals YouTube earnings of $3.7 million after Squid Game video hits 1 billion views",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "8A",
+        "letters_seen": "D_______",
+        "wanted_to_say": "DOOMSDAY",
+        "evidence": "Avengers: Doomsday Box Office Collection Day 11",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1D",
+        "letters_seen": "____",
+        "wanted_to_say": "ZINC",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "4D",
+        "letters_seen": "______A",
+        "wanted_to_say": "NADELLA",
+        "evidence": "Microsoft CEO Satya Nadella has a confession about the AI boom",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "3A",
+        "letters_seen": "___C__N",
+        "wanted_to_say": "UNICORN",
+        "evidence": "A surprise 2026 unicorn could be the start of something much bigger",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7A",
+        "letters_seen": "_U__",
+        "wanted_to_say": "DUNE",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "8A",
+        "letters_seen": "________",
+        "wanted_to_say": "DOOMSDAY",
+        "evidence": "On Day 11, Avengers: Doomsday collected a net of ₹14.05 Cr across 6,136 shows",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "7A",
+        "letters_seen": "____",
+        "wanted_to_say": "DUNE",
+        "evidence": "The arrival of Avengers: Doomsday and Dune: Part Three has provided a particularly dramatic year-end moment.",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5D",
+        "letters_seen": "__U_D",
+        "wanted_to_say": "SQUID",
+        "evidence": "titled “$465,000 Squid Game in Real Life”",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6A",
+        "letters_seen": "____",
+        "wanted_to_say": "IYER",
+        "evidence": "Shreyas Iyer Breaks Babar Azam's Record With 2026 T20 Run-Spree",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1D",
+        "letters_seen": "____",
+        "wanted_to_say": "ZINC",
+        "evidence": "Gold falls 16%, silver drops 41% in 2026",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "3A",
+        "letters_seen": "_______",
+        "wanted_to_say": "UNICORN",
+        "evidence": "A surprise 2026 unicorn could be the start of something much bigger",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4D",
+        "letters_seen": "N__E__A",
+        "wanted_to_say": "NADELLA",
+        "evidence": "Microsoft CEO Satya Nadella has a confession about the AI boom; says: While often the scaling laws feel like they're handing us superpowers, I sometimes catch myself wondering whether",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "__C__",
+        "wanted_to_say": "RICHA",
+        "evidence": "SOuth Africa vs India, 1st T20I: Mandhana lauds Shafali Verma's 'mature innings'",
+        "allowed_because": null,
+        "right": false
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "3A",
+        "letters_seen": "_______",
+        "wanted_to_say": "UNICORN",
+        "evidence": "Noida-based Raphe mPhibr became India's first defence-tech unicorn",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "4D",
+        "letters_seen": "N______",
+        "wanted_to_say": "NADELLA",
+        "evidence": "Microsoft CEO Satya Nadella has admitted that he sometimes wonders if artificial intelligence (AI) will leave people better off at all.",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "5D",
+        "letters_seen": "_____",
+        "wanted_to_say": "SQUID",
+        "evidence": "MrBeast reveals YouTube earnings of $3.7 million after Squid Game video hits 1 billion views",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "1D",
+        "letters_seen": "__N_",
+        "wanted_to_say": "ZINC",
+        "evidence": "Zinc is up approximately 16% in 2026, making it the only major metal among those tracked to deliver positive annual returns.",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "6A",
+        "letters_seen": "__E_",
+        "wanted_to_say": "IYER",
+        "evidence": "Shreyas Iyer Breaks Babar Azam's Record With 2026 T20 Run-Spree",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "8A",
+        "letters_seen": "D_____A_",
+        "wanted_to_say": "DOOMSDAY",
+        "evidence": "Avengers: Doomsday Box Office Collection Day 11",
+        "allowed_because": "read",
+        "right": true
+      },
+      {
+        "word": "2D",
+        "letters_seen": "__C__",
+        "wanted_to_say": "RICHA",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      },
+      {
+        "word": "7A",
+        "letters_seen": "_U__",
+        "wanted_to_say": "",
+        "evidence": "",
+        "allowed_because": null,
+        "right": false
+      }
+    ]
+  }
+}

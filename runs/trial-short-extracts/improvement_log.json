@@ -1,0 +1,300 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-26",
+    "solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "on_target": 2,
+    "gave_up": {
+      "sports_fan": true,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "player": "318a102fb6cf",
+    "full_text": false,
+    "change": {
+      "diagnosis": "Fans solved every answer from their own topic and every other-topic answer that appeared in a headline, but none where the answer sat only in another topic's article body, even when their guess (LABEL, SABHA, TAMIL) was correct. This left the sports fan at 4/8 while the other two reached 5/8, and since plausible guesses without support in their reading were left blank, clue wording alone may not close that gap; the word mix may need more headline answers for that fan.",
+      "solve_rates": {
+        "own": [
+          0.5,
+          0.91
+        ],
+        "headline": [
+          0.5,
+          0.86
+        ],
+        "unseen": [
+          0.5,
+          0.09
+        ]
+      },
+      "plan_before": {
+        "sports/any": 3,
+        "entertainment/any": 3,
+        "current_affairs/any": 2
+      },
+      "plan_after": {
+        "sports/headline": 1,
+        "entertainment/headline": 2,
+        "current_affairs/headline": 2,
+        "sports/body": 1,
+        "entertainment/body": 1,
+        "current_affairs/body": 1
+      },
+      "expected_chance_all_on_target": 0.48,
+      "lessons_added": [
+        "When the answer appears in a headline, build the clue around that headline's recognisable subject and event so fans from other topics can connect the two.",
+        "When the answer appears only in an article body, anchor the clue to a specific fact from that article, which lets its own-topic fan confirm the answer.",
+        "Do not count on a fill-in phrase or general knowledge to win over other-topic fans, because they may guess correctly and still leave it blank if their reading does not support the answer.",
+        "Before finalising, count for each fan the answers from their own articles plus other-topic answers in headlines, and if any fan has fewer than 5 or more than 6, report it to the word-mix owner because rewording clues may not fix it."
+      ],
+      "lessons_dropped": []
+    }
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-27",
+    "solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 5
+    },
+    "on_target": 1,
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "player": "318a102fb6cf",
+    "full_text": false,
+    "change": {
+      "diagnosis": "The sports and entertainment fans solved 7, one over target, because each had six answers from their own articles or headlines and also got an unseen answer whose clue was a surname fill-in. The current affairs fan landed on target at 5, leaving two unseen answers blank and giving no guess for one headline answer, for which the plays show no cause.",
+      "solve_rates": {
+        "own": [
+          0.91,
+          0.95
+        ],
+        "headline": [
+          0.86,
+          0.88
+        ],
+        "unseen": [
+          0.09,
+          0.18
+        ]
+      },
+      "plan_before": {
+        "sports/headline": 1,
+        "entertainment/headline": 2,
+        "current_affairs/headline": 2,
+        "sports/body": 1,
+        "entertainment/body": 1,
+        "current_affairs/body": 1
+      },
+      "plan_after": {
+        "sports/headline": 1,
+        "entertainment/headline": 2,
+        "current_affairs/headline": 2,
+        "sports/body": 1,
+        "entertainment/body": 1,
+        "current_affairs/body": 1
+      },
+      "expected_chance_all_on_target": 0.41,
+      "lessons_added": [
+        "When the answer appears in a headline, build the clue around that headline's recognisable subject and event so fans from other topics can connect the two, but do not treat the solve as guaranteed.",
+        "Avoid clueing a body-only answer as a well-known name's fill-in or other general knowledge, because fans who never saw it may still solve it and go over target.",
+        "Do not rely on general knowledge to rescue a fan who is short, because fans may guess correctly and still leave the answer blank if their reading does not support it.",
+        "Before finalising, count for each fan their own-article answers, other-topic headline answers and any unseen answers the clue gives away through general knowledge, aiming for 5 or 6.",
+        "If a fan's count still falls outside 5 to 6 after tightening or opening up clues, report it to the word-mix owner."
+      ],
+      "lessons_dropped": [
+        "When the answer appears in a headline, build the clue around that headline's recognisable subject and event so fans from other topics can connect the two.",
+        "Do not count on a fill-in phrase or general knowledge to win over other-topic fans, because they may guess correctly and still leave it blank if their reading does not support the answer.",
+        "Before finalising, count for each fan the answers from their own articles plus other-topic answers in headlines, and if any fan has fewer than 5 or more than 6, report it to the word-mix owner because rewording clues may not fix it."
+      ]
+    }
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-28",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 7
+    },
+    "on_target": 2,
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "player": "318a102fb6cf",
+    "full_text": false,
+    "change": {
+      "diagnosis": "Sports and entertainment fans hit 6 of 8, and all ten other-topic headline solves landed, but the current affairs fan reached 7 by also solving an unseen, body-only answer (while still missing the other one). The other two fans left that same entry blank as unsupported by their reading; the clue's song-title hook may have opened it to general knowledge, though the plays do not show how the third fan got it.",
+      "solve_rates": {
+        "own": [
+          0.95,
+          0.96
+        ],
+        "headline": [
+          0.88,
+          0.93
+        ],
+        "unseen": [
+          0.18,
+          0.17
+        ]
+      },
+      "plan_before": {
+        "sports/headline": 1,
+        "entertainment/headline": 2,
+        "current_affairs/headline": 2,
+        "sports/body": 1,
+        "entertainment/body": 1,
+        "current_affairs/body": 1
+      },
+      "plan_after": {
+        "entertainment/headline": 2,
+        "current_affairs/headline": 2,
+        "sports/body": 2,
+        "entertainment/body": 1,
+        "current_affairs/body": 1
+      },
+      "expected_chance_all_on_target": 0.47,
+      "lessons_added": [
+        "When the answer appears in a headline, build the clue around that headline's recognisable subject and event so fans from other topics can connect the two, and count it as a likely solve for them when planning totals.",
+        "When the answer appears only in an article body, anchor the clue to a specific detail from that article that its own-topic fan can confirm but that does not identify the answer to someone who never read it.",
+        "For body-only answers, avoid hooks that may be familiar outside the article, such as a popular song, famous title, well-known name or fill-in, and test each clue by asking whether an outsider could answer it from general knowledge.",
+        "Do not rely on general knowledge to rescue a fan who is short, because fans may think of the correct answer and still leave it blank if their reading does not support it.",
+        "Before finalising, count for each fan their own-article answers, other-topic headline answers and any unseen answers the clue could give away, aiming for 5 or 6 and treating a fan already at 6 as having no room for a leak."
+      ],
+      "lessons_dropped": [
+        "When the answer appears in a headline, build the clue around that headline's recognisable subject and event so fans from other topics can connect the two, but do not treat the solve as guaranteed.",
+        "When the answer appears only in an article body, anchor the clue to a specific fact from that article, which lets its own-topic fan confirm the answer.",
+        "Avoid clueing a body-only answer as a well-known name's fill-in or other general knowledge, because fans who never saw it may still solve it and go over target.",
+        "Do not rely on general knowledge to rescue a fan who is short, because fans may guess correctly and still leave the answer blank if their reading does not support it.",
+        "Before finalising, count for each fan their own-article answers, other-topic headline answers and any unseen answers the clue gives away through general knowledge, aiming for 5 or 6."
+      ]
+    }
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-29",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "on_target": 3,
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "player": "318a102fb6cf",
+    "full_text": false,
+    "change": {
+      "diagnosis": "All three fans hit the target with 6/8, getting every own-article and headline answer, while the other body-only answers stayed unsolved by outsiders (one fan thought of one but left it blank as unsupported). The one leak was a body-only everyday word that two outside fans solved, apparently because the clue's situation left it guessable without the article; both had room for it.",
+      "solve_rates": {
+        "own": [
+          0.96,
+          0.97
+        ],
+        "headline": [
+          0.93,
+          0.94
+        ],
+        "unseen": [
+          0.17,
+          0.19
+        ]
+      },
+      "plan_before": {
+        "entertainment/headline": 2,
+        "current_affairs/headline": 2,
+        "sports/body": 2,
+        "entertainment/body": 1,
+        "current_affairs/body": 1
+      },
+      "plan_after": {
+        "entertainment/headline": 2,
+        "current_affairs/headline": 2,
+        "sports/body": 2,
+        "entertainment/body": 1,
+        "current_affairs/body": 1
+      },
+      "expected_chance_all_on_target": 0.47,
+      "lessons_added": [
+        "For body-only answers, test each clue by asking whether an outsider could answer it from general knowledge or everyday common sense, avoiding familiar hooks and, especially for ordinary words, phrasing whose situation leaves one obvious com"
+      ],
+      "lessons_dropped": [
+        "For body-only answers, avoid hooks that may be familiar outside the article, such as a popular song, famous title, well-known name or fill-in, and test each clue by asking whether an outsider could answer it from general knowledge."
+      ]
+    }
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-30",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "on_target": 3,
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "player": "318a102fb6cf",
+    "full_text": false,
+    "change": {
+      "diagnosis": "All three fans landed in range (6, 5, 5), with every headline and clue-targeted own-article answer solved and no unseen answer getting through. The one miss on an answer marked as own-article came where the clue drew on a different topic's story, so that fan's reading did not support the answer they needed.",
+      "solve_rates": {
+        "own": [
+          0.97,
+          0.95
+        ],
+        "headline": [
+          0.94,
+          0.95
+        ],
+        "unseen": [
+          0.19,
+          0.16
+        ]
+      },
+      "plan_before": {
+        "entertainment/headline": 2,
+        "current_affairs/headline": 2,
+        "sports/body": 2,
+        "entertainment/body": 1,
+        "current_affairs/body": 1
+      },
+      "plan_after": {
+        "entertainment/headline": 2,
+        "current_affairs/headline": 2,
+        "sports/body": 2,
+        "entertainment/body": 1,
+        "current_affairs/body": 1
+      },
+      "expected_chance_all_on_target": 0.5,
+      "lessons_added": [
+        "When the answer appears in a headline, build the clue around that headline's recognisable subject and event so fans from other topics can connect the two, and count it as a likely solve for them.",
+        "For body-only answers, check that an outsider cannot settle on the answer from general knowledge or common sense, avoiding familiar hooks and situations with only one obvious completion, especially for ordinary words.",
+        "Do not rely on general knowledge to rescue a fan who is short, because a guess their reading does not support may be left blank.",
+        "Before finalising, count for each fan the answers from the clued article on their own topic, other-topic headline answers and any leaks, not counting a word that merely appears in their article when the clue points to a different story, and"
+      ],
+      "lessons_dropped": [
+        "When the answer appears in a headline, build the clue around that headline's recognisable subject and event so fans from other topics can connect the two, and count it as a likely solve for them when planning totals.",
+        "For body-only answers, test each clue by asking whether an outsider could answer it from general knowledge or everyday common sense, avoiding familiar hooks and, especially for ordinary words, phrasing whose situation leaves one obvious com",
+        "Do not rely on general knowledge to rescue a fan who is short, because fans may think of the correct answer and still leave it blank if their reading does not support it.",
+        "Before finalising, count for each fan their own-article answers, other-topic headline answers and any unseen answers the clue could give away, aiming for 5 or 6 and treating a fan already at 6 as having no room for a leak."
+      ]
+    }
+  }
+]
