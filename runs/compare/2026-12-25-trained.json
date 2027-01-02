@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-trained-2026-12-25",
+  "news_date": "2026-12-25",
+  "grid": [
+    "###F####W",
+    "#A#O####H",
+    "#V#R####A",
+    "LEHENGA#T",
+    "#N#X##N#S",
+    "#G###DADA",
+    "REPO##H#P",
+    "#R####A#P",
+    "#SPLINT##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "FOREX",
+      "clue": "India's ___ reserves rose to $700.87 billion, RBI data show",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India's forex reserves rise to $700.87 billion in week ended December 18: RBI",
+        "url": "https://www.moneycontrol.com/news/business/banks/india-s-forex-reserves-rise-to-700-87-billion-in-week-ended-december-18-rbi-14111430.html",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "WHATSAPP",
+      "clue": "App whose users should be able to message Zoho, Vaishnaw suggests",
+      "topic": "current_affairs",
+      "source": {
+        "title": "platform messaging, user verification and portability for WhatsApp, other messaging apps",
+        "url": "https://economictimes.indiatimes.com/news/india/govt-proposes-cross-platform-messaging-user-verification-and-portability-for-whatsapp-other-messaging-apps/articleshow/137044881.cms?from=mdr",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "AVENGERS",
+      "clue": "Marvel team whose Doomsday takings dropped 39% as King arrived",
+      "topic": "entertainment",
+      "source": {
+        "title": "All India Box Office - 24 December: King collects Rs. 47.24 crores on Day 1; Avengers drops 39% while Dada and Athimanoharam create surprises",
+        "url": "https://www.bollywoodhungama.com/news/box-office-special-features/all-india-box-office-24-december-king-collects-rs-47-24-crores-on-day-1-avengers-drops-39-while-dada-and-athimanoharam-create-surprises/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "LEHENGA",
+      "clue": "Suhana Khan's antique-gold Manish Malhotra set, fit for a modern maharani",
+      "topic": "entertainment",
+      "source": {
+        "title": "The King In Suhana's Life Is Actually...",
+        "url": "https://m.rediff.com/getahead/report/the-king-in-suhana-khans-life-is-actually/20261225.htm",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "ANAHAT",
+      "clue": "First name of the teen who became India's first World Junior squash champion",
+      "topic": "sports",
+      "source": {
+        "title": "Sooryavanshi, Anahat, Kumkum, Atiqa: India's Teenage Sports Heroes Of 2026",
+        "url": "https://www.rediff.com/sports/report/sooryavanshi-anahat-kumkum-atiqa-indias-teenage-sports-heroes-of-2026/20261225.htm",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "DADA",
+      "clue": "Balakrishna's Christmas actioner that out-earned Mohanlal's film on home turf",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dada vs Athimanoharam Day 1 Box Office: Which South Star Won Christmas in His Home State?",
+        "url": "https://www.sacnilk.com/news/dada-vs-athimanoharam-day-1-box-office-which-south-star-won-christmas-in-his-home-state",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "REPO",
+      "clue": "Policy rate set by the RBI, whose growth forecasts India twice beat",
+      "topic": "current_affairs",
+      "source": {
+        "title": "2026 twist: Two numbers nobody saw coming rewrote the India story",
+        "url": "https://economictimes.indiatimes.com/news/economy/policy/2026-twist-indian-economy-gdp-growth-two-numbers-nobody-saw-coming-rewrote-the-india-story-manufacturing/articleshow/137033193.cms?from=mdr",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "SPLINT",
+      "clue": "Support Alex Carey will wear on his fractured finger in Melbourne",
+      "topic": "sports",
+      "source": {
+        "title": "AUS vs NZ 3rd Test: Pat Cummins, Josh Hazlewood bolster Australia for Boxing Day Test",
+        "url": "https://m.rediff.com/cricket/report/aus-vs-nz-3rd-test-pat-cummins-josh-hazlewood-bolster-australia-for-boxing-day-test-against-new-zealand/20261225.htm",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "SPLINT"
+        },
+        {
+          "word": "1D",
+          "guess": "FOREX"
+        },
+        {
+          "word": "2D",
+          "guess": "WHATSAPP"
+        },
+        {
+          "word": "3D",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "5D",
+          "guess": "ANAHAT"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "DADA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FOREX"
+        },
+        {
+          "word": "3D",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "4A",
+          "guess": "LEHENGA"
+        },
+        {
+          "word": "6A",
+          "guess": "DADA"
+        },
+        {
+          "word": "2D",
+          "guess": "WHATSAPP"
+        },
+        {
+          "word": "5D",
+          "guess": "ANAHAT"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "REPO"
+        },
+        {
+          "word": "2D",
+          "guess": "WHATSAPP"
+        },
+        {
+          "word": "1D",
+          "guess": "FOREX"
+        },
+        {
+          "word": "3D",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "5D",
+          "guess": "ANAHAT"
+        },
+        {
+          "word": "6A",
+          "guess": "DADA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

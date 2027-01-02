@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-untrained-2026-12-25",
+  "news_date": "2026-12-25",
+  "grid": [
+    "#########",
+    "#####Y###",
+    "#KISHAN##",
+    "#U#T#S#A#",
+    "#MARSH#N#",
+    "#K#A###A#",
+    "#U#IMRAN#",
+    "#M#V###D#",
+    "##NEENA##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "YASH",
+      "clue": "Kannada superstar cast as Ravana in Namit Malhotra's 'Ramayana'",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana Box Office Collection Day 51",
+        "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_51",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "KISHAN",
+      "clue": "His 54-ball 82, despite back spasms, helped India clinch Sri Lanka series",
+      "topic": "sports",
+      "source": {
+        "title": "India Vs SL 2nd T20: Captain Shreyas Iyer Hails Ishan Kishan's 'Exceptional' Knock",
+        "url": "https://m.rediff.com/cricket/report/india-vs-sri-lanka-2nd-t20-captain-shreyas-iyer-hails-ishan-kishans-exceptional-knock/20261225.htm",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "KUMKUM",
+      "clue": "Teenage recurve archer who won individual gold at the Aichi-Nagoya Asian Games",
+      "topic": "sports",
+      "source": {
+        "title": "Sooryavanshi, Anahat, Kumkum, Atiqa: India's Teenage Sports Heroes Of 2026",
+        "url": "https://www.rediff.com/sports/report/sooryavanshi-anahat-kumkum-atiqa-indias-teenage-sports-heroes-of-2026/20261225.htm",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "STRAIVE",
+      "clue": "EQT-backed analytics firm, once SPi Global, now eyeing Dalal Street",
+      "topic": "current_affairs",
+      "source": {
+        "title": "After Fractal Analytics, Singapore's Straive files for Rs 3,000 crore IPO in India",
+        "url": "https://www.moneycontrol.com/news/business/ipo/after-fractal-analytics-singapore-s-straive-files-for-rs-3-000-crore-ipo-in-india-14111311.html",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "ANAND",
+      "clue": "Mahindra chairman who insists AI won't make IT services redundant",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Anand Mahindra charts IT's opportunity in the age of AI anxiety",
+        "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/anand-mahindra-charts-its-opportunity-in-the-age-of-ai-anxiety/articleshow/137033195.cms?from=mdr",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "MARSH",
+      "clue": "Aussie who swapped Lucknow for Hyderabad Kingsmen",
+      "topic": "sports",
+      "source": {
+        "title": "Mitchell Marsh reveals why he walked away from IPL for $2.8 million-a-season PSL deal",
+        "url": "https://www.hindustantimes.com/cricket/mitchell-marsh-breaks-silence-on-joining-psl-after-retiring-from-ipl-101798176932464.html",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "IMRAN",
+      "clue": "Khan whose screen pairing with Genelia has fans feeling nostalgic",
+      "topic": "entertainment",
+      "source": {
+        "title": "Imran Khan and Genelia D’Souza Revive Jaane Tu… Ya Jaane Na Nostalgia",
+        "url": "https://dpiff.in/news/imran-khan-genelia-dsouza-jaane-tu-nostalgia/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "NEENA",
+      "clue": "Panchayat actor who wore her daughter's label to a 70th birthday",
+      "topic": "entertainment",
+      "source": {
+        "title": "Neena Gupta shows less is always more in stunning House of Masaba dress for Anil Kapoor's 70th birthday bash",
+        "url": "https://www.hindustantimes.com/lifestyle/fashion/neena-gupta-shows-less-is-always-more-in-stunning-house-of-masaba-dress-for-anil-kapoors-70th-birthday-bash-101798105107731.html",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "2D",
+          "guess": "KUMKUM"
+        },
+        {
+          "word": "5A",
+          "guess": "MARSH"
+        },
+        {
+          "word": "6A",
+          "guess": "IMRAN"
+        },
+        {
+          "word": "7A",
+          "guess": "NEENA"
+        },
+        {
+          "word": "3D",
+          "guess": "STRAIVE"
+        },
+        {
+          "word": "4D",
+          "guess": "ANAND"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "6A",
+          "guess": "IMRAN"
+        },
+        {
+          "word": "7A",
+          "guess": "GUPTA"
+        },
+        {
+          "word": "3D",
+          "guess": "STRAIVE"
+        },
+        {
+          "word": "1D",
+          "guess": "YASH"
+        },
+        {
+          "word": "5A",
+          "guess": "MARSH"
+        },
+        {
+          "word": "4D",
+          "guess": "ANAND"
+        },
+        {
+          "word": "2D",
+          "guess": "KUMKUM"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "ANAND"
+        },
+        {
+          "word": "2A",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "3D",
+          "guess": "STRAIVE"
+        },
+        {
+          "word": "6A",
+          "guess": "IMRAN"
+        },
+        {
+          "word": "7A",
+          "guess": "NEENA"
+        },
+        {
+          "word": "2D",
+          "guess": "KUMKUM"
+        },
+        {
+          "word": "5A",
+          "guess": "MARSH"
+        },
+        {
+          "word": "1D",
+          "guess": "YASH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

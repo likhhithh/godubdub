@@ -57,4 +57,5 @@ Keys and full article text. Puzzle files carry only headlines, links and dates, 
 | `runs/learn` | The 5 rounds, with `improvement_log.md` and every strategy version |
 | `runs/final` | The final puzzles |
 | `runs/compare` | Untrained and trained creators on the same days |
+| `runs/compare` | Untrained against trained. `summary.json`: the two unseen days; `summary-development-days.json`: days used while fixing the design |
 | `runs/trial-*` | Earlier full runs, kept for the record: short extracts, then before the grid fix, then before the scandal filter |

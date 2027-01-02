@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2027-01-01",
+  "grid": [
+    "#VAISHNAW",
+    "##K#E####",
+    "MOHANLAL#",
+    "O#I#S###R",
+    "U#L#EETHA",
+    "T#E#X###M",
+    "H#S#####E",
+    "##H#####S",
+    "###BUMRAH"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "VAISHNAW",
+      "clue": "IT Minister planning a 2027 law making platforms answerable for online harms",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'They invest in technology for profits; why not for user safety?' Vaishnaw says new law must come in 2027",
+        "url": "https://www.newindianexpress.com/india/2027/Jan/01/they-invest-in-technology-for-profits-why-not-for-user-safety-vaishnaw-says-new-law-must-come-in-2027",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "AKHILESH",
+      "clue": "SP chief Yadav, seeking to end a decade out of power in UP",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SP, Congress need each other despite seat-sharing differences: Experts",
+        "url": "https://www.newindianexpress.com/states/uttar-pradesh/2027/Jan/01/sp-congress-need-each-other-despite-seat-sharing-differences-experts",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "SENSEX",
+      "clue": "BSE benchmark that recovered from early losses in 2027's first trading session",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sensex rises 500 pts from day’s low, Nifty reclaims 25,300: 3 key reasons behind markets turning green",
+        "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/news/business/markets/sensex-rises-350-pts-from-day-s-low-nifty-near-25-250-3-key-reasons-behind-market-paring-losses-14114888.html",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "MOHANLAL",
+      "clue": "Superstar of the Christmas release Athimanoharam, directed by Tharun Moorthy",
+      "topic": "entertainment",
+      "source": {
+        "title": "Athimanoharam Box Office Collection Day 9",
+        "url": "https://www.sacnilk.com/quicknews/Athimanoharam_2026_Box_Office_Collection_Day_9",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "MOUTH",
+      "clue": "'Word of ___' turned Hanuman Ansh's tiny opening into a blockbuster",
+      "topic": "entertainment",
+      "source": {
+        "title": "Beyond Opening Day Hype - From Hanuman Ansh to Irandu Vaanam, How Word of Mouth Shaped the 2026 Box Office",
+        "url": "https://www.sacnilk.com/news/beyond-opening-day-hype-from-hanuman-ansh-to-irandu-vaanam-how-word-of-mouth-shaped-the-2026-box-office",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "RAMESH",
+      "clue": "Grandmaster R.B., Praggnanandhaa's coach, now head coach of Turkey's chess team",
+      "topic": "sports",
+      "source": {
+        "title": "R.B. Ramesh on coaching Turkey: \"It is not about what I want to achieve. It is what I can give\"",
+        "url": "https://chessbase.in/news/rb-ramesh-on-coaching-turkey-interview",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "EETHA",
+      "clue": "Laxman Utekar's film on Lavani performer Vithabai, still earning on Day 28",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eetha Box Office Collection Day 28",
+        "url": "https://www.sacnilk.com/quicknews/Eetha_2026_Box_Office_Collection_Day_28",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "BUMRAH",
+      "clue": "Jasprit, set to lead India's Border-Gavaskar Trophy pace attack with Akash Deep",
+      "topic": "sports",
+      "source": {
+        "title": "Border-Gavaskar Trophy Squad: India's Selection Dilemmas Revealed",
+        "url": "https://m.rediff.com/cricket/report/border-gavaskar-trophy-squad-indias-selection-dilemmas-revealed/20270101.htm",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "5D",
+          "guess": "RAMESH"
+        },
+        {
+          "word": "4D",
+          "guess": "MOUTH"
+        },
+        {
+          "word": "3D",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "1A",
+          "guess": "VAISHNAW"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "MOUTH"
+        },
+        {
+          "word": "4A",
+          "guess": "MOHANLAL"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "6A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "5D",
+          "guess": "RAMESH"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "VAISHNAW"
+        },
+        {
+          "word": "2D",
+          "guess": "AKHILESH"
+        },
+        {
+          "word": "3D",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "4D",
+          "guess": "MOUTH"
+        },
+        {
+          "word": "5D",
+          "guess": "RAMESH"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

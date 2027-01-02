@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-untrained-2027-01-01",
+  "news_date": "2027-01-01",
+  "grid": [
+    "##KULDEEP",
+    "####A###O",
+    "#NAQVI##W",
+    "####A#M#E",
+    "#A##N#A#R",
+    "#SQUIRREL",
+    "#S####V#O",
+    "#AURA#E#O",
+    "#M####L#K"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "KULDEEP",
+      "clue": "Out-of-form left-arm wrist spinner still likely to make Border-Gavaskar squad",
+      "topic": "sports",
+      "source": {
+        "title": "Border-Gavaskar Trophy Squad: India's Selection Dilemmas Revealed",
+        "url": "https://m.rediff.com/cricket/report/border-gavaskar-trophy-squad-indias-selection-dilemmas-revealed/20270101.htm",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "LAVANI",
+      "clue": "With Tamasha, a Marathi art of the performer portrayed in 'Eetha'",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eetha Box Office Collection Day 28",
+        "url": "https://www.sacnilk.com/quicknews/Eetha_2026_Box_Office_Collection_Day_28",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "POWERLOOK",
+      "clue": "Menswear brand two brothers grew from a small Borivali shop",
+      "topic": "current_affairs",
+      "source": {
+        "title": "From selling T-shirts in Borivali to Rs 175-crore clothing brand: How two brothers built men's fashion brand Powerlook",
+        "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/news/business/markets/from-selling-t-shirts-in-borivali-to-rs-175-crore-clothing-brand-how-two-brothers-built-men-s-fashion-brand-powerlook-14114938.html",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "NAQVI",
+      "clue": "ACC president fretting over whether India will play in Bangladesh",
+      "topic": "sports",
+      "source": {
+        "title": "BCCI's Asia Cup Decision Impacts ACC's Future",
+        "url": "https://m.rediff.com/cricket/report/bccis-asia-cup-decision-impacts-accs-future/20270101.htm",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "MARVEL",
+      "clue": "Studio whose superheroes just rewrote Hollywood's record books in India",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday Becomes the Biggest Hollywood Grosser in India, Surpasses Spider-Man: Brand New Day",
+        "url": "https://www.sacnilk.com/news/avengers-doomsday-becomes-the-biggest-hollywood-grosser-in-india-surpasses-spider-man-brand-new-day",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "ASSAM",
+      "clue": "Tea state set to host Tata's giant chip packaging plant",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India's tech ambitions get a 2027 boost: Homegrown phone brand, Tata's mega chip plant on the horizon",
+        "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/indias-tech-ambitions-get-a-2027-boost-homegrown-phone-brand-tatas-mega-chip-plant-on-the-horizon/articleshow/137226107.cms?from=mdr",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "SQUIRREL",
+      "clue": "Tiny Ram Setu helper, evoking coach Ramesh's 'what I can give' spirit",
+      "topic": "sports",
+      "source": {
+        "title": "R.B. Ramesh on coaching Turkey: \"It is not about what I want to achieve. It is what I can give\"",
+        "url": "https://chessbase.in/news/rb-ramesh-on-coaching-turkey-interview",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "AURA",
+      "clue": "Diljit Dosanjh tour that ended with a New Year's Eve Ludhiana homecoming",
+      "topic": "entertainment",
+      "source": {
+        "title": "Diljit Dosanjh slams those who tried to stop his Ludhiana concert, donates ₹2 crore to Punjab Agricultural University",
+        "url": "https://www.hindustantimes.com/entertainment/music/diljit-dosanjh-slams-those-who-tried-to-stop-his-ludhiana-concert-donates-2-crore-to-punjab-agricultural-university-101798774720265.html",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "NAQVI"
+        },
+        {
+          "word": "3D",
+          "guess": "POWERLOOK"
+        },
+        {
+          "word": "1A",
+          "guess": "KULDEEP"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "SQUIRREL"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "AURA"
+        },
+        {
+          "word": "2D",
+          "guess": "LAVANI"
+        },
+        {
+          "word": "3D",
+          "guess": "POWERLOOK"
+        },
+        {
+          "word": "5D",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "NAQVI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "NAQVI"
+        },
+        {
+          "word": "3D",
+          "guess": "POWERLOOK"
+        },
+        {
+          "word": "6D",
+          "guess": "ASSAM"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

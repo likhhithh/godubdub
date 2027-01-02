@@ -1,6 +1,6 @@
 # DRAFT: a crossword creator that learns
 
-*(Put this in your own words, fill in the [brackets] on 3 January, and delete this line.)*
+*(Put this in your own words and delete this line.)*
 
 **What it does.** A creator agent turns one day of Indian news into a 9x9, 8-word crossword. Three fans play it. The creator
 learns from those plays only, and aims for each fan to solve 5 or 6 words.
@@ -27,9 +27,10 @@ model later gave such a grid only a 4% chance. The better test is trained agains
 |---|---|---|
 | 5 development days: fans on target | 10 of 15 | 14 of 15 |
 | 5 development days: words off target | 7 | 1 |
-| Unseen days (1 and 2 January) | [ ] | [ ] |
+| 2 unseen days (25 December, 1 January): fans on target | 1 of 6 | 6 of 6 |
+| 2 unseen days: words off target | 7 | 0 |
 
-I used the development days to find design flaws, so only the last row is a clean test. This was my fourth full set of rounds. The first used short
+I used the development days to find design flaws, so only the unseen days are a clean test, and two days is a small one. Final puzzle 1 (31 December) was one of the development days; the creator never learned from it. This was my fourth full set of rounds. The first used short
 extracts. The second showed no real gain (10 of 15 against 8 of 15), which led me to a flaw: the creator ignored overlaps between fans' reading and crossing
 letters. The third came before a filter for scandal stories. All are in `runs/`. No run was edited between its rounds.
 
